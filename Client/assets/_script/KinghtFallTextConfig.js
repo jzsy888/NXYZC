@@ -1,0 +1,44 @@
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.KinghtFallTextConfig = undefined;
+(function (t) {
+  t.CommerName01 = "Replenish {0}";
+  t.HomeTips01 = "Insufficient Gold";
+  t.HomeTips02 = "Insufficient Diamonds";
+  t.HomeTips03 = "Insufficient Stamina";
+  t.HomeTips04 = "Reward Already Claimed";
+  t.HomeTips05 = "Insufficient Fragments";
+  t.HomeTips06 = "Unlock after clearing Level {0} Wave {1}";
+  t.HomeTips07 = "Coming Soon";
+  t.HomeBattle01 = "Best: Wave {0}";
+  t.HomeBattle02 = "Wave {0}";
+  t.HomeBattle05 = "Clear Level";
+  t.HomeBattle06 = "Hero Survived";
+  t.HomeBattle07 = "Base Untouched";
+  t.HomeBattle10 = "<b>Online for <color=#43a926> {0} </c>minutes</b>";
+  t.HomeBattle11 = "Day {0}";
+  t.HomeTalent01 = "Unlock";
+  t.HomeTrea01 = "";
+  t.HomeTrea02 = "Lv.{0}";
+  t.HomeTrea03 = "<b><outline color=#000000 width=4>Draw <color=#75ff10><size=72>{0}</size></color> more times</outline></b>";
+  t.HomeTrea04 = "<b><outline color=#000000 width=4>Guaranteed <color=#e95cff>Epic</color> or above treasure</outline></b>";
+  t.HomeTrea05 = "<b><outline color=#000000 width=4>Draw <color=#75ff10>{0}</color> more times to guarantee <color=#e95cff>Epic</color> or above treasure</outline></b>";
+  t.HomePerson01 = "HP Cap: {0}";
+  t.HomePerson02 = "Unlock next Equipment level after clearing the level";
+  t.HomePerson03 = "Can enhance after clearing Level {0}";
+  t.HomePerson04 = "Unlock after clearing Level {0}";
+  t.GameCom01 = "Congratulations! Randomly obtained {0} silver coins";
+  t.GameCom02 = "Attack and Attack Speed enhanced";
+  t.GameCom03 = "Move Speed enhanced";
+  t.GameCom04 = "Barracks soldier cap +1";
+  t.GameBuff01 = "{0} uses remaining";
+  t.GameBuff02 = "Rare";
+  t.GameBuff03 = "Epic";
+  t.GameEnd01 = "Return to last battle prep and gain {0}";
+  t.Game01 = "{0} has been destroyed";
+  t.Game02 = "{0} destroyed, silver bonus lost";
+  t.Game03 = "Insufficient silver, cannot build or upgrade";
+  t.Game04 = "Assemble";
+  t.Game05 = "Follow";
+})(exports.KinghtFallTextConfig || (exports.KinghtFallTextConfig = {}));

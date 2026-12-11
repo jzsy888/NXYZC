@@ -1,0 +1,8704 @@
+{
+  "TextCfg": [
+    {
+      "zh": "Can't use it to yourself",
+      "en": "Can't use it to yourself",
+      "jp": "自分には使えない",
+      "fz": "不能對自己Use喔"
+    },
+    {
+      "zh": "Use",
+      "en": "Use",
+      "jp": "Useする",
+      "fz": "Use"
+    },
+    {
+      "zh": "Please select props",
+      "en": "Please select props",
+      "jp": "小道具を選択してください",
+      "fz": "請選擇道具"
+    },
+    {
+      "zh": "Can be used in battle!",
+      "en": "Can be used in battle!",
+      "jp": "戦闘でUseできます！",
+      "fz": "趣味道具：可在戰鬥中Use！"
+    },
+    {
+      "zh": "Legendary",
+      "en": "Legendary",
+      "jp": "伝説",
+      "fz": "最強王者"
+    },
+    {
+      "zh": "Master",
+      "en": "Master",
+      "jp": "主人",
+      "fz": "Master"
+    },
+    {
+      "zh": "Diamond",
+      "en": "Diamond",
+      "jp": "ダイヤモンド",
+      "fz": "永恆鑽石"
+    },
+    {
+      "zh": "Platinum",
+      "en": "Platinum",
+      "jp": "白金",
+      "fz": "尊貴鉑金"
+    },
+    {
+      "zh": "Ticket x5",
+      "en": "Ticket x5",
+      "jp": "チケットx5",
+      "fz": "抽獎券x5"
+    },
+    {
+      "zh": "You won’t get rewards if you quit~",
+      "en": "You won’t get rewards if you quit~",
+      "jp": "やめても報酬はもらえません~",
+      "fz": "退出就得不到獎勵了~"
+    },
+    {
+      "zh": "Puppy kc",
+      "en": "Puppy kc",
+      "jp": "子犬kc",
+      "fz": "Puppy kc"
+    },
+    {
+      "zh": "TangThree",
+      "en": "TangThree",
+      "jp": "TangThree",
+      "fz": "TangThree"
+    },
+    {
+      "zh": "Ghost",
+      "en": "Ghost",
+      "jp": "幽霊",
+      "fz": "Ghost"
+    },
+    {
+      "zh": "Sausage man",
+      "en": "Sausage man",
+      "jp": "ソーセージマン",
+      "fz": "香腸人"
+    },
+    {
+      "zh": "Dragon Baby",
+      "en": "Dragon Baby",
+      "jp": "ドラゴンベイビー",
+      "fz": "恐龍BB"
+    },
+    {
+      "zh": "Bunny",
+      "en": "Bunny",
+      "jp": "バニー",
+      "fz": "Bunny"
+    },
+    {
+      "zh": "Slime",
+      "en": "Slime",
+      "jp": "スライム",
+      "fz": "史萊姆"
+    },
+    {
+      "zh": "James",
+      "en": "James",
+      "jp": "ジェームズ",
+      "fz": "James"
+    },
+    {
+      "zh": "Astronaut",
+      "en": "Astronaut",
+      "jp": "宇宙飛行士",
+      "fz": "Astronaut"
+    },
+    {
+      "zh": "Baby Boss",
+      "en": "Baby Boss",
+      "jp": "ベビーボス",
+      "fz": "Baby Boss"
+    },
+    {
+      "zh": "Stickman",
+      "en": "Stickman",
+      "jp": "スティックマン",
+      "fz": "Stickman"
+    },
+    {
+      "zh": "Tom",
+      "en": "Tom",
+      "jp": "トム",
+      "fz": "小學男生"
+    },
+    {
+      "zh": "Mary",
+      "en": "Mary",
+      "jp": "メアリー",
+      "fz": "小學女生"
+    },
+    {
+      "zh": "Internet cafe owner",
+      "en": "Internet cafe owner",
+      "jp": "インターネットカフェのオーナー",
+      "fz": "網吧老闆"
+    },
+    {
+      "zh": "Lover boy",
+      "en": "Lover boy",
+      "jp": "恋人の少年",
+      "fz": "Lover boy"
+    },
+    {
+      "zh": "Webcast",
+      "en": "Webcast",
+      "jp": "Webキャスト",
+      "fz": "Webcast"
+    },
+    {
+      "zh": "Basketball star",
+      "en": "Basketball star",
+      "jp": "バスケットボールスター",
+      "fz": "籃球巨星"
+    },
+    {
+      "zh": "Phone man",
+      "en": "Phone man",
+      "jp": "電話マン",
+      "fz": "手機人"
+    },
+    {
+      "zh": "Monkey King",
+      "en": "Monkey King",
+      "jp": "モンキーキング",
+      "fz": "孫Wukong"
+    },
+    {
+      "zh": "Starlet",
+      "en": "Starlet",
+      "jp": "スターレット",
+      "fz": "Starlet"
+    },
+    {
+      "zh": "I was abandoned by my master!",
+      "en": "I was abandoned by my master!",
+      "jp": "私は主人に見捨てられました！",
+      "fz": "ME被主人遺棄了！"
+    },
+    {
+      "zh": "Can I go on an adventure with you?",
+      "en": "Can I go on an adventure with you?",
+      "jp": "あなたと一緒に冒険に出てもいいですか？",
+      "fz": "ME可以跟你去冒險嗎？"
+    },
+    {
+      "zh": "You are the only human being who can see me!",
+      "en": "You are the only human being who can see me!",
+      "jp": "あなたは私を見ることができる唯一の人間です！",
+      "fz": "你是唯一一個可以看見ME的人類！"
+    },
+    {
+      "zh": "You won't eat me, will you?",
+      "en": "You won't eat me, will you?",
+      "jp": "あなたは私を食べないでしょう？",
+      "fz": "你不會把ME吃掉吧？"
+    },
+    {
+      "zh": "Do you have the heart to let me wander outside?",
+      "en": "Do you have the heart to let me wander outside?",
+      "jp": "外をさまよう心はありますか？",
+      "fz": "你忍心讓ME在外遊蕩嗎？"
+    },
+    {
+      "zh": "Hello, can you take me in?",
+      "en": "Hello, can you take me in?",
+      "jp": "こんにちは、私を連れて行ってもらえますか？",
+      "fz": "Hello, can you take me in?"
+    },
+    {
+      "zh": "I can be squeezed into any shape!",
+      "en": "I can be squeezed into any shape!",
+      "jp": "どんな形にも絞れます！",
+      "fz": "ME可以被捏成任何形狀！"
+    },
+    {
+      "zh": "I just got injured after the game",
+      "en": "I just got injured after the game",
+      "jp": "試合後に怪MEをしたばかりです",
+      "fz": "ME剛打完比賽受傷了"
+    },
+    {
+      "zh": "Can you help me get back to the spaceship?",
+      "en": "Can you help me get back to the spaceship?",
+      "jp": "宇宙船に戻るのを手伝ってくれませんか。",
+      "fz": "可以幫ME回到宇宙飛船上嗎？"
+    },
+    {
+      "zh": "￥#%&……Can you buy me a bottle of milk?",
+      "en": "￥#%&……Can you buy me a bottle of milk?",
+      "jp": "¥＃％＆……ミルクを一本買ってもらえますか？",
+      "fz": "￥#%&……你可以幫ME買瓶牛奶嗎？"
+    },
+    {
+      "zh": "Can I be your bodyguard?",
+      "en": "Can I be your bodyguard?",
+      "jp": "私はあなたのボディーガードになれますか？",
+      "fz": "ME可以當你的保鏢嗎？"
+    },
+    {
+      "zh": "Can I go to your company for a summer job?",
+      "en": "Can I go to your company for a summer job?",
+      "jp": "夏の仕事のためにあなたの会社に行くことはできますか？",
+      "fz": "Can I go to your company for a summer job?"
+    },
+    {
+      "zh": "Can I go to your house to see the puppy hook?",
+      "en": "Can I go to your house to see the puppy hook?",
+      "jp": "あなたの家に行って子犬のフックを見てもいいですか？",
+      "fz": "可以去你家看看小狗勾嗎？"
+    },
+    {
+      "zh": "Can you take me in?",
+      "en": "Can you take me in?",
+      "jp": "連れて行ってもらえますか？",
+      "fz": "你可以收留ME嗎？"
+    },
+    {
+      "zh": "Can you take me home?",
+      "en": "Can you take me home?",
+      "jp": "家に連れて行ってもらえますか？",
+      "fz": "你可以帶ME回家嗎？"
+    },
+    {
+      "zh": "Can you sign me?",
+      "en": "Can you sign me?",
+      "jp": "署名してもらえますか？",
+      "fz": "你可以簽約ME嗎？"
+    },
+    {
+      "zh": "Can I play basketball with you?",
+      "en": "Can I play basketball with you?",
+      "jp": "一緒にバスケットボールをしてもいいですか。",
+      "fz": "ME可以跟你打籃球嗎？"
+    },
+    {
+      "zh": "I am the latest mobile phone!",
+      "en": "I am the latest mobile phone!",
+      "jp": "私は最新の携帯電話です！",
+      "fz": "ME是最新款手機！"
+    },
+    {
+      "zh": "I can’t find a job anymore after I go on a pilgrimage for buddhist scriptures!",
+      "en": "I can’t find a job anymore after I go on a pilgrimage for buddhist scriptures!",
+      "jp": "仏典の巡礼に行った後、もう仕事が見つかりません！",
+      "fz": "ME取經回來找不到工作了！"
+    },
+    {
+      "zh": "I ran away from home!",
+      "en": "I ran away from home!",
+      "jp": "家から逃げた！",
+      "fz": "ME離家出走了！"
+    },
+    {
+      "zh": "Please take me in!",
+      "en": "Please take me in!",
+      "jp": "連れて行ってください！",
+      "fz": "拜託收留ME吧！"
+    },
+    {
+      "zh": "Please let me follow you!",
+      "en": "Please let me follow you!",
+      "jp": "フォローさせてください！",
+      "fz": "請讓ME跟著你吧！"
+    },
+    {
+      "zh": "Please let me follow you!",
+      "en": "Please let me follow you!",
+      "jp": "フォローさせてください！",
+      "fz": "請讓ME跟著你吧！"
+    },
+    {
+      "zh": "Please protect me!",
+      "en": "Please protect me!",
+      "jp": "私を守ってください！",
+      "fz": "求求你保護ME！"
+    },
+    {
+      "zh": "Take me home plz!",
+      "en": "Take me home plz!",
+      "jp": "私を家に連れて行ってください！",
+      "fz": "帶ME回家吧！"
+    },
+    {
+      "zh": "Take me home plz!",
+      "en": "Take me home plz!",
+      "jp": "私を家に連れて行ってください！",
+      "fz": "可以帶ME回家嗎？"
+    },
+    {
+      "zh": "You can pinch me when you are bored!",
+      "en": "You can pinch me when you are bored!",
+      "jp": "あなたが退屈しているときにあなたは私をつまむことができます！",
+      "fz": "無聊的時候可以捏ME！"
+    },
+    {
+      "zh": "Please help me!",
+      "en": "Please help me!",
+      "jp": "私を助けてください！",
+      "fz": "拜託幫幫ME！"
+    },
+    {
+      "zh": "Please help me!",
+      "en": "Please help me!",
+      "jp": "私を助けてください！",
+      "fz": "請幫幫ME！"
+    },
+    {
+      "zh": "Take me home plz!",
+      "en": "Take me home plz!",
+      "jp": "私を家に連れて行ってください！",
+      "fz": "帶ME回家也行！"
+    },
+    {
+      "zh": "It's okay if you don't need salary!",
+      "en": "It's okay if you don't need salary!",
+      "jp": "給料がいなくても大Husband！",
+      "fz": "不要工資也可以！"
+    },
+    {
+      "zh": "Please take me in!",
+      "en": "Please take me in!",
+      "jp": "連れて行ってください！",
+      "fz": "請收留ME吧！"
+    },
+    {
+      "zh": "Please, please!",
+      "en": "Please, please!",
+      "jp": "お願いします！",
+      "fz": "拜託拜託！"
+    },
+    {
+      "zh": "I have a free computer for you to play!",
+      "en": "I have a free computer for you to play!",
+      "jp": "私はあなたが遊ぶための無料のコンピューターを持っています！",
+      "fz": "ME有免費電腦給你玩！"
+    },
+    {
+      "zh": "Please, I will do a lot of tricks",
+      "en": "Please, I will do a lot of tricks",
+      "jp": "どうか、たくさんのトリックをします",
+      "fz": "拜託你了，ME會好多絕招"
+    },
+    {
+      "zh": "Please take me in!",
+      "en": "Please take me in!",
+      "jp": "連れて行ってください！",
+      "fz": "拜託留下ME吧！"
+    },
+    {
+      "zh": "Please take me in!",
+      "en": "Please take me in!",
+      "jp": "連れて行ってください！",
+      "fz": "帶ME玩兒吧！"
+    },
+    {
+      "zh": "Take me home plz!",
+      "en": "Take me home plz!",
+      "jp": "私を家に連れて行ってください！",
+      "fz": "你要帶ME回家嗎？"
+    },
+    {
+      "zh": "Can I go to work in your company?",
+      "en": "Can I go to work in your company?",
+      "jp": "あなたの会社で働きに行くことはできますか？",
+      "fz": "可以去你公司上班嗎？"
+    },
+    {
+      "zh": "Please take me in!",
+      "en": "Please take me in!",
+      "jp": "連れて行ってください！",
+      "fz": "收留ME吧！拜託拜託！"
+    },
+    {
+      "zh": "Please help me out, I will repay you well!",
+      "en": "Please help me out, I will repay you well!",
+      "jp": "私を助けてください、私はあなたによく返済します！",
+      "fz": "請救ME出去，ME一定好好報答你！"
+    },
+    {
+      "zh": "Lv.1 Ordinary student",
+      "en": "Lv.1 Ordinary student",
+      "jp": "Lv.1普通の学生",
+      "fz": "Lv.1 小學生"
+    },
+    {
+      "zh": "Lv.2 Team member",
+      "en": "Lv.2 Team member",
+      "jp": "Lv.2チームメンバー",
+      "fz": "Lv.2 小組員"
+    },
+    {
+      "zh": "Lv.3 Team leader",
+      "en": "Lv.3 Team leader",
+      "jp": "Lv.3チームリーダー",
+      "fz": "Lv.3 小組長"
+    },
+    {
+      "zh": "Lv.4 Leader",
+      "en": "Lv.4 Leader",
+      "jp": "Lv.4リーダー",
+      "fz": "Lv.4 大組長"
+    },
+    {
+      "zh": "Lv.5 Class Representative",
+      "en": "Lv.5 Class Representative",
+      "jp": "Lv.5クラス代表",
+      "fz": "Lv.5 課代表"
+    },
+    {
+      "zh": "Lv.6 Labor Committee",
+      "en": "Lv.6 Labor Committee",
+      "jp": "Lv.6労働委員会",
+      "fz": "Lv.6 勞動委員"
+    },
+    {
+      "zh": "Lv.7 Cultural and Entertainment Committee",
+      "en": "Lv.7 Cultural and Entertainment Committee",
+      "jp": "Lv.7文化娯楽委員会",
+      "fz": "Lv.7 文娛委員"
+    },
+    {
+      "zh": "Lv.8 Life Committee",
+      "en": "Lv.8 Life Committee",
+      "jp": "Lv.8ライフ委員会",
+      "fz": "Lv.8 生活委員"
+    },
+    {
+      "zh": "Lv.9 Psychological Committee",
+      "en": "Lv.9 Psychological Committee",
+      "jp": "Lv.9心理委員会",
+      "fz": "Lv.9 心理委員"
+    },
+    {
+      "zh": "Lv.10 Disciplinary Committee",
+      "en": "Lv.10 Disciplinary Committee",
+      "jp": "Lv.10懲戒委員会",
+      "fz": "Lv.10 紀律委員"
+    },
+    {
+      "zh": "Lv.11 Vice-monitor",
+      "en": "Lv.11 Vice-monitor",
+      "jp": "Lv.11副モニター",
+      "fz": "Lv.11 副班長"
+    },
+    {
+      "zh": "Lv.12 Class monitor",
+      "en": "Lv.12 Class monitor",
+      "jp": "Lv.12クラスモニター",
+      "fz": "Lv.12 班長"
+    },
+    {
+      "zh": "Lv.13 Squadron Leader",
+      "en": "Lv.13 Squadron Leader",
+      "jp": "Lv.13空軍少佐",
+      "fz": "Lv.13 中隊長"
+    },
+    {
+      "zh": "Lv.14 Captain",
+      "en": "Lv.14 Captain",
+      "jp": "Lv.14キャプテン",
+      "fz": "Lv.14 大隊長"
+    },
+    {
+      "zh": "Lv.15 Merit Student",
+      "en": "Lv.15 Merit Student",
+      "jp": "Lv.15メリット学生",
+      "fz": "Lv.15 三好學生"
+    },
+    {
+      "zh": "Boyfriend's selfie",
+      "en": "Boyfriend's selfie",
+      "jp": "彼氏の自撮り",
+      "fz": "Boyfriend's selfie"
+    },
+    {
+      "zh": "Innocent boys' moments",
+      "en": "Innocent boys' moments",
+      "jp": "罪のない少年たちの瞬間",
+      "fz": "“純情男”的朋友圈"
+    },
+    {
+      "zh": "I suspect that my boyfriend has cheated, can you investigate it for me?",
+      "en": "I suspect that my boyfriend has cheated, can you investigate it for me?",
+      "jp": "彼氏が騙されたのではないかと思いますが、調べてくれませんか？",
+      "fz": "ME懷疑男朋友出軌了，能不能幫ME調查一下？"
+    },
+    {
+      "zh": "女朋友看了ME的朋友圈，要跟ME分手！可ME那么爱她！\n",
+      "en": "My girlfriend saw my moments and wanted to break up with me!",
+      "jp": "私のガールフレンドは私の瞬間を見て、私と別れたいと思っていました！しかし、私は彼女をとても愛しています！",
+      "fz": "女朋友看了ME的朋友圈，要跟ME分手！可ME那麼愛她！"
+    },
+    {
+      "zh": "Please help me!",
+      "en": "Please help me!",
+      "jp": "私を助けてください！",
+      "fz": "請幫幫ME！"
+    },
+    {
+      "zh": "Help me analyze the photos plz!",
+      "en": "Help me analyze the photos plz!",
+      "jp": "写真に問題がある場所を見つけるのを手伝ってください！",
+      "fz": "請幫ME看看照片哪裡有問題！"
+    },
+    {
+      "zh": "Fortunately, with you, I can only find out that he is a scumbag! !",
+      "en": "Fortunately, with you, I can only find out that he is a scumbag! !",
+      "jp": "幸いなことに、あなたと一緒に、私は彼が卑劣な人であることがわかるだけです！！",
+      "fz": "還好有你在，ME才能發現他是渣男！！"
+    },
+    {
+      "zh": "She broke up with me;( This is a gift originally intended for her",
+      "en": "She broke up with me;( This is a gift originally intended for her",
+      "jp": "彼女は私と別れたT_Tこれはもともと彼女のために意図された記念の贈り物です",
+      "fz": "她和ME分手了T_T這是本來準備給她的紀念禮物"
+    },
+    {
+      "zh": "I decided to give you a mysterious gift!",
+      "en": "I decided to give you a mysterious gift!",
+      "jp": "不思議な贈り物をすることにしました！",
+      "fz": "ME決定送你一個神秘的禮物！"
+    },
+    {
+      "zh": "Take it as a reward for you!",
+      "en": "Take it as a reward for you!",
+      "jp": "あなたへの報酬としてそれを持っていこう！",
+      "fz": "就當做給你的報酬吧！"
+    },
+    {
+      "zh": "He really betrayed me! !",
+      "en": "He really betrayed me! !",
+      "jp": "彼は本当に私を裏切った！！",
+      "fz": "He really betrayed me! !"
+    },
+    {
+      "zh": "He really is a scumbag! !",
+      "en": "He really is a scumbag! !",
+      "jp": "彼は本当に卑劣です！！",
+      "fz": "他果然是個渣男！！"
+    },
+    {
+      "zh": "Survey results:",
+      "en": "Survey results:",
+      "jp": "調査結果:",
+      "fz": "調查結果："
+    },
+    {
+      "zh": "My boyfriend said to travel alone, OMG, how could there be that on the table?",
+      "en": "My boyfriend said to travel alone, OMG, how could there be that on the table?",
+      "jp": "私のボーイフレンドは一人で旅行すると言った、奇妙な、どうしてそれがテーブルにあるのだろうか？",
+      "fz": "男友說要獨自旅行，奇怪，桌子上怎麼會有那個？"
+    },
+    {
+      "zh": "In the photo sent by my boyfriend, there are actually two teacups! Wouldn't it be someone else?",
+      "en": "In the photo sent by my boyfriend, there are actually two teacups! Wouldn't it be someone else?",
+      "jp": "彼氏から送られてきた写真には、実は茶碗が２つあります！他の誰かではないでしょうか？",
+      "fz": "男友發來的照片裡，居然有兩個茶杯！不會還帶著別人吧！"
+    },
+    {
+      "zh": "Why is this color not as he would like it?",
+      "en": "Why is this color not as he would like it?",
+      "jp": "なぜこの色は彼が望むようになっていないのですか？",
+      "fz": "這個顏色，怎麼也不像他會喜歡的？"
+    },
+    {
+      "zh": "Pink shoes look like women's styles!",
+      "en": "Pink shoes look like women's styles!",
+      "jp": "ピンクの靴は一見女性のスタイルのように見えます！",
+      "fz": "Pink shoes look like women's styles!"
+    },
+    {
+      "zh": "Strangeness! He has always hated that thing, and feels like vomiting when he sees it, unless...",
+      "en": "Strangeness! He has always hated that thing, and feels like vomiting when he sees it, unless...",
+      "jp": "ストレンジネス！彼はいつもそのことを嫌っていて、それを見ると嘔吐したように感じます。",
+      "fz": "奇怪！他一直很討厭那個東西，看到都要繞道走，除非……"
+    },
+    {
+      "zh": "Boyfriend is allergic to mushrooms, unless he roasts them for that woman himself! unbelievable !",
+      "en": "Boyfriend is allergic to mushrooms, unless he roasts them for that woman himself! unbelievable !",
+      "jp": "彼氏は椎茸を自分で焼かない限り、椎茸にアレルギーがあります！受け入れられない！！",
+      "fz": "男友對香菇過敏，除非他親自烤給那個女人吃！太過分了！！"
+    },
+    {
+      "zh": "I found the most critical handle, what would it be?",
+      "en": "I found the most critical handle, what would it be?",
+      "jp": "私は最も重要なハンドルを見つけました、それは何でしょうか？",
+      "fz": "最最最關鍵的把柄被ME找到了，會是什麼呢？"
+    },
+    {
+      "zh": "My boy actually uses a beautifying filter? It must be a girl who helped him take pictures! Go scumbag! !",
+      "en": "My boy actually uses a beautifying filter? It must be a girl who helped him take pictures! Go scumbag! !",
+      "jp": "このMCPは実際に美化フィルターをUseしていますか？彼が写真を撮るのを手伝ったのは女​​の子に違いない！卑劣なことをしなさい！！",
+      "fz": "這個直男居然用美顏相機？一看就是女生幫他拍的！渣男去死吧！！"
+    },
+    {
+      "zh": "I told her that I was going on a business trip to Beijing, but she said I was lying. Why?",
+      "en": "I told her that I was going on a business trip to Beijing, but she said I was lying. Why?",
+      "jp": "私はBeijingに出張するつもりだと彼女に話しましたが、彼女は私が嘘をついていると言いました。どうして？",
+      "fz": "ME和她說這次去Beijing出差，她卻說ME說謊，為什麼？"
+    },
+    {
+      "zh": "The word \"international\" has betrayed you!",
+      "en": "The word \"international\" has betrayed you!",
+      "jp": "「インターナショナル」という言葉があなたを裏切った！",
+      "fz": "“國際航班”4個大字已經出賣了你！"
+    },
+    {
+      "zh": "She actually asked me who I was going with, how did she know?",
+      "en": "She actually asked me who I was going with, how did she know?",
+      "jp": "彼女は実際に私が誰と一緒に行くのかと私に尋ねました、奇妙なことに、彼女はどうやって知ったのですか？",
+      "fz": "她居然還質問ME跟誰一起去，奇怪，她怎麼看出來的？"
+    },
+    {
+      "zh": "So terrible... hide the two tickets plz!",
+      "en": "So terrible... hide the two tickets plz!",
+      "jp": "約束して、次回は2枚のチケットを隠してください！",
+      "fz": "答應ME，下次把兩張機票藏好喔！"
+    },
+    {
+      "zh": "And she also said that I went with a woman when I saw it, how did she know?",
+      "en": "And she also said that I went with a woman when I saw it, how did she know?",
+      "jp": "そして、彼女はまた、私がそれを見たときに私が女性と一緒に行ったと言いました、それは恐ろしいです！",
+      "fz": "而且她還說ME一看就是跟女人去的，太恐怖了吧！"
+    },
+    {
+      "zh": "That's because the shadow of a woman is reflected in your sunglasses! ! !",
+      "en": "That's because the shadow of a woman is reflected in your sunglasses! ! !",
+      "jp": "女性の影がサングラスに映っているからです！！！",
+      "fz": "那是因為你的墨鏡裡反射出了女人的影子！！！"
+    },
+    {
+      "zh": "She also said that I am a scumbag! How can I!",
+      "en": "She also said that I am a scumbag! How can I!",
+      "jp": "彼女はまた私が卑劣だと言った！どうやって！",
+      "fz": "她還說ME就是個渣男！ME哪有！"
+    },
+    {
+      "zh": "The names you liked are full of beauties, and you can see that you are a playa! Remember to change the remarks next time!",
+      "en": "The names you liked are full of beauties, and you can see that you are a playa! Remember to change the remarks next time!",
+      "jp": "あなたが好きな名前は美しさでいっぱいです、そしてあなたはあなたがプラヤであることがわかります！次回はコメントを変更することを忘れないでください！",
+      "fz": "點讚的名字裡全是小姐姐，一眼就發現你是個海王啦！下次記得改備註！"
+    },
+    {
+      "zh": "Abagael",
+      "en": "Abagael",
+      "jp": "幸せな惑星",
+      "fz": "快樂星球"
+    },
+    {
+      "zh": "Abagail",
+      "en": "Abagail",
+      "jp": "ニンジンはウサギを食べる",
+      "fz": "胡蘿蔔吃兔子"
+    },
+    {
+      "zh": "Abbe",
+      "en": "Abbe",
+      "jp": "40mブロードソード",
+      "fz": "Abbe"
+    },
+    {
+      "zh": "Abbey",
+      "en": "Abbey",
+      "jp": "くんくんyyds",
+      "fz": "Abbey"
+    },
+    {
+      "zh": "Abbi",
+      "en": "Abbi",
+      "jp": "あなたは必須のコースです",
+      "fz": "你是必修課"
+    },
+    {
+      "zh": "Abbie",
+      "en": "Abbie",
+      "jp": "バレエをだます",
+      "fz": "Abbie"
+    },
+    {
+      "zh": "Abbott",
+      "en": "Abbott",
+      "jp": "あなたは誰の臭い宝物ですか",
+      "fz": "你是誰的臭寶"
+    },
+    {
+      "zh": "Abbra",
+      "en": "Abbra",
+      "jp": "八女のワイルドキングはどこ？",
+      "fz": "瑤妹的野王呢"
+    },
+    {
+      "zh": "Abby",
+      "en": "Abby",
+      "jp": "シングルのナショナルサーバー",
+      "fz": "國服中單"
+    },
+    {
+      "zh": "Abdon",
+      "en": "Abdon",
+      "jp": "いじめられた卵",
+      "fz": "被欺負的滷蛋"
+    },
+    {
+      "zh": "Abe",
+      "en": "Abe",
+      "jp": "一握りの農薬",
+      "fz": "來一把農藥"
+    },
+    {
+      "zh": "Abel",
+      "en": "Abel",
+      "jp": "セキュリティ日記の創始者",
+      "fz": "保安日記鼻祖"
+    },
+    {
+      "zh": "Abelard",
+      "en": "Abelard",
+      "jp": "あなたの結婚式",
+      "fz": "你的婚禮"
+    },
+    {
+      "zh": "Abeni",
+      "en": "Abeni",
+      "jp": "Shangyiギャング",
+      "fz": "Abeni"
+    },
+    {
+      "zh": "Abia",
+      "en": "Abia",
+      "jp": "ミス不明",
+      "fz": "無名小姐"
+    },
+    {
+      "zh": "Abiba",
+      "en": "Abiba",
+      "jp": "ゴジラキング",
+      "fz": "Abiba"
+    },
+    {
+      "zh": "Abie",
+      "en": "Abie",
+      "jp": "ルノービシャン",
+      "fz": "雷諾必閃"
+    },
+    {
+      "zh": "Abigael",
+      "en": "Abigael",
+      "jp": "バンプマンは遅くない",
+      "fz": "Abigael"
+    },
+    {
+      "zh": "Abigail",
+      "en": "Abigail",
+      "jp": "アンキラージ",
+      "fz": "Abigail"
+    },
+    {
+      "zh": "Abigale",
+      "en": "Abigale",
+      "jp": "どうにか",
+      "fz": "Abigale"
+    },
+    {
+      "zh": "Abner",
+      "en": "Abner",
+      "jp": "バイリは契約を破る",
+      "fz": "百里毀約"
+    },
+    {
+      "zh": "Abra",
+      "en": "Abra",
+      "jp": "あなたのアイデンティティは何ですか",
+      "fz": "你是什麼身份"
+    },
+    {
+      "zh": "Abraham",
+      "en": "Abraham",
+      "jp": "ディンプルにワインはありません",
+      "fz": "酒窩沒有酒"
+    },
+    {
+      "zh": "Abram",
+      "en": "Abram",
+      "jp": "Abram",
+      "fz": "Abram"
+    },
+    {
+      "zh": "Abrams",
+      "en": "Abrams",
+      "jp": "幽霊が怖い",
+      "fz": "Abrams"
+    },
+    {
+      "zh": "Abrienda",
+      "en": "Abrienda",
+      "jp": "幽霊はもう私を傷つけませんでした",
+      "fz": "鬼未傷ME分毫"
+    },
+    {
+      "zh": "Abril",
+      "en": "Abril",
+      "jp": "宿題が終わらない",
+      "fz": "作業寫不完"
+    },
+    {
+      "zh": "Absinthia",
+      "en": "Absinthia",
+      "jp": "ラブイートプラネットカップ",
+      "fz": "愛吃星球杯"
+    },
+    {
+      "zh": "Abu",
+      "en": "Abu",
+      "jp": "重度のミルクティー患者",
+      "fz": "Abu"
+    },
+    {
+      "zh": "Acacia",
+      "en": "Acacia",
+      "jp": "モンスターはどこで走りますか",
+      "fz": "妖怪哪裡跑"
+    },
+    {
+      "zh": "Ace",
+      "en": "Ace",
+      "jp": "スパイシーチキンドラムスティック",
+      "fz": "麥辣雞腿堡"
+    },
+    {
+      "zh": "Ada",
+      "en": "Ada",
+      "jp": "羊の腎臓を作ろう",
+      "fz": "來份羊腰子"
+    },
+    {
+      "zh": "Adah",
+      "en": "Adah",
+      "jp": "私に挑戦してみてください",
+      "fz": "挑戰ME試試"
+    },
+    {
+      "zh": "Adair",
+      "en": "Adair",
+      "jp": "栄光の王",
+      "fz": "榮耀王者"
+    },
+    {
+      "zh": "Diamond",
+      "en": "Adalia",
+      "jp": "エターナルダイヤモンド",
+      "fz": "永恆鑽石"
+    },
+    {
+      "zh": "Adam",
+      "en": "Adam",
+      "jp": "姉はどこへ行ったの？",
+      "fz": "學姐去哪了"
+    },
+    {
+      "zh": "Adamina",
+      "en": "Adamina",
+      "jp": "悲痛な古い鉄",
+      "fz": "扎心了老鐵"
+    },
+    {
+      "zh": "Adamma",
+      "en": "Adamma",
+      "jp": "私の妹を救う",
+      "fz": "Adamma"
+    },
+    {
+      "zh": "Adan",
+      "en": "Adan",
+      "jp": "弟",
+      "fz": "Adan"
+    },
+    {
+      "zh": "Adara",
+      "en": "Adara",
+      "jp": "ビリオネアの女の子の夢",
+      "fz": "億萬少女的夢"
+    },
+    {
+      "zh": "Adda",
+      "en": "Adda",
+      "jp": "ミルクもお茶もありません",
+      "fz": "Adda"
+    },
+    {
+      "zh": "Addi",
+      "en": "Addi",
+      "jp": "氷は眠っている水です",
+      "fz": "冰是睡著的水"
+    },
+    {
+      "zh": "Addia",
+      "en": "Addia",
+      "jp": "霧の中の花を見ない",
+      "fz": "並非霧裡看花"
+    },
+    {
+      "zh": "Addie",
+      "en": "Addie",
+      "jp": "あなたが愛していないなら出て行け",
+      "fz": "不愛就滾"
+    },
+    {
+      "zh": "Addison",
+      "en": "Addison",
+      "jp": "無敗の恋人たち",
+      "fz": "不敗的戀人"
+    },
+    {
+      "zh": "Addy",
+      "en": "Addy",
+      "jp": "誰も私を理解する必要はありません",
+      "fz": "不必誰懂ME"
+    },
+    {
+      "zh": "Ade",
+      "en": "Ade",
+      "jp": "上昇しない",
+      "fz": "Ade"
+    },
+    {
+      "zh": "Adela",
+      "en": "Adela",
+      "jp": "時間の価値がない",
+      "fz": "不抵時光"
+    },
+    {
+      "zh": "Adelaide",
+      "en": "Adelaide",
+      "jp": "あえて愛の歌を聴かないで",
+      "fz": "不敢聽情歌"
+    },
+    {
+      "zh": "Adele",
+      "en": "Adele",
+      "jp": "あえて何も言わない",
+      "fz": "Adele"
+    },
+    {
+      "zh": "Adeline",
+      "en": "Adeline",
+      "jp": "ニコリともしない",
+      "fz": "Adeline"
+    },
+    {
+      "zh": "Adelle",
+      "en": "Adelle",
+      "jp": "抑制されていない耽溺",
+      "fz": "不羈放縱"
+    },
+    {
+      "zh": "Adem",
+      "en": "Adem",
+      "jp": "あなたほど美しくはない",
+      "fz": "Adem"
+    },
+    {
+      "zh": "Aden",
+      "en": "Aden",
+      "jp": "利用できません",
+      "fz": "Aden"
+    },
+    {
+      "zh": "Adena",
+      "en": "Adena",
+      "jp": "美しくない、かわいくない、引きずらない",
+      "fz": "Adena"
+    },
+    {
+      "zh": "Aderes",
+      "en": "Aderes",
+      "jp": "許せない",
+      "fz": "不能原諒"
+    },
+    {
+      "zh": "Adey",
+      "en": "Adey",
+      "jp": "魅力的ではなく、明るくない",
+      "fz": "不傾城不明媚"
+    },
+    {
+      "zh": "Albrecht",
+      "en": "Albrecht",
+      "jp": "愛情深い方がいい",
+      "fz": "Albrecht"
+    },
+    {
+      "zh": "Alda",
+      "en": "Alda",
+      "jp": "制御されていない",
+      "fz": "Alda"
+    },
+    {
+      "zh": "Alden",
+      "en": "Alden",
+      "jp": "兄に夢中にならないで",
+      "fz": "不要迷戀哥"
+    },
+    {
+      "zh": "Aldo",
+      "en": "Aldo",
+      "jp": "他人を尊敬しないでください",
+      "fz": "不用仰望別人"
+    },
+    {
+      "zh": "Aldous",
+      "en": "Aldous",
+      "jp": "もう恐れない",
+      "fz": "不再畏懼"
+    },
+    {
+      "zh": "Aldrich",
+      "en": "Aldrich",
+      "jp": "不貞",
+      "fz": "Aldrich"
+    },
+    {
+      "zh": "Alec",
+      "en": "Alec",
+      "jp": "残り物のゲストにならないでください",
+      "fz": "不做畢剩客"
+    },
+    {
+      "zh": "Aleda",
+      "en": "Aleda",
+      "jp": "王女ではない女王",
+      "fz": "Aleda"
+    },
+    {
+      "zh": "Aleen",
+      "en": "Aleen",
+      "jp": "代替品なし",
+      "fz": "Aleen"
+    },
+    {
+      "zh": "Aleksey",
+      "en": "Aleksey",
+      "jp": "卵にまたがる",
+      "fz": "Aleksey"
+    },
+    {
+      "zh": "Alem",
+      "en": "Alem",
+      "jp": "予想ゲーム",
+      "fz": "猜心遊戲"
+    },
+    {
+      "zh": "Alene",
+      "en": "Alene",
+      "jp": "鮮やかな星空",
+      "fz": "燦爛星空"
+    },
+    {
+      "zh": "Alenna",
+      "en": "Alenna",
+      "jp": "葵のそら",
+      "fz": "蒼井之空"
+    },
+    {
+      "zh": "Alessa",
+      "en": "Alessa",
+      "jp": "草の中で女神に会う",
+      "fz": "草叢中遇女神"
+    },
+    {
+      "zh": "Aletha",
+      "en": "Aletha",
+      "jp": "注意深く聞いてください",
+      "fz": "側耳傾聽"
+    },
+    {
+      "zh": "Alex",
+      "en": "Alex",
+      "jp": "持っていました",
+      "fz": "曾是擁有"
+    },
+    {
+      "zh": "Alexa",
+      "en": "Alexa",
+      "jp": "何人いましたか",
+      "fz": "曾有幾人"
+    },
+    {
+      "zh": "Alexander",
+      "en": "Alexander",
+      "jp": "シャツティーンエイジャー",
+      "fz": "襯衣少年"
+    },
+    {
+      "zh": "Alexandra",
+      "en": "Alexandra",
+      "jp": "大人",
+      "fz": "Alexandra"
+    },
+    {
+      "zh": "Arno ",
+      "en": "Arno ",
+      "jp": "風のような約束",
+      "fz": "承諾如風"
+    },
+    {
+      "zh": "Arnold",
+      "en": "Arnold",
+      "jp": "勇敢な美しさ",
+      "fz": "逞強美"
+    },
+    {
+      "zh": "Arthur",
+      "en": "Arthur",
+      "jp": "夢中になる季節",
+      "fz": "痴心季節"
+    },
+    {
+      "zh": "Arvin ",
+      "en": "Arvin ",
+      "jp": "ナイフで歩き回る",
+      "fz": "Arvin "
+    },
+    {
+      "zh": "Ashbur",
+      "en": "Ashbur",
+      "jp": "すべてを希釈する",
+      "fz": "沖淡了一切"
+    },
+    {
+      "zh": "Atwood",
+      "en": "Atwood",
+      "jp": "醜い嫉妬しない",
+      "fz": "醜的不嫉妒"
+    },
+    {
+      "zh": "Bakula",
+      "en": "Bakula",
+      "jp": "醜い整形手術をしたい",
+      "fz": "醜的想整容"
+    },
+    {
+      "zh": "Baldwin",
+      "en": "Baldwin",
+      "jp": "立入禁止で",
+      "fz": "Baldwin"
+    },
+    {
+      "zh": "Ballard",
+      "en": "Ballard",
+      "jp": "売る",
+      "fz": "出賣"
+    },
+    {
+      "zh": "Balthasar",
+      "en": "Balthasar",
+      "jp": "どうしたの",
+      "fz": "Balthasar"
+    },
+    {
+      "zh": "Bambi",
+      "en": "Bambi",
+      "jp": "生まれたばかりの私",
+      "fz": "Bambi"
+    },
+    {
+      "zh": "Barb",
+      "en": "Barb",
+      "jp": "初音ミク",
+      "fz": "初音未來"
+    },
+    {
+      "zh": "Barbara",
+      "en": "Barbara",
+      "jp": "アンタッチャブル",
+      "fz": "觸不可及"
+    },
+    {
+      "zh": "Barbary",
+      "en": "Barbary",
+      "jp": "私の一番下の行に触れてください",
+      "fz": "觸ME底線"
+    },
+    {
+      "zh": "Barbee",
+      "en": "Barbee",
+      "jp": "邪悪な王朝",
+      "fz": "邪惡皇朝"
+    },
+    {
+      "zh": "Barbie",
+      "en": "Barbie",
+      "jp": "サービスエリアにありません",
+      "fz": "不在服務區"
+    },
+    {
+      "zh": "Barbra",
+      "en": "Barbra",
+      "jp": "この人生で決してあきらめないでください",
+      "fz": "此生不離不棄"
+    },
+    {
+      "zh": "Barbrea",
+      "en": "Barbrea",
+      "jp": "ヘッジホッグさん",
+      "fz": "Barbrea"
+    },
+    {
+      "zh": "Barclay",
+      "en": "Barclay",
+      "jp": "自分を不当に扱ったことはありません",
+      "fz": "從不委屈自己"
+    },
+    {
+      "zh": "Bard",
+      "en": "Bard",
+      "jp": "決して去らない",
+      "fz": "從未離去"
+    },
+    {
+      "zh": "Barda",
+      "en": "Barda",
+      "jp": "ミス、結局ミス",
+      "fz": "錯過終究錯過"
+    },
+    {
+      "zh": "Bardolph",
+      "en": "Bardolph",
+      "jp": "無秩序な若者",
+      "fz": "錯亂青春"
+    },
+    {
+      "zh": "Barnaba",
+      "en": "Barnaba",
+      "jp": "要件を満たしていない",
+      "fz": "達不到要求"
+    },
+    {
+      "zh": "Barnabas",
+      "en": "Barnabas",
+      "jp": "あいまいな割引",
+      "fz": "打折的曖昧"
+    },
+    {
+      "zh": "Barnaby",
+      "en": "Barnaby",
+      "jp": "兄",
+      "fz": "Barnaby"
+    },
+    {
+      "zh": "Barnard",
+      "en": "Barnard",
+      "jp": "涙で笑う",
+      "fz": "帶著淚微笑"
+    },
+    {
+      "zh": "Barnardine",
+      "en": "Barnardine",
+      "jp": "片思いも普通です",
+      "fz": "單戀也正常"
+    },
+    {
+      "zh": "Barnett",
+      "en": "Barnett",
+      "jp": "ひざまずいて、征服するために歌う",
+      "fz": "Barnett"
+    },
+    {
+      "zh": "Barney",
+      "en": "Barney",
+      "jp": "以前は美しい",
+      "fz": "Barney"
+    },
+    {
+      "zh": "Baron",
+      "en": "Baron",
+      "jp": "少し痛くて少し涼しい",
+      "fz": "淡淡傷微微涼"
+    },
+    {
+      "zh": "Barone",
+      "en": "Barone",
+      "jp": "落ち着いた目",
+      "fz": "Barone"
+    },
+    {
+      "zh": "Barr",
+      "en": "Barr",
+      "jp": "喜びと悲しみに無関心",
+      "fz": "淡看悲歡離合"
+    },
+    {
+      "zh": "Barran",
+      "en": "Barran",
+      "jp": "パイレーツ",
+      "fz": "盜夢者"
+    },
+    {
+      "zh": "Barret",
+      "en": "Barret",
+      "jp": "卑劣な女",
+      "fz": "Barret"
+    },
+    {
+      "zh": "Barrett",
+      "en": "Barrett",
+      "jp": "歌が喜びと悲しみでいっぱいになるのを待つ",
+      "fz": "等歌盡悲歡"
+    },
+    {
+      "zh": "Barretta",
+      "en": "Barretta",
+      "jp": "枯れた低行進",
+      "fz": "低凋進行曲"
+    },
+    {
+      "zh": "Barrie",
+      "en": "Barrie",
+      "jp": "地獄のカーニバル",
+      "fz": "地獄狂歡"
+    },
+    {
+      "zh": "Barrington",
+      "en": "Barrington",
+      "jp": "第三の愛",
+      "fz": "第三種愛情"
+    },
+    {
+      "zh": "Barry",
+      "en": "Barry",
+      "jp": "最初のステップはあなたを殺します",
+      "fz": "第一步滅了你"
+    },
+    {
+      "zh": "Barsabas",
+      "en": "Barsabas",
+      "jp": "セブンスキング",
+      "fz": "Barsabas"
+    },
+    {
+      "zh": "Bart",
+      "en": "Bart",
+      "jp": "白い馬の男性の神",
+      "fz": "白馬Kiona"
+    },
+    {
+      "zh": "Barth",
+      "en": "Barth",
+      "jp": "私についてたくさん知っている",
+      "fz": "Barth"
+    },
+    {
+      "zh": "Bartha",
+      "en": "Bartha",
+      "jp": "凍った心",
+      "fz": "凍結心"
+    },
+    {
+      "zh": "Bartholomew",
+      "en": "Bartholomew",
+      "jp": "カルダモン年",
+      "fz": "荳蔻年華"
+    },
+    {
+      "zh": "Bartola",
+      "en": "Bartola",
+      "jp": "世界から独立",
+      "fz": "獨立於世"
+    },
+    {
+      "zh": "Barton",
+      "en": "Barton",
+      "jp": "短命の少女",
+      "fz": "Barton"
+    },
+    {
+      "zh": "Bartram",
+      "en": "Bartram",
+      "jp": "簡単な狂信",
+      "fz": "短暫狂熱"
+    },
+    {
+      "zh": "Baruch",
+      "en": "Baruch",
+      "jp": "あなたに微笑む",
+      "fz": "對你微笑"
+    },
+    {
+      "zh": "Bary",
+      "en": "Bary",
+      "jp": "心に嘘をつく",
+      "fz": "對心事說謊"
+    },
+    {
+      "zh": "Bash",
+      "en": "Bash",
+      "jp": "情熱的な氏",
+      "fz": "Bash"
+    },
+    {
+      "zh": "Basil",
+      "en": "Basil",
+      "jp": "気にしないでくれてありがとう",
+      "fz": "多謝你不在乎"
+    },
+    {
+      "zh": "Basilia",
+      "en": "Basilia",
+      "jp": "悪天候",
+      "fz": "惡天候"
+    },
+    {
+      "zh": "Bast",
+      "en": "Bast",
+      "jp": "ファンEr",
+      "fz": "二才叫範兒"
+    },
+    {
+      "zh": "Bastienne",
+      "en": "Bastienne",
+      "jp": "モータル",
+      "fz": "Bastienne"
+    },
+    {
+      "zh": "Bathsheba",
+      "en": "Bathsheba",
+      "jp": "Fanhualian",
+      "fz": "繁花戀"
+    },
+    {
+      "zh": "Baxter",
+      "en": "Baxter",
+      "jp": "繁栄は私とは何の関係もありません",
+      "fz": "繁華與ME無關"
+    },
+    {
+      "zh": "Bayard",
+      "en": "Bayard",
+      "jp": "豊かな夢",
+      "fz": "繁華一場夢"
+    },
+    {
+      "zh": "Baylee",
+      "en": "Baylee",
+      "jp": "悪役の主人公",
+      "fz": "Baylee"
+    },
+    {
+      "zh": "Bayo",
+      "en": "Bayo",
+      "jp": "Lonelyを売る",
+      "fz": "販賣寂寞"
+    },
+    {
+      "zh": "Bea",
+      "en": "Bea",
+      "jp": "防腐剤",
+      "fz": "防腐劑"
+    },
+    {
+      "zh": "Beatrice",
+      "en": "Beatrice",
+      "jp": "防衛線",
+      "fz": "防線"
+    },
+    {
+      "zh": "Beatris",
+      "en": "Beatris",
+      "jp": "フライングピジョンティーザー",
+      "fz": "飛鴿傳情"
+    },
+    {
+      "zh": "Beau",
+      "en": "Beau",
+      "jp": "別れる",
+      "fz": "分手禮"
+    },
+    {
+      "zh": "Beauregard",
+      "en": "Beauregard",
+      "jp": "風と砂",
+      "fz": "風沙迷了眼"
+    },
+    {
+      "zh": "Becca",
+      "en": "Becca",
+      "jp": "風が吹いて逃す",
+      "fz": "風揚起了思念"
+    },
+    {
+      "zh": "Beck",
+      "en": "Beck",
+      "jp": "風と雨の橋",
+      "fz": "風雨橋上"
+    },
+    {
+      "zh": "Becki",
+      "en": "Becki",
+      "jp": "風と波が強すぎる",
+      "fz": "風浪太強"
+    },
+    {
+      "zh": "Becky",
+      "en": "Becky",
+      "jp": "愛好家をカバー",
+      "fz": "封面戀人"
+    },
+    {
+      "zh": "Bede",
+      "en": "Bede",
+      "jp": "浮き沈み",
+      "fz": "Bede"
+    },
+    {
+      "zh": "Bedros",
+      "en": "Bedros",
+      "jp": "スパイシーなストリップを売るために急いで",
+      "fz": "趕去賣辣條"
+    },
+    {
+      "zh": "Bee",
+      "en": "Bee",
+      "jp": "あなたの記憶に感染する",
+      "fz": "感染你旳回憶"
+    },
+    {
+      "zh": "Bel",
+      "en": "Bel",
+      "jp": "経験をありがとう",
+      "fz": "感謝經歷"
+    },
+    {
+      "zh": "Bela",
+      "en": "Bela",
+      "jp": "傲慢な自己",
+      "fz": "Bela"
+    },
+    {
+      "zh": "Belay",
+      "en": "Belay",
+      "jp": "プライドが生まれる",
+      "fz": "高傲與生俱來"
+    },
+    {
+      "zh": "Cadence",
+      "en": "Cadence",
+      "jp": "高く吊るす",
+      "fz": "高高掛起"
+    },
+    {
+      "zh": "Cady",
+      "en": "Cady",
+      "jp": "兄はガオ・フー・シュアイです",
+      "fz": "哥是高富帥"
+    },
+    {
+      "zh": "Cael",
+      "en": "Cael",
+      "jp": "座礁したイルカ",
+      "fz": "擱淺的海豚"
+    },
+    {
+      "zh": "Caesar",
+      "en": "Caesar",
+      "jp": "あなたが欲しいものを手に入れよう",
+      "fz": "Caesar"
+    },
+    {
+      "zh": "Cais",
+      "en": "Cais",
+      "jp": "一緒に行こう",
+      "fz": "Cais"
+    },
+    {
+      "zh": "Caitlin",
+      "en": "Caitlin",
+      "jp": "寂しい私がとても好き",
+      "fz": "孤獨好喜歡ME"
+    },
+    {
+      "zh": "Caitlyn",
+      "en": "Caitlyn",
+      "jp": "Lonelyな患者",
+      "fz": "孤獨患者"
+    },
+    {
+      "zh": "Caius",
+      "en": "Caius",
+      "jp": "Lonely",
+      "fz": "Caius"
+    },
+    {
+      "zh": "Cal",
+      "en": "Cal",
+      "jp": "引きこもった",
+      "fz": "Cal"
+    },
+    {
+      "zh": "Cala",
+      "en": "Cala",
+      "jp": "Guliangは私です",
+      "fz": "菇涼就是ME"
+    },
+    {
+      "zh": "Calandra",
+      "en": "Calandra",
+      "jp": "路地かわいい男の子",
+      "fz": "Calandra"
+    },
+    {
+      "zh": "Calantha",
+      "en": "Calantha",
+      "jp": "骨のエレガンス",
+      "fz": "骨子裡的高雅"
+    },
+    {
+      "zh": "Calder",
+      "en": "Calder",
+      "jp": "物語は続く",
+      "fz": "故事未完待續"
+    },
+    {
+      "zh": "Caldwell",
+      "en": "Caldwell",
+      "jp": "風変わりな恋人",
+      "fz": "怪癖愛人"
+    },
+    {
+      "zh": "Caleb",
+      "en": "Caleb",
+      "jp": "取りつかれすぎて私を責めなさい",
+      "fz": "怪ME過分著迷"
+    },
+    {
+      "zh": "Calhoun",
+      "en": "Calhoun",
+      "jp": "とても協力的であると私を責めなさい",
+      "fz": "怪ME難擁人心"
+    },
+    {
+      "zh": "Calida",
+      "en": "Calida",
+      "jp": "あまりにも多くのドラマで私を責めなさい",
+      "fz": "怪ME戲太多"
+    },
+    {
+      "zh": "Calista",
+      "en": "Calista",
+      "jp": "棺",
+      "fz": "Calista"
+    },
+    {
+      "zh": "Calix",
+      "en": "Calix",
+      "jp": "慣性",
+      "fz": "慣性"
+    },
+    {
+      "zh": "Calixte",
+      "en": "Calixte",
+      "jp": "慣性依存",
+      "fz": "慣性依賴"
+    },
+    {
+      "zh": "Casey",
+      "en": "Casey",
+      "jp": "親友が姿を消した",
+      "fz": "閨蜜消失了"
+    },
+    {
+      "zh": "Cashlin",
+      "en": "Cashlin",
+      "jp": "魅力的な",
+      "fz": "詭魅"
+    },
+    {
+      "zh": "Casimir",
+      "en": "Casimir",
+      "jp": "甘い香りのモクセイ",
+      "fz": "Casimir"
+    },
+    {
+      "zh": "Casondra",
+      "en": "Casondra",
+      "jp": "インペリアルコンキュバイン",
+      "fz": "貴妃"
+    },
+    {
+      "zh": "Caspar",
+      "en": "Caspar",
+      "jp": "廃止",
+      "fz": "過時的人"
+    },
+    {
+      "zh": "Casper",
+      "en": "Casper",
+      "jp": "ウォーキング・デッド",
+      "fz": "行屍走肉"
+    },
+    {
+      "zh": "Cass",
+      "en": "Cass",
+      "jp": "魚の残り物がたくさん",
+      "fz": "好多魚好剩餘"
+    },
+    {
+      "zh": "Cassandra",
+      "en": "Cassandra",
+      "jp": "なぜ待つのか",
+      "fz": "Cassandra"
+    },
+    {
+      "zh": "Cassie",
+      "en": "Cassie",
+      "jp": "なぜ素朴すぎるのか",
+      "fz": "Cassie"
+    },
+    {
+      "zh": "Cassius",
+      "en": "Cassius",
+      "jp": "リバーポーン",
+      "fz": "Cassius"
+    },
+    {
+      "zh": "Cate",
+      "en": "Cate",
+      "jp": "茶色の目",
+      "fz": "Cate"
+    },
+    {
+      "zh": "Cater",
+      "en": "Cater",
+      "jp": "黒い翼のある聖霊",
+      "fz": "黑翅聖靈"
+    },
+    {
+      "zh": "Catherine",
+      "en": "Catherine",
+      "jp": "黒縁のメガネ",
+      "fz": "黑框眼鏡"
+    },
+    {
+      "zh": "Cathi",
+      "en": "Cathi",
+      "jp": "ブラックリストに載っている人",
+      "fz": "黑名單上的人"
+    },
+    {
+      "zh": "Cathleen",
+      "en": "Cathleen",
+      "jp": "黒マンダラ",
+      "fz": "黑色曼陀羅"
+    },
+    {
+      "zh": "Cathy",
+      "en": "Cathy",
+      "jp": "黒年",
+      "fz": "黑色歲月"
+    },
+    {
+      "zh": "Cearo",
+      "en": "Cearo",
+      "jp": "スペードのエース",
+      "fz": "Cearo"
+    },
+    {
+      "zh": "Cece",
+      "en": "Cece",
+      "jp": "ナイトローズ",
+      "fz": "Cece"
+    },
+    {
+      "zh": "Cecil",
+      "en": "Cecil",
+      "jp": "レッドダストシアターマン",
+      "fz": "紅塵看戲人"
+    },
+    {
+      "zh": "Cecilia",
+      "en": "Cecilia",
+      "jp": "美しさも恋をしている",
+      "fz": "紅顏亦蜜戀"
+    },
+    {
+      "zh": "Cindy",
+      "en": "Cindy",
+      "jp": "突然",
+      "fz": "忽然之間"
+    },
+    {
+      "zh": "Cinnamon",
+      "en": "Cinnamon",
+      "jp": "キツネは精霊になりました",
+      "fz": "Cinnamon"
+    },
+    {
+      "zh": "Cira",
+      "en": "Cira",
+      "jp": "虎牙ライブ",
+      "fz": "Cira"
+    },
+    {
+      "zh": "Ciro",
+      "en": "Ciro",
+      "jp": "花を傷つけるのは誰か",
+      "fz": "花落為誰傷"
+    },
+    {
+      "zh": "Cirocco",
+      "en": "Cirocco",
+      "jp": "一生懸命受け入れる",
+      "fz": "懷抱用力"
+    },
+    {
+      "zh": "Cissi",
+      "en": "Cissi",
+      "jp": "涙の海が広がる",
+      "fz": "延伸的淚海"
+    },
+    {
+      "zh": "Claire",
+      "en": "Claire",
+      "jp": "徹底的に悪い",
+      "fz": "壞的徹底"
+    },
+    {
+      "zh": "Clara",
+      "en": "Clara",
+      "jp": "キャットウォークの靴を交換する",
+      "fz": "換雙鞋走貓步"
+    },
+    {
+      "zh": "Clare",
+      "en": "Clare",
+      "jp": "Clare",
+      "fz": "Clare"
+    },
+    {
+      "zh": "Clarence",
+      "en": "Clarence",
+      "jp": "決して色あせない",
+      "fz": "揮灑永不褪色"
+    },
+    {
+      "zh": "Clarissa",
+      "en": "Clarissa",
+      "jp": "もやを取り除くことはできません",
+      "fz": "揮散不了陰霾"
+    },
+    {
+      "zh": "Clark",
+      "en": "Clark",
+      "jp": "思い出が心を貫く",
+      "fz": "回憶刺穿心臟"
+    },
+    {
+      "zh": "Clarke",
+      "en": "Clarke",
+      "jp": "思い出は十分です",
+      "fz": "回憶就足夠"
+    },
+    {
+      "zh": "Claude",
+      "en": "Claude",
+      "jp": "どのくらい私を愛してくれますか",
+      "fz": "會愛ME多久"
+    },
+    {
+      "zh": "Claudette",
+      "en": "Claudette",
+      "jp": "私の心を台無しにし、愛を埋めた",
+      "fz": "毀了心葬了愛"
+    },
+    {
+      "zh": "Claudia",
+      "en": "Claudia",
+      "jp": "ストームシャドー",
+      "fz": "疾風魔影"
+    },
+    {
+      "zh": "Claudine",
+      "en": "Claudine",
+      "jp": "嫉妬は告白です",
+      "fz": "Claudine"
+    },
+    {
+      "zh": "Claudio",
+      "en": "Claudio",
+      "jp": "犠牲",
+      "fz": "Claudio"
+    },
+    {
+      "zh": "Claudius",
+      "en": "Claudius",
+      "jp": "Lonelyな墓",
+      "fz": "寂寞獨陵"
+    },
+    {
+      "zh": "Clay",
+      "en": "Clay",
+      "jp": "Lonely感は非常に目立ちます",
+      "fz": "寂寞很高調"
+    },
+    {
+      "zh": "Conner",
+      "en": "Conner",
+      "jp": "Lonelyな天使",
+      "fz": "Conner"
+    },
+    {
+      "zh": "Connie",
+      "en": "Connie",
+      "jp": "静けさ",
+      "fz": "寂寂無聲"
+    },
+    {
+      "zh": "Connley",
+      "en": "Connley",
+      "jp": "Lonelyは下がる必要はありません",
+      "fz": "寂寞無需落魄"
+    },
+    {
+      "zh": "Connor",
+      "en": "Connor",
+      "jp": "家族の腐った女の子",
+      "fz": "Connor"
+    },
+    {
+      "zh": "Conrad",
+      "en": "Conrad",
+      "jp": "偽りの最愛",
+      "fz": "Conrad"
+    },
+    {
+      "zh": "Conroy",
+      "en": "Conroy",
+      "jp": "休日は圧倒的です",
+      "fz": "Conroy"
+    },
+    {
+      "zh": "Constance",
+      "en": "Constance",
+      "jp": "強い愛",
+      "fz": "堅強的愛戀"
+    },
+    {
+      "zh": "Constantine",
+      "en": "Constantine",
+      "jp": "古い顔",
+      "fz": "江山老顏"
+    },
+    {
+      "zh": "Consuelo",
+      "en": "Consuelo",
+      "jp": "間違えない",
+      "fz": "將錯就錯"
+    },
+    {
+      "zh": "Content",
+      "en": "Content",
+      "jp": "隅の頑固さ",
+      "fz": "角落的倔強"
+    },
+    {
+      "zh": "Conway",
+      "en": "Conway",
+      "jp": "ウサギは猫と恋に落ちる",
+      "fz": "兔子愛上貓"
+    },
+    {
+      "zh": "Cooper",
+      "en": "Cooper",
+      "jp": "私の妻はキャンディーを持っています",
+      "fz": "Cooper"
+    },
+    {
+      "zh": "Copper",
+      "en": "Copper",
+      "jp": "騒ぎ",
+      "fz": "叫囂"
+    },
+    {
+      "zh": "Cora",
+      "en": "Cora",
+      "jp": "通りを見回す",
+      "fz": "街頭張望"
+    },
+    {
+      "zh": "Corabeth",
+      "en": "Corabeth",
+      "jp": "私はあなたの妹です",
+      "fz": "Corabeth"
+    },
+    {
+      "zh": "Corbett",
+      "en": "Corbett",
+      "jp": "妹はあなたのことを気にしない",
+      "fz": "Corbett"
+    },
+    {
+      "zh": "Corbin",
+      "en": "Corbin",
+      "jp": "妹はハンサムです",
+      "fz": "姐很帥"
+    },
+    {
+      "zh": "Dacey",
+      "en": "Dacey",
+      "jp": "シスターのハイヒール",
+      "fz": "Dacey"
+    },
+    {
+      "zh": "Dafydd",
+      "en": "Dafydd",
+      "jp": "今夜の恋愛",
+      "fz": "今夜相思幾許"
+    },
+    {
+      "zh": "Dag",
+      "en": "Dag",
+      "jp": "ゴールデンウィングロック",
+      "fz": "金翅大鵬"
+    },
+    {
+      "zh": "Dagmar",
+      "en": "Dagmar",
+      "jp": "予約された血",
+      "fz": "Dagmar"
+    },
+    {
+      "zh": "Dahila",
+      "en": "Dahila",
+      "jp": "これ以上何もない",
+      "fz": "僅此罷了"
+    },
+    {
+      "zh": "Dahlia",
+      "en": "Dahlia",
+      "jp": "のみに依存",
+      "fz": "僅存依靠"
+    },
+    {
+      "zh": "Daibhidh",
+      "en": "Daibhidh",
+      "jp": "イロンアリュール",
+      "fz": "伊人傾城"
+    },
+    {
+      "zh": "Daisy",
+      "en": "Daisy",
+      "jp": "ヴィオラ顔料",
+      "fz": "堇色素顏"
+    },
+    {
+      "zh": "Dakota",
+      "en": "Dakota",
+      "jp": "涼しい夏の酔った日没",
+      "fz": "涼夏醉夕陽"
+    },
+    {
+      "zh": "Dale",
+      "en": "Dale",
+      "jp": "飽きることなく長い愛",
+      "fz": "久愛不膩"
+    },
+    {
+      "zh": "Daley",
+      "en": "Daley",
+      "jp": "酔った心が痛む",
+      "fz": "Daley"
+    },
+    {
+      "zh": "Dalia",
+      "en": "Dalia",
+      "jp": "老人は夢を去る",
+      "fz": "舊人離夢"
+    },
+    {
+      "zh": "Dalila",
+      "en": "Dalila",
+      "jp": "古い病的な医者",
+      "fz": "舊殤難醫"
+    },
+    {
+      "zh": "Dalit",
+      "en": "Dalit",
+      "jp": "古くからの友人とワイン",
+      "fz": "舊友與酒"
+    },
+    {
+      "zh": "Dallas",
+      "en": "Dallas",
+      "jp": "距離感",
+      "fz": "距離感"
+    },
+    {
+      "zh": "Dalston",
+      "en": "Dalston",
+      "jp": "絶版の男性の神",
+      "fz": "絕版Kiona"
+    },
+    {
+      "zh": "Dalton",
+      "en": "Dalton",
+      "jp": "個性的",
+      "fz": "絕無僅有"
+    },
+    {
+      "zh": "Dalva",
+      "en": "Dalva",
+      "jp": "ばかげて軽薄",
+      "fz": "可笑又輕浮"
+    },
+    {
+      "zh": "Damaris",
+      "en": "Damaris",
+      "jp": "クライアント",
+      "fz": "客戶端"
+    },
+    {
+      "zh": "Damia",
+      "en": "Damia",
+      "jp": "空の女王",
+      "fz": "Damia"
+    },
+    {
+      "zh": "Dayton",
+      "en": "Dayton",
+      "jp": "口頭愛好家",
+      "fz": "口頭愛人"
+    },
+    {
+      "zh": "Dean",
+      "en": "Dean",
+      "jp": "さようなら泣いて",
+      "fz": "哭著再見"
+    },
+    {
+      "zh": "Deana",
+      "en": "Deana",
+      "jp": "明日おめでとう",
+      "fz": "快樂在明天"
+    },
+    {
+      "zh": "Deanna",
+      "en": "Deanna",
+      "jp": "幸せが最初に来る",
+      "fz": "快樂至上"
+    },
+    {
+      "zh": "Deanne",
+      "en": "Deanne",
+      "jp": "フレーム内の思い出",
+      "fz": "相框裡的回憶"
+    },
+    {
+      "zh": "Deb",
+      "en": "Deb",
+      "jp": "ブルードリームムーンシャドウ",
+      "fz": "藍夢月影"
+    },
+    {
+      "zh": "Debbi",
+      "en": "Debbi",
+      "jp": "虐待的な愛情は自己破壊で終わります",
+      "fz": "濫情終自滅"
+    },
+    {
+      "zh": "Debbie",
+      "en": "Debbie",
+      "jp": "オオカミと恋の美しさ",
+      "fz": "狼與美女愛戀"
+    },
+    {
+      "zh": "Debbra",
+      "en": "Debbra",
+      "jp": "さまよう",
+      "fz": "浪跡消磨"
+    },
+    {
+      "zh": "Debby",
+      "en": "Debby",
+      "jp": "長い髪と腰",
+      "fz": "長發及腰"
+    },
+    {
+      "zh": "Debi",
+      "en": "Debi",
+      "jp": "冷たく世界を見てください",
+      "fz": "冷視天下"
+    },
+    {
+      "zh": "Debora",
+      "en": "Debora",
+      "jp": "コールドフロストビューティー",
+      "fz": "Debora"
+    },
+    {
+      "zh": "Deborah",
+      "en": "Deborah",
+      "jp": "冷たい曖昧さ",
+      "fz": "冷心的曖昧"
+    },
+    {
+      "zh": "Debra",
+      "en": "Debra",
+      "jp": "冷たい目",
+      "fz": "Debra"
+    },
+    {
+      "zh": "Debrah",
+      "en": "Debrah",
+      "jp": "Leng Yuehansheng",
+      "fz": "Debrah"
+    },
+    {
+      "zh": "Dee",
+      "en": "Dee",
+      "jp": "冷たい月の詩の魂の埋葬",
+      "fz": "冷月葬詩魂"
+    },
+    {
+      "zh": "Deeann",
+      "en": "Deeann",
+      "jp": "遠く",
+      "fz": "離久遠"
+    },
+    {
+      "zh": "Deena",
+      "en": "Deena",
+      "jp": "リャンジ市",
+      "fz": "涼紀之城"
+    },
+    {
+      "zh": "Deidra",
+      "en": "Deidra",
+      "jp": "見つけるのが難しい2つ",
+      "fz": "兩處難尋"
+    },
+    {
+      "zh": "Deidre",
+      "en": "Deidre",
+      "jp": "燃えるドラゴン",
+      "fz": "烈焰狂龍"
+    },
+    {
+      "zh": "Delphia",
+      "en": "Delphia",
+      "jp": "臨時ゲスト",
+      "fz": "臨時嘉賓"
+    },
+    {
+      "zh": "Delphine",
+      "en": "Delphine",
+      "jp": "背景俳優",
+      "fz": "臨時演員"
+    },
+    {
+      "zh": "Delta",
+      "en": "Delta",
+      "jp": "リンディン",
+      "fz": "Delta"
+    },
+    {
+      "zh": "Delu",
+      "en": "Delu",
+      "jp": "ソウルメイト",
+      "fz": "靈魂伴侶"
+    },
+    {
+      "zh": "Dembe",
+      "en": "Dembe",
+      "jp": "愛されし者",
+      "fz": "良人未歸"
+    },
+    {
+      "zh": "Demetria",
+      "en": "Demetria",
+      "jp": "午前2時半",
+      "fz": "凌晨兩點半"
+    },
+    {
+      "zh": "Demetrius",
+      "en": "Demetrius",
+      "jp": "乱雑な美しさ",
+      "fz": "凌亂美"
+    },
+    {
+      "zh": "Dena",
+      "en": "Dena",
+      "jp": "泣かせて",
+      "fz": "Dena"
+    },
+    {
+      "zh": "Denali",
+      "en": "Denali",
+      "jp": "ポップナイーブ",
+      "fz": "Denali"
+    },
+    {
+      "zh": "Deneen",
+      "en": "Deneen",
+      "jp": "しだれひまわり",
+      "fz": "流淚的向日葵"
+    },
+    {
+      "zh": "Denice",
+      "en": "Denice",
+      "jp": "つかの間の目",
+      "fz": "流年隻眼"
+    },
+    {
+      "zh": "Deniece",
+      "en": "Deniece",
+      "jp": "ドラゴンオーバーロード",
+      "fz": "龍騰霸主"
+    },
+    {
+      "zh": "Denis",
+      "en": "Denis",
+      "jp": "道はまだ長いです、横行しないでください",
+      "fz": "路還長別猖狂"
+    },
+    {
+      "zh": "Denise",
+      "en": "Denise",
+      "jp": "拘束されていない、拘束されていない",
+      "fz": "落魄瀟灑"
+    },
+    {
+      "zh": "Denna",
+      "en": "Denna",
+      "jp": "マクダル",
+      "fz": "麥兜兜"
+    },
+    {
+      "zh": "Dennis",
+      "en": "Dennis",
+      "jp": "かわいいはさみの手",
+      "fz": "賣萌的剪刀手"
+    },
+    {
+      "zh": "Dennise",
+      "en": "Dennise",
+      "jp": "まんじゅうさわ",
+      "fz": "曼珠沙華"
+    },
+    {
+      "zh": "Denny",
+      "en": "Denny",
+      "jp": "もうME慢できない",
+      "fz": "沒力氣再承受"
+    },
+    {
+      "zh": "Denton",
+      "en": "Denton",
+      "jp": "愛も憎しみもない",
+      "fz": "沒愛沒恨"
+    },
+    {
+      "zh": "Denver",
+      "en": "Denver",
+      "jp": "安全でない子供紙",
+      "fz": "沒安全的孩紙"
+    },
+    {
+      "zh": "Eadweard",
+      "en": "Eadweard",
+      "jp": "ハートレス",
+      "fz": "沒心沒肺"
+    },
+    {
+      "zh": "Eager",
+      "en": "Eager",
+      "jp": "何もない",
+      "fz": "沒品"
+    },
+    {
+      "zh": "Earl",
+      "en": "Earl",
+      "jp": "ファンなし",
+      "fz": "沒有範兒"
+    },
+    {
+      "zh": "Earlean",
+      "en": "Earlean",
+      "jp": "あなたが野心的でない限り",
+      "fz": "只要你沒野心"
+    },
+    {
+      "zh": "Earlene",
+      "en": "Earlene",
+      "jp": "梅川クールパープル",
+      "fz": "Earlene"
+    },
+    {
+      "zh": "Earley",
+      "en": "Earley",
+      "jp": "メッシ",
+      "fz": "Earley"
+    },
+    {
+      "zh": "Earline",
+      "en": "Earline",
+      "jp": "美容Nianhuaxiao",
+      "fz": "Earline"
+    },
+    {
+      "zh": "Early",
+      "en": "Early",
+      "jp": "Lonelyの怪人",
+      "fz": "Early"
+    },
+    {
+      "zh": "Earnestine",
+      "en": "Earnestine",
+      "jp": "ドアのバイオリン",
+      "fz": "門口的小提琴"
+    },
+    {
+      "zh": "Eartha",
+      "en": "Eartha",
+      "jp": "かわいい女の子の女神",
+      "fz": "Eartha"
+    },
+    {
+      "zh": "Easter",
+      "en": "Easter",
+      "jp": "萌え卿は世界一",
+      "fz": "Easter"
+    },
+    {
+      "zh": "Easton",
+      "en": "Easton",
+      "jp": "夢",
+      "fz": "夢"
+    },
+    {
+      "zh": "Ebenezer",
+      "en": "Ebenezer",
+      "jp": "Maximilianを握りなさい",
+      "fz": "堅守的Maximilian"
+    },
+    {
+      "zh": "Eboni",
+      "en": "Eboni",
+      "jp": "孟羅南陰",
+      "fz": "夢若南音"
+    },
+    {
+      "zh": "Ebony",
+      "en": "Ebony",
+      "jp": "夢の城",
+      "fz": "夢想城堡"
+    },
+    {
+      "zh": "Ed",
+      "en": "Ed",
+      "jp": "夢とシャオヤオ",
+      "fz": "夢影逍遙"
+    },
+    {
+      "zh": "Eddie",
+      "en": "Eddie",
+      "jp": "Mengyu Xiyuan",
+      "fz": "夢語惜緣"
+    },
+    {
+      "zh": "Eddy",
+      "en": "Eddy",
+      "jp": "あなたに取りつかれている",
+      "fz": "迷戀你一場"
+    },
+    {
+      "zh": "Eden",
+      "en": "Eden",
+      "jp": "酔っ払った",
+      "fz": "Eden"
+    },
+    {
+      "zh": "Edgar",
+      "en": "Edgar",
+      "jp": "恥ずかしい",
+      "fz": "Edgar"
+    },
+    {
+      "zh": "Eideard",
+      "en": "Eideard",
+      "jp": "ニャーニャーロリータ",
+      "fz": "喵喵蘿莉"
+    },
+    {
+      "zh": "Eileen",
+      "en": "Eileen",
+      "jp": "あなたが説明しない秒",
+      "fz": "秒你不解釋"
+    },
+    {
+      "zh": "Eilis",
+      "en": "Eilis",
+      "jp": "あなたの傲慢さをスパイクします",
+      "fz": "秒殺你的自大"
+    },
+    {
+      "zh": "Eitan",
+      "en": "Eitan",
+      "jp": "有名なダイヤモンド",
+      "fz": "名鑽"
+    },
+    {
+      "zh": "Elaine",
+      "en": "Elaine",
+      "jp": "来年今日",
+      "fz": "Elaine"
+    },
+    {
+      "zh": "Elam",
+      "en": "Elam",
+      "jp": "賢いお嬢様",
+      "fz": "Elam"
+    },
+    {
+      "zh": "Elan",
+      "en": "Elan",
+      "jp": "山羊座ジェミニ",
+      "fz": "摩羯座雙子座"
+    },
+    {
+      "zh": "Elbert",
+      "en": "Elbert",
+      "jp": "悪魔の入札",
+      "fz": "魔鬼溫柔"
+    },
+    {
+      "zh": "Elda",
+      "en": "Elda",
+      "jp": "マジックスター",
+      "fz": "Elda"
+    },
+    {
+      "zh": "Elden",
+      "en": "Elden",
+      "jp": "奇妙なLonely",
+      "fz": "Elden"
+    },
+    {
+      "zh": "Eldon",
+      "en": "Eldon",
+      "jp": "あなたを愛することはこれ以上ありません",
+      "fz": "莫過於愛你"
+    },
+    {
+      "zh": "Eldora",
+      "en": "Eldora",
+      "jp": "若い人をいじめないでください",
+      "fz": "莫欺少年窮"
+    },
+    {
+      "zh": "Eldridge",
+      "en": "Eldridge",
+      "jp": "取りつかれないでください",
+      "fz": "莫再執迷不悟"
+    },
+    {
+      "zh": "Eleanor",
+      "en": "Eleanor",
+      "jp": "むべい",
+      "fz": "Eleanor"
+    },
+    {
+      "zh": "Eleanora",
+      "en": "Eleanora",
+      "jp": "トワイライトイロン",
+      "fz": "Eleanora"
+    },
+    {
+      "zh": "Elease",
+      "en": "Elease",
+      "jp": "人生を愛する",
+      "fz": "拿命去愛"
+    },
+    {
+      "zh": "Eleazer",
+      "en": "Eleazer",
+      "jp": "未来のために戦う",
+      "fz": "拿命去拼未來"
+    },
+    {
+      "zh": "Electra",
+      "en": "Electra",
+      "jp": "私が花嫁介添人であることは残念です",
+      "fz": "Electra"
+    },
+    {
+      "zh": "Elena",
+      "en": "Elena",
+      "jp": "あの誇り高き心",
+      "fz": "那顆驕傲的心"
+    },
+    {
+      "zh": "Elenora",
+      "en": "Elenora",
+      "jp": "言葉では言い表せない痛み",
+      "fz": "難以言語的痛"
+    },
+    {
+      "zh": "Emanuel",
+      "en": "Emanuel",
+      "jp": "ナイリバーブリッジがあなたを待っています",
+      "fz": "奈河橋等你"
+    },
+    {
+      "zh": "Emanuele",
+      "en": "Emanuele",
+      "jp": "奈良の鹿",
+      "fz": "Emanuele"
+    },
+    {
+      "zh": "Emele",
+      "en": "Emele",
+      "jp": "男の歌",
+      "fz": "Emele"
+    },
+    {
+      "zh": "Emelia",
+      "en": "Emelia",
+      "jp": "男は傲慢でなければならない",
+      "fz": "男人就要傲氣"
+    },
+    {
+      "zh": "Emera",
+      "en": "Emera",
+      "jp": "サウスショアユース",
+      "fz": "Emera"
+    },
+    {
+      "zh": "Emerald",
+      "en": "Emerald",
+      "jp": "必然的に深刻",
+      "fz": "難免認真"
+    },
+    {
+      "zh": "Emerson",
+      "en": "Emerson",
+      "jp": "静かな月明かりの夜",
+      "fz": "寂靜的月夜"
+    },
+    {
+      "zh": "Emery",
+      "en": "Emery",
+      "jp": "あなたの愛は行き過ぎです",
+      "fz": "你的愛太牽強"
+    },
+    {
+      "zh": "Emil",
+      "en": "Emil",
+      "jp": "許せない",
+      "fz": "你不可原諒"
+    },
+    {
+      "zh": "Emilee",
+      "en": "Emilee",
+      "jp": "あなたと私はもうあなたに会いません",
+      "fz": "你ME不再見"
+    },
+    {
+      "zh": "Emilg",
+      "en": "Emilg",
+      "jp": "あなたは古い夢です",
+      "fz": "你是舊夢"
+    },
+    {
+      "zh": "Emilia",
+      "en": "Emilia",
+      "jp": "心が嘘をついている",
+      "fz": "心臟在說謊"
+    },
+    {
+      "zh": "Emilie",
+      "en": "Emilie",
+      "jp": "あなたは去り、失恋しました",
+      "fz": "Emilie"
+    },
+    {
+      "zh": "Emilio",
+      "en": "Emilio",
+      "jp": "匿名の友達",
+      "fz": "Emilio"
+    },
+    {
+      "zh": "Emily",
+      "en": "Emily",
+      "jp": "今年の俳優",
+      "fz": "年度演員"
+    },
+    {
+      "zh": "Emlyn",
+      "en": "Emlyn",
+      "jp": "レモン風味の魚",
+      "fz": "檸檬味的魚"
+    },
+    {
+      "zh": "Emma",
+      "en": "Emma",
+      "jp": "地方代表",
+      "fz": "農村大代表"
+    },
+    {
+      "zh": "Emmanuel",
+      "en": "Emmanuel",
+      "jp": "クイーンズブレイド",
+      "fz": "Emmanuel"
+    },
+    {
+      "zh": "Emmeline",
+      "en": "Emmeline",
+      "jp": "女の子はオオカミです",
+      "fz": "Emmeline"
+    },
+    {
+      "zh": "Emmet",
+      "en": "Emmet",
+      "jp": "女性は横暴であるべきです",
+      "fz": "女人本該霸氣"
+    },
+    {
+      "zh": "Ernie",
+      "en": "Ernie",
+      "jp": "クイーンダイヤモンドハート",
+      "fz": "女王鑽石心"
+    },
+    {
+      "zh": "Ernst",
+      "en": "Ernst",
+      "jp": "女性の銀が持つべきもの",
+      "fz": "女銀該有的範"
+    },
+    {
+      "zh": "Errol",
+      "en": "Errol",
+      "jp": "あなたが恐れているのは何ですか",
+      "fz": "怕什麼"
+    },
+    {
+      "zh": "Erroll",
+      "en": "Erroll",
+      "jp": "私の考えはなくなったのではないかと思います",
+      "fz": "怕思緒走了光"
+    },
+    {
+      "zh": "Erskine",
+      "en": "Erskine",
+      "jp": "リンガーとリンガー",
+      "fz": "Erskine"
+    },
+    {
+      "zh": "Ervin",
+      "en": "Ervin",
+      "jp": "夜遅くまで延々とさまよう",
+      "fz": "徘徊無盡深夜"
+    },
+    {
+      "zh": "Erving",
+      "en": "Erving",
+      "jp": "反逆は本能ではありません",
+      "fz": "Erving"
+    },
+    {
+      "zh": "Erwin",
+      "en": "Erwin",
+      "jp": "反抗的なモナリザ",
+      "fz": "叛逆蒙娜麗莎"
+    },
+    {
+      "zh": "Eryk",
+      "en": "Eryk",
+      "jp": "最長の告白",
+      "fz": "最長情的告白"
+    },
+    {
+      "zh": "Esben",
+      "en": "Esben",
+      "jp": "あなたをからかう",
+      "fz": "Esben"
+    },
+    {
+      "zh": "Eshe",
+      "en": "Eshe",
+      "jp": "Pei Zi Hanxue",
+      "fz": "Eshe"
+    },
+    {
+      "zh": "Esma",
+      "en": "Esma",
+      "jp": "オオカミの服を着た羊",
+      "fz": "披著狼皮的羊"
+    },
+    {
+      "zh": "Esme",
+      "en": "Esme",
+      "jp": "水のように平野",
+      "fz": "Esme"
+    },
+    {
+      "zh": "Esmeralda",
+      "en": "Esmeralda",
+      "jp": "ポーカーかわいい顔",
+      "fz": "撲克萌臉"
+    },
+    {
+      "zh": "Essa",
+      "en": "Essa",
+      "jp": "ブリークナイト",
+      "fz": "淒涼的夜"
+    },
+    {
+      "zh": "Essie",
+      "en": "Essie",
+      "jp": "カタツムリに乗って女の子を探す",
+      "fz": "騎著蝸牛找妞"
+    },
+    {
+      "zh": "Esta",
+      "en": "Esta",
+      "jp": "サイクリストの子猫",
+      "fz": "騎單車的小貓"
+    },
+    {
+      "zh": "Estella",
+      "en": "Estella",
+      "jp": "あなたの優しさを絞め殺す",
+      "fz": "掐死你的溫柔"
+    },
+    {
+      "zh": "Estelle",
+      "en": "Estelle",
+      "jp": "私は優しいとは思わない",
+      "fz": "別以為ME溫柔"
+    },
+    {
+      "zh": "Esther",
+      "en": "Esther",
+      "jp": "不文律",
+      "fz": "潛規則"
+    },
+    {
+      "zh": "Fabian",
+      "en": "Fabian",
+      "jp": "浅い時間",
+      "fz": "淺時光"
+    },
+    {
+      "zh": "Fabiola",
+      "en": "Fabiola",
+      "jp": "浅い湾",
+      "fz": "淺灣"
+    },
+    {
+      "zh": "Fabion",
+      "en": "Fabion",
+      "jp": "浅い記憶",
+      "fz": "淺憶"
+    },
+    {
+      "zh": "Fachnan",
+      "en": "Fachnan",
+      "jp": "強い笑顔",
+      "fz": "強顏歡笑"
+    },
+    {
+      "zh": "Fachtna",
+      "en": "Fachtna",
+      "jp": "スパイシーなストリップをつかんで逃げる",
+      "fz": "搶了辣條就跑"
+    },
+    {
+      "zh": "Fae",
+      "en": "Fae",
+      "jp": "孟婷のスープをつかむ",
+      "fz": "搶孟婆湯"
+    },
+    {
+      "zh": "Faie",
+      "en": "Faie",
+      "jp": "そして、用途は何ですか",
+      "fz": "Faie"
+    },
+    {
+      "zh": "Fainche",
+      "en": "Fainche",
+      "jp": "キス私は走らなかった",
+      "fz": "親ME沒跑"
+    },
+    {
+      "zh": "Fairfax",
+      "en": "Fairfax",
+      "jp": "青年まつり",
+      "fz": "Fairfax"
+    },
+    {
+      "zh": "Fairie",
+      "en": "Fairie",
+      "jp": "若者は信頼できない",
+      "fz": "青春就不靠譜"
+    },
+    {
+      "zh": "Fairy",
+      "en": "Fairy",
+      "jp": "青年期の動揺",
+      "fz": "青春期躁動症"
+    },
+    {
+      "zh": "Felissa",
+      "en": "Felissa",
+      "jp": "ユースデオドラント",
+      "fz": "青春攝魂藥"
+    },
+    {
+      "zh": "Felix",
+      "en": "Felix",
+      "jp": "若者は犬に餌をやった",
+      "fz": "青春餵了狗"
+    },
+    {
+      "zh": "Felton",
+      "en": "Felton",
+      "jp": "青春シンドローム",
+      "fz": "青春綜合症"
+    },
+    {
+      "zh": "Fenton",
+      "en": "Fenton",
+      "jp": "あなたの時間を過ごす",
+      "fz": "傾盡時光"
+    },
+    {
+      "zh": "Ferd",
+      "en": "Ferd",
+      "jp": "クリアランス処理",
+      "fz": "清倉處理"
+    },
+    {
+      "zh": "Ferdinand",
+      "en": "Ferdinand",
+      "jp": "清風子",
+      "fz": "Ferdinand"
+    },
+    {
+      "zh": "Fergus",
+      "en": "Fergus",
+      "jp": "直立は傲慢ではありません",
+      "fz": "Fergus"
+    },
+    {
+      "zh": "Ferguson",
+      "en": "Ferguson",
+      "jp": "感情的な有毒な骨",
+      "fz": "情毒蝕骨"
+    },
+    {
+      "zh": "Fern",
+      "en": "Fern",
+      "jp": "愛の言葉はあなたに聞いて欲しいだけです",
+      "fz": "情話只願你聽"
+    },
+    {
+      "zh": "Fernanado",
+      "en": "Fernanado",
+      "jp": "無言の恋人",
+      "fz": "情人無話"
+    },
+    {
+      "zh": "Fernanda",
+      "en": "Fernanda",
+      "jp": "感情的なコントロール",
+      "fz": "情緒控"
+    },
+    {
+      "zh": "Ferne",
+      "en": "Ferne",
+      "jp": "波のような愛情",
+      "fz": "Ferne"
+    },
+    {
+      "zh": "Fernella",
+      "en": "Fernella",
+      "jp": "私をザイと呼んでください",
+      "fz": "請叫ME阿宅"
+    },
+    {
+      "zh": "Ferrell",
+      "en": "Ferrell",
+      "jp": "不在の恋人",
+      "fz": "Ferrell"
+    },
+    {
+      "zh": "Ferris",
+      "en": "Ferris",
+      "jp": "限られた熱意",
+      "fz": "熱情有限"
+    },
+    {
+      "zh": "Ferrol",
+      "en": "Ferrol",
+      "jp": "熱血の怒っている若者",
+      "fz": "熱血憤青"
+    },
+    {
+      "zh": "Ferryn",
+      "en": "Ferryn",
+      "jp": "少年精神",
+      "fz": "少年心氣"
+    },
+    {
+      "zh": "Festus",
+      "en": "Festus",
+      "jp": "混雑した",
+      "fz": "人潮擁擠"
+    },
+    {
+      "zh": "Fiachina",
+      "en": "Fiachina",
+      "jp": "混雑しました",
+      "fz": "人潮擠死你"
+    },
+    {
+      "zh": "Fiachra",
+      "en": "Fiachra",
+      "jp": "人生はとても不安です",
+      "fz": "Fiachra"
+    },
+    {
+      "zh": "Florinda",
+      "en": "Florinda",
+      "jp": "ニューハーフには個性があります",
+      "fz": "人妖有個性"
+    },
+    {
+      "zh": "Florrie",
+      "en": "Florrie",
+      "jp": "酔った夢",
+      "fz": "人醉夢未碎"
+    },
+    {
+      "zh": "Florry",
+      "en": "Florry",
+      "jp": "私を認識",
+      "fz": "認清ME"
+    },
+    {
+      "zh": "Floss",
+      "en": "Floss",
+      "jp": "意図的で無謀",
+      "fz": "任性不認命"
+    },
+    {
+      "zh": "Flossie",
+      "en": "Flossie",
+      "jp": "ジャーナル",
+      "fz": "日記"
+    },
+    {
+      "zh": "Flour",
+      "en": "Flour",
+      "jp": "ブラックハンドを称える",
+      "fz": "榮譽黑手"
+    },
+    {
+      "zh": "Flower",
+      "en": "Flower",
+      "jp": "すべての不満に対応する",
+      "fz": "容納所有委屈"
+    },
+    {
+      "zh": "Floy",
+      "en": "Floy",
+      "jp": "外観",
+      "fz": "容顏"
+    },
+    {
+      "zh": "Floyd",
+      "en": "Floyd",
+      "jp": "優しさのキラー",
+      "fz": "柔情殺手"
+    },
+    {
+      "zh": "Francois",
+      "en": "Francois",
+      "jp": "優しさは水のようですか？",
+      "fz": "柔情似水麼"
+    },
+    {
+      "zh": "Francoise",
+      "en": "Francoise",
+      "jp": "ここに長く住んでいる",
+      "fz": "Francoise"
+    },
+    {
+      "zh": "Frank",
+      "en": "Frank",
+      "jp": "自由で簡単な男",
+      "fz": "灑脫的男人"
+    },
+    {
+      "zh": "Franki",
+      "en": "Franki",
+      "jp": "3フィートのヤオキン",
+      "fz": "三尺瑤琴"
+    },
+    {
+      "zh": "Franklin",
+      "en": "Franklin",
+      "jp": "3〜7年",
+      "fz": "Franklin"
+    },
+    {
+      "zh": "Franklyn",
+      "en": "Franklyn",
+      "jp": "センムーウォームライト",
+      "fz": "Franklyn"
+    },
+    {
+      "zh": "Franklynn",
+      "en": "Franklynn",
+      "jp": "戦勇。暖かい木",
+      "fz": "森嶼暖樹"
+    },
+    {
+      "zh": "Franne",
+      "en": "Franne",
+      "jp": "メモリを削除する",
+      "fz": "刪除式記憶"
+    },
+    {
+      "zh": "Frannie",
+      "en": "Frannie",
+      "jp": "気まぐれな夢想家",
+      "fz": "善變夢想家"
+    },
+    {
+      "zh": "Franza",
+      "en": "Franza",
+      "jp": "良い学生",
+      "fz": "Franza"
+    },
+    {
+      "zh": "Frasier",
+      "en": "Frasier",
+      "jp": "怪MEは歌になりました",
+      "fz": "傷已成曲"
+    },
+    {
+      "zh": "Frayn",
+      "en": "Frayn",
+      "jp": "座って注意を向ける",
+      "fz": "Frayn"
+    },
+    {
+      "zh": "Fraze",
+      "en": "Fraze",
+      "jp": "少年パックカエル",
+      "fz": "Fraze"
+    },
+    {
+      "zh": "Frazer",
+      "en": "Frazer",
+      "jp": "10代の若者は泣かない",
+      "fz": "Frazer"
+    },
+    {
+      "zh": "Freca",
+      "en": "Freca",
+      "jp": "非自発的",
+      "fz": "Freca"
+    },
+    {
+      "zh": "Fred",
+      "en": "Fred",
+      "jp": "深い完璧主義",
+      "fz": "深度完美主義"
+    },
+    {
+      "zh": "Freda",
+      "en": "Freda",
+      "jp": "深海魚",
+      "fz": "深海一尾魚"
+    },
+    {
+      "zh": "Freddie",
+      "en": "Freddie",
+      "jp": "バイバイ",
+      "fz": "深擁再見"
+    },
+    {
+      "zh": "Freddrika",
+      "en": "Freddrika",
+      "jp": "私をよく知っている",
+      "fz": "Freddrika"
+    },
+    {
+      "zh": "Freddy",
+      "en": "Freddy",
+      "jp": "神経",
+      "fz": "神經"
+    },
+    {
+      "zh": "Gearldine",
+      "en": "Gearldine",
+      "jp": "神経リーダー",
+      "fz": "神經領袖"
+    },
+    {
+      "zh": "Geena",
+      "en": "Geena",
+      "jp": "死んでごめんなさい",
+      "fz": "生不對死不起"
+    },
+    {
+      "zh": "Gelsey",
+      "en": "Gelsey",
+      "jp": "見知らぬ人から遠ざける",
+      "fz": "Gelsey"
+    },
+    {
+      "zh": "Gena",
+      "en": "Gena",
+      "jp": "愛はない",
+      "fz": "生無可戀"
+    },
+    {
+      "zh": "Gene",
+      "en": "Gene",
+      "jp": "本来の涼しさ",
+      "fz": "生性涼薄"
+    },
+    {
+      "zh": "Genet",
+      "en": "Genet",
+      "jp": "シェンゲの寒い夜は若い",
+      "fz": "Genet"
+    },
+    {
+      "zh": "Geneva",
+      "en": "Geneva",
+      "jp": "聖人",
+      "fz": "聖女"
+    },
+    {
+      "zh": "Genevieve",
+      "en": "Genevieve",
+      "jp": "心を失う",
+      "fz": "Genevieve"
+    },
+    {
+      "zh": "Genna",
+      "en": "Genna",
+      "jp": "欲求不満",
+      "fz": "Genna"
+    },
+    {
+      "zh": "Genny",
+      "en": "Genny",
+      "jp": "10年は短くない",
+      "fz": "Genny"
+    },
+    {
+      "zh": "Geno",
+      "en": "Geno",
+      "jp": "10年後に離れないでください",
+      "fz": "十年了你別走"
+    },
+    {
+      "zh": "Gentle",
+      "en": "Gentle",
+      "jp": "終了、時間切れ",
+      "fz": "時光末路"
+    },
+    {
+      "zh": "Geoff",
+      "en": "Geoff",
+      "jp": "失われた時間",
+      "fz": "時光瘦了"
+    },
+    {
+      "zh": "Geordi",
+      "en": "Geordi",
+      "jp": "時間は戻ってくるのを忘れています",
+      "fz": "時光忘記回來"
+    },
+    {
+      "zh": "George",
+      "en": "George",
+      "jp": "時間愛好家",
+      "fz": "時間愛人"
+    },
+    {
+      "zh": "Georgea",
+      "en": "Georgea",
+      "jp": "メモリーイレーサー",
+      "fz": "記憶的橡皮擦"
+    },
+    {
+      "zh": "Georgeanne",
+      "en": "Georgeanne",
+      "jp": "時間老人",
+      "fz": "時光老人"
+    },
+    {
+      "zh": "Georgeia",
+      "en": "Georgeia",
+      "jp": "私のために戻って",
+      "fz": "時光為ME倒流"
+    },
+    {
+      "zh": "Georgette",
+      "en": "Georgette",
+      "jp": "世界には私しかいない",
+      "fz": "世上只一個ME"
+    },
+    {
+      "zh": "Georgia",
+      "en": "Georgia",
+      "jp": "世界は本のようなものです",
+      "fz": "世事如書"
+    },
+    {
+      "zh": "Gerladine",
+      "en": "Gerladine",
+      "jp": "運命ではなく夢",
+      "fz": "是夢不是命"
+    },
+    {
+      "zh": "Gerline",
+      "en": "Gerline",
+      "jp": "王様ですか",
+      "fz": "Gerline"
+    },
+    {
+      "zh": "Gerlisa",
+      "en": "Gerlisa",
+      "jp": "若者を解放する",
+      "fz": "釋青春"
+    },
+    {
+      "zh": "Germain",
+      "en": "Germain",
+      "jp": "安心した",
+      "fz": "釋然"
+    },
+    {
+      "zh": "Germaine",
+      "en": "Germaine",
+      "jp": "貪欲な妖精",
+      "fz": "噬魔仙靈"
+    },
+    {
+      "zh": "Gerold",
+      "en": "Gerold",
+      "jp": "長生きする数学",
+      "fz": "數學萬歲"
+    },
+    {
+      "zh": "Gerri",
+      "en": "Gerri",
+      "jp": "スカムを愛したことのない人",
+      "fz": "誰沒愛過人渣"
+    },
+    {
+      "zh": "Gerridine",
+      "en": "Gerridine",
+      "jp": "誰が永遠に生きることができるか",
+      "fz": "誰能久處不厭"
+    },
+    {
+      "zh": "Gerrie",
+      "en": "Gerrie",
+      "jp": "誰が若者を描くのか",
+      "fz": "誰來描繪青春"
+    },
+    {
+      "zh": "Gerrilynn",
+      "en": "Gerrilynn",
+      "jp": "きれいな空を洗った",
+      "fz": "Gerrilynn"
+    },
+    {
+      "zh": "Gerrit",
+      "en": "Gerrit",
+      "jp": "悲しいことではないと言う",
+      "fz": "說好不憂傷"
+    },
+    {
+      "zh": "Gerry",
+      "en": "Gerry",
+      "jp": "体重を減らして肉を怖がらせると言われています",
+      "fz": "說減肥嚇嚇肉"
+    },
+    {
+      "zh": "Gertie",
+      "en": "Gertie",
+      "jp": "のように言う",
+      "fz": "說喜歡"
+    },
+    {
+      "zh": "Gertrude",
+      "en": "Gertrude",
+      "jp": "Heartache",
+      "fz": "Gertrude"
+    },
+    {
+      "zh": "Gervase",
+      "en": "Gervase",
+      "jp": "ピアスの痛み",
+      "fz": "Gervase"
+    },
+    {
+      "zh": "Gibson",
+      "en": "Gibson",
+      "jp": "雨を楽しむ4つの方向",
+      "fz": "四方賞晴雨"
+    },
+    {
+      "zh": "Gideon",
+      "en": "Gideon",
+      "jp": "4年間のキキョウ",
+      "fz": "Gideon"
+    },
+    {
+      "zh": "Gidget",
+      "en": "Gidget",
+      "jp": "パナソニックはバケツの匂いを嗅ぐ",
+      "fz": "松下聞桶子"
+    },
+    {
+      "zh": "Gifford",
+      "en": "Gifford",
+      "jp": "捜狗は百度ほど良くない",
+      "fz": "Gifford"
+    },
+    {
+      "zh": "Gigi",
+      "en": "Gigi",
+      "jp": "Su Nianli",
+      "fz": "蘇念璃"
+    },
+    {
+      "zh": "Giovvana",
+      "en": "Giovvana",
+      "jp": "レイマン・イン・ラン",
+      "fz": "Giovvana"
+    },
+    {
+      "zh": "Girdie",
+      "en": "Girdie",
+      "jp": "プレーンメイク",
+      "fz": "素妝"
+    },
+    {
+      "zh": "Gisela",
+      "en": "Gisela",
+      "jp": "占い",
+      "fz": "Gisela"
+    },
+    {
+      "zh": "Gisele",
+      "en": "Gisele",
+      "jp": "風と共に行く",
+      "fz": "隨風而去"
+    },
+    {
+      "zh": "Giselle",
+      "en": "Giselle",
+      "jp": "目立たないようにしてください",
+      "fz": "隨意低調"
+    },
+    {
+      "zh": "Gita",
+      "en": "Gita",
+      "jp": "時間の痕跡なし",
+      "fz": "歲月無痕"
+    },
+    {
+      "zh": "Gitel",
+      "en": "Gitel",
+      "jp": "沈黙の年",
+      "fz": "歲月無聲"
+    },
+    {
+      "zh": "Githa",
+      "en": "Githa",
+      "jp": "時間は歌のようではありません",
+      "fz": "歲月並非如歌"
+    },
+    {
+      "zh": "Gittel",
+      "en": "Gittel",
+      "jp": "ダイヤモンドのような涙",
+      "fz": "碎淚如鑽"
+    },
+    {
+      "zh": "Giuseppe",
+      "en": "Giuseppe",
+      "jp": "台北空港",
+      "fz": "台北的機場"
+    },
+    {
+      "zh": "Giva",
+      "en": "Giva",
+      "jp": "眉を上げて雪を見る",
+      "fz": "抬眉見雪"
+    },
+    {
+      "zh": "Giza",
+      "en": "Giza",
+      "jp": "弱すぎる",
+      "fz": "太過軟弱"
+    },
+    {
+      "zh": "Gizi",
+      "en": "Gizi",
+      "jp": "強すぎると弱い",
+      "fz": "太堅強是軟弱"
+    },
+    {
+      "zh": "Gladyce",
+      "en": "Gladyce",
+      "jp": "圧倒的すぎる",
+      "fz": "Gladyce"
+    },
+    {
+      "zh": "Gladys",
+      "en": "Gladys",
+      "jp": "現実的すぎる",
+      "fz": "太過逼真"
+    },
+    {
+      "zh": "Gleda",
+      "en": "Gleda",
+      "jp": "太陽は月を理解していません",
+      "fz": "太陽不懂月亮"
+    },
+    {
+      "zh": "Glen",
+      "en": "Glen",
+      "jp": "シュガーモンク",
+      "fz": "Glen"
+    },
+    {
+      "zh": "Glenda",
+      "en": "Glenda",
+      "jp": "ピーチケーキの女の子",
+      "fz": "Glenda"
+    },
+    {
+      "zh": "Glendine",
+      "en": "Glendine",
+      "jp": "プラム風味のキス",
+      "fz": "話梅味的吻"
+    },
+    {
+      "zh": "Glendon",
+      "en": "Glendon",
+      "jp": "驚異的な存在になるために生まれた",
+      "fz": "Glendon"
+    },
+    {
+      "zh": "Godfrey",
+      "en": "Godfrey",
+      "jp": "誰にも負けない",
+      "fz": "天下無雙"
+    },
+    {
+      "zh": "Golda",
+      "en": "Golda",
+      "jp": "路地を照らす",
+      "fz": "挑燈照巷口"
+    },
+    {
+      "zh": "Goldie",
+      "en": "Goldie",
+      "jp": "控えめなゴージャス",
+      "fz": "低調的華麗"
+    },
+    {
+      "zh": "Goldy",
+      "en": "Goldy",
+      "jp": "行方不明をやめなさい",
+      "fz": "Goldy"
+    },
+    {
+      "zh": "Gomer",
+      "en": "Gomer",
+      "jp": "コンパニオンピロー",
+      "fz": "Gomer"
+    },
+    {
+      "zh": "Gonzalo",
+      "en": "Gonzalo",
+      "jp": "子供の頃に殴られた",
+      "fz": "童年捱的打"
+    },
+    {
+      "zh": "Gord",
+      "en": "Gord",
+      "jp": "パレフル",
+      "fz": "Gord"
+    },
+    {
+      "zh": "Gordie",
+      "en": "Gordie",
+      "jp": "ユナの街",
+      "fz": "Gordie"
+    },
+    {
+      "zh": "Gordon",
+      "en": "Gordon",
+      "jp": "私の腕に投げ込む",
+      "fz": "投ME懷裡"
+    },
+    {
+      "zh": "Gordy",
+      "en": "Gordy",
+      "jp": "圧倒的",
+      "fz": "Gordy"
+    },
+    {
+      "zh": "Gore",
+      "en": "Gore",
+      "jp": "うさぎ気になる赤い目",
+      "fz": "兔子急紅眼"
+    },
+    {
+      "zh": "Gracie",
+      "en": "Gracie",
+      "jp": "色あせた思い出",
+      "fz": "褪了色的回憶"
+    },
+    {
+      "zh": "Grady",
+      "en": "Grady",
+      "jp": "残光を飲み込む",
+      "fz": "吞下餘暉"
+    },
+    {
+      "zh": "Oafa",
+      "en": "Oafa",
+      "jp": "砲撃",
+      "fz": "脫殼"
+    },
+    {
+      "zh": "Oakden",
+      "en": "Oakden",
+      "jp": "Qingsiのパビリオン",
+      "fz": "館起你的青絲"
+    },
+    {
+      "zh": "Oakes",
+      "en": "Oakes",
+      "jp": "皮肉",
+      "fz": "Oakes"
+    },
+    {
+      "zh": "Oakley",
+      "en": "Oakley",
+      "jp": "一人でペットを飼う",
+      "fz": "獨寵你一人"
+    },
+    {
+      "zh": "Obadiah",
+      "en": "Obadiah",
+      "jp": "と遊ぶ",
+      "fz": "Obadiah"
+    },
+    {
+      "zh": "Obal",
+      "en": "Obal",
+      "jp": "遊び心のある時代",
+      "fz": "Obal"
+    },
+    {
+      "zh": "Obama",
+      "en": "Obama",
+      "jp": "普遍的な誘惑",
+      "fz": "萬有勾引力"
+    },
+    {
+      "zh": "Obed",
+      "en": "Obed",
+      "jp": "復活",
+      "fz": "亡魂復甦"
+    },
+    {
+      "zh": "Obharnait",
+      "en": "Obharnait",
+      "jp": "絶望的な男",
+      "fz": "Obharnait"
+    },
+    {
+      "zh": "Obie",
+      "en": "Obie",
+      "jp": "横暴",
+      "fz": "王霸之氣"
+    },
+    {
+      "zh": "Oboth",
+      "en": "Oboth",
+      "jp": "王はよそよそしい",
+      "fz": "Oboth"
+    },
+    {
+      "zh": "Obreanna",
+      "en": "Obreanna",
+      "jp": "Obreanna",
+      "fz": "Obreanna"
+    },
+    {
+      "zh": "Ocean",
+      "en": "Ocean",
+      "jp": "無料で簡単に忘れる",
+      "fz": "忘得灑脫"
+    },
+    {
+      "zh": "Ocelfa",
+      "en": "Ocelfa",
+      "jp": "悲しみを隠すために微笑む",
+      "fz": "微笑掩飾心傷"
+    },
+    {
+      "zh": "Ocie",
+      "en": "Ocie",
+      "jp": "愛のコントロールのために",
+      "fz": "為愛控"
+    },
+    {
+      "zh": "Ocran",
+      "en": "Ocran",
+      "jp": "あなたのために滞在",
+      "fz": "為你停留"
+    },
+    {
+      "zh": "Odam",
+      "en": "Odam",
+      "jp": "約束の違反",
+      "fz": "違心承諾"
+    },
+    {
+      "zh": "Octavia",
+      "en": "Octavia",
+      "jp": "愛だけ",
+      "fz": "Octavia"
+    },
+    {
+      "zh": "Odanodan",
+      "en": "Odanodan",
+      "jp": "Lonelyな勇気だけ",
+      "fz": "Odanodan"
+    },
+    {
+      "zh": "Odayle",
+      "en": "Odayle",
+      "jp": "Incompleteのメロディー",
+      "fz": "Odayle"
+    },
+    {
+      "zh": "Pable",
+      "en": "Pable",
+      "jp": "長楽未央",
+      "fz": "長樂未央"
+    },
+    {
+      "zh": "Pablo",
+      "en": "Pablo",
+      "jp": "優しいナイフ",
+      "fz": "溫柔刀"
+    },
+    {
+      "zh": "Pacer",
+      "en": "Pacer",
+      "jp": "アプリコットブロッサムワインのポットを温める",
+      "fz": "溫一壺杏花酒"
+    },
+    {
+      "zh": "Packard",
+      "en": "Packard",
+      "jp": "泣くのは好きじゃない",
+      "fz": "ME不愛哭"
+    },
+    {
+      "zh": "Paco",
+      "en": "Paco",
+      "jp": "私は美しくないことを知っています",
+      "fz": "Paco"
+    },
+    {
+      "zh": "Paddy",
+      "en": "Paddy",
+      "jp": "お大事に",
+      "fz": "賜你萬劫不復"
+    },
+    {
+      "zh": "Paden",
+      "en": "Paden",
+      "jp": "お箸は使わないで",
+      "fz": "ME的菜別動筷"
+    },
+    {
+      "zh": "Padraigin",
+      "en": "Padraigin",
+      "jp": "私の幸せ",
+      "fz": "ME的快樂"
+    },
+    {
+      "zh": "Padraig",
+      "en": "Padraig",
+      "jp": "私の夢の男",
+      "fz": "Padraig"
+    },
+    {
+      "zh": "Padro",
+      "en": "Padro",
+      "jp": "私はとてもクールです",
+      "fz": "ME酷你隨意"
+    },
+    {
+      "zh": "Page",
+      "en": "Page",
+      "jp": "星を見るためにあなたに同行する",
+      "fz": "Page"
+    },
+    {
+      "zh": "Paige",
+      "en": "Paige",
+      "jp": "私はいつも寝坊しました",
+      "fz": "ME卻總睡過頭"
+    },
+    {
+      "zh": "Paise",
+      "en": "Paise",
+      "jp": "私は食通です",
+      "fz": "ME是個吃貨"
+    },
+    {
+      "zh": "Paislee",
+      "en": "Paislee",
+      "jp": "私は絆です",
+      "fz": "ME是牽絆"
+    },
+    {
+      "zh": "Paisleigh",
+      "en": "Paisleigh",
+      "jp": "私は私の恋人です",
+      "fz": "Paisleigh"
+    },
+    {
+      "zh": "Pallu",
+      "en": "Pallu",
+      "jp": "私は笑うことを選びます",
+      "fz": "ME選擇笑"
+    },
+    {
+      "zh": "Palma",
+      "en": "Palma",
+      "jp": "笑ってほしい",
+      "fz": "Palma"
+    },
+    {
+      "zh": "Palmer",
+      "en": "Palmer",
+      "jp": "私の横暴な名前",
+      "fz": "ME的霸氣名字"
+    },
+    {
+      "zh": "Palmira",
+      "en": "Palmira",
+      "jp": "アンタッチャブル",
+      "fz": "逆鱗不可碰"
+    },
+    {
+      "zh": "Paloma",
+      "en": "Paloma",
+      "jp": "私はここにはいません",
+      "fz": "Paloma"
+    },
+    {
+      "zh": "Rabi",
+      "en": "Rabi",
+      "jp": "私は世界の終わりにいます",
+      "fz": "Rabi"
+    },
+    {
+      "zh": "Rad",
+      "en": "Rad",
+      "jp": "持ちこたえられない砂",
+      "fz": "Rad"
+    },
+    {
+      "zh": "Radcliffe",
+      "en": "Radcliffe",
+      "jp": "地獄の問題",
+      "fz": "無間道"
+    },
+    {
+      "zh": "Rae",
+      "en": "Rae",
+      "jp": "非の打ちどころのない",
+      "fz": "無可挑剔"
+    },
+    {
+      "zh": "Raevyn",
+      "en": "Raevyn",
+      "jp": "周芷若",
+      "fz": "Raevyn"
+    },
+    {
+      "zh": "Rafael",
+      "en": "Rafael",
+      "jp": "Wushuangpu",
+      "fz": "無雙譜"
+    },
+    {
+      "zh": "Rafe",
+      "en": "Rafe",
+      "jp": "無関心な結末",
+      "fz": "無所謂的結局"
+    },
+    {
+      "zh": "Rafferty",
+      "en": "Rafferty",
+      "jp": "説明する必要はありません",
+      "fz": "無需解釋"
+    },
+    {
+      "zh": "Ragan",
+      "en": "Ragan",
+      "jp": "比類のない永続性",
+      "fz": "無與倫比堅持"
+    },
+    {
+      "zh": "Raghnaid",
+      "en": "Raghnaid",
+      "jp": "逃した出会い",
+      "fz": "無緣相遇"
+    },
+    {
+      "zh": "Ragnar",
+      "en": "Ragnar",
+      "jp": "イノセンスとイノセンス",
+      "fz": "Ragnar"
+    },
+    {
+      "zh": "Raibeart",
+      "en": "Raibeart",
+      "jp": "午後の清明",
+      "fz": "午後晴明"
+    },
+    {
+      "zh": "Rain",
+      "en": "Rain",
+      "jp": "真夜中にたむろ",
+      "fz": "午夜廝混"
+    },
+    {
+      "zh": "Rainbo",
+      "en": "Rainbo",
+      "jp": "一緒に物事のように",
+      "fz": "物以類聚"
+    },
+    {
+      "zh": "Wendi",
+      "en": "Wendi",
+      "jp": "日没は決して沈まない",
+      "fz": "夕陽不落"
+    },
+    {
+      "zh": "Rainer",
+      "en": "Rainer",
+      "jp": "黄昏の虹",
+      "fz": "夕陽下的彩虹"
+    },
+    {
+      "zh": "Wendolyn",
+      "en": "Wendolyn",
+      "jp": "過年度",
+      "fz": "Wendolyn"
+    },
+    {
+      "zh": "Zhane",
+      "en": "Zhane",
+      "jp": "スパースグループ",
+      "fz": "Zhane"
+    },
+    {
+      "zh": "Raleigh",
+      "en": "Raleigh",
+      "jp": "予約されているあなたのように",
+      "fz": "喜歡矜持的你"
+    },
+    {
+      "zh": "Ralph",
+      "en": "Ralph",
+      "jp": "囍あなたは同じです",
+      "fz": "Ralph"
+    },
+    {
+      "zh": "Rich",
+      "en": "Rich",
+      "jp": "ふくらはぎを引っ張る",
+      "fz": "扯犢子"
+    },
+    {
+      "zh": "Shirley",
+      "en": "Shirley",
+      "jp": "シャナの目",
+      "fz": "Shirley"
+    },
+    {
+      "zh": "Shishak",
+      "en": "Shishak",
+      "jp": "サマーラブビーチ",
+      "fz": "夏戀海邊"
+    },
+    {
+      "zh": "Wellington",
+      "en": "Wellington",
+      "jp": "現実は犬すぎる",
+      "fz": "現實太狗"
+    },
+    {
+      "zh": "Richard",
+      "en": "Richard",
+      "jp": "限定メンズ",
+      "fz": "Richard"
+    },
+    {
+      "zh": "Webb",
+      "en": "Webb",
+      "jp": "ラインナップ",
+      "fz": "線條化"
+    },
+    {
+      "zh": "Richie",
+      "en": "Richie",
+      "jp": "行方不明は会議よりも悪い",
+      "fz": "相見不如懷念"
+    },
+    {
+      "zh": "Wendelle",
+      "en": "Wendelle",
+      "jp": "名前が思いつかない",
+      "fz": "想個名字真難"
+    },
+    {
+      "zh": "Shoshana",
+      "en": "Shoshana",
+      "jp": "海への太陽",
+      "fz": "向海的太陽"
+    },
+    {
+      "zh": "Sibyl",
+      "en": "Sibyl",
+      "jp": "お金に向かって急いで",
+      "fz": "向錢衝"
+    },
+    {
+      "zh": "Richmond",
+      "en": "Richmond",
+      "jp": "幸せな放蕩息子",
+      "fz": "逍遙浪子"
+    },
+    {
+      "zh": "Wendalyn",
+      "en": "Wendalyn",
+      "jp": "少し悲しみ",
+      "fz": "小悲傷"
+    },
+    {
+      "zh": "Sidney",
+      "en": "Sidney",
+      "jp": "リトル二胡",
+      "fz": "小二貨"
+    },
+    {
+      "zh": "Welby",
+      "en": "Welby",
+      "jp": "小ブルジョアジー",
+      "fz": "小資態"
+    },
+    {
+      "zh": "Rick",
+      "en": "Rick",
+      "jp": "冗談が多すぎる",
+      "fz": "笑話太過"
+    },
+    {
+      "zh": "Welcome",
+      "en": "Welcome",
+      "jp": "赤から笑う",
+      "fz": "笑破紅塵"
+    },
+    {
+      "zh": "Sid",
+      "en": "Sid",
+      "jp": "笑顔でどうしたの",
+      "fz": "Sid"
+    },
+    {
+      "zh": "Wella",
+      "en": "Wella",
+      "jp": "花のように微笑む",
+      "fz": "Wella"
+    },
+    {
+      "zh": "Rickey",
+      "en": "Rickey",
+      "jp": "心臓病の薬はありません",
+      "fz": "心病無藥醫"
+    },
+    {
+      "zh": "Wendell",
+      "en": "Wendell",
+      "jp": "無関心な心",
+      "fz": "Wendell"
+    },
+    {
+      "zh": "Weldon",
+      "en": "Weldon",
+      "jp": "心の底にある苔",
+      "fz": "Weldon"
+    },
+    {
+      "zh": "Sidonia",
+      "en": "Sidonia",
+      "jp": "風邪の患者",
+      "fz": "心涼患者"
+    },
+    {
+      "zh": "Ricki",
+      "en": "Ricki",
+      "jp": "スポークスパーソン",
+      "fz": "心靈代言人"
+    },
+    {
+      "zh": "Sidonie",
+      "en": "Sidonie",
+      "jp": "やわらかい心が病んでいる",
+      "fz": "心軟是病"
+    },
+    {
+      "zh": "Webster",
+      "en": "Webster",
+      "jp": "ハートボンダイ",
+      "fz": "Webster"
+    },
+    {
+      "zh": "Sidra",
+      "en": "Sidra",
+      "jp": "永遠に受け継がれる",
+      "fz": "薪火永流傳"
+    },
+    {
+      "zh": "Rickie",
+      "en": "Rickie",
+      "jp": "聞いてほしい",
+      "fz": "心要讓你聽見"
+    },
+    {
+      "zh": "Zili",
+      "en": "Zili",
+      "jp": "ワイルドマラは手綱を握ることができません",
+      "fz": "野馬拉不住韁"
+    },
+    {
+      "zh": "Zilli",
+      "en": "Zilli",
+      "jp": "繁栄",
+      "fz": "欣欣向榮"
+    },
+    {
+      "zh": "Zimmah",
+      "en": "Zimmah",
+      "jp": "鮮度",
+      "fz": "新鮮感"
+    },
+    {
+      "zh": "Ricky",
+      "en": "Ricky",
+      "jp": "Yeyu Jibei",
+      "fz": "Ricky"
+    },
+    {
+      "zh": "Shina",
+      "en": "Shina",
+      "jp": "星の中で",
+      "fz": "星光斑斕裡"
+    },
+    {
+      "zh": "Shirlene",
+      "en": "Shirlene",
+      "jp": "Xing Lian Ying Sui",
+      "fz": "星戀影隨"
+    },
+    {
+      "zh": "Sigmund",
+      "en": "Sigmund",
+      "jp": "スタープルーム",
+      "fz": "星羽流輝"
+    },
+    {
+      "zh": "Rico",
+      "en": "Rico",
+      "jp": "緋色の女神",
+      "fz": "猩紅女神"
+    },
+    {
+      "zh": "Wayne",
+      "en": "Wayne",
+      "jp": "セクシーmm",
+      "fz": "Wayne"
+    },
+    {
+      "zh": "Ridge",
+      "en": "Ridge",
+      "jp": "偽りの恋人",
+      "fz": "虛假愛人"
+    },
+    {
+      "zh": "Shimon",
+      "en": "Shimon",
+      "jp": "NS",
+      "fz": "虛冇"
+    },
+    {
+      "zh": "Siegfried",
+      "en": "Siegfried",
+      "jp": "人生をレンダリングする",
+      "fz": "Siegfried"
+    },
+    {
+      "zh": "Silas",
+      "en": "Silas",
+      "jp": "殉教した夢",
+      "fz": "殉夢"
+    },
+    {
+      "zh": "Riley",
+      "en": "Riley",
+      "jp": "花火の建物は繁栄しています",
+      "fz": "煙花樓落繁華"
+    },
+    {
+      "zh": "Rin",
+      "en": "Rin",
+      "jp": "花様年華の最も美しい瞬間",
+      "fz": "煙花最美一瞬"
+    },
+    {
+      "zh": "Rina",
+      "en": "Rina",
+      "jp": "煙とほこり",
+      "fz": "煙散紅塵"
+    },
+    {
+      "zh": "Ring",
+      "en": "Ring",
+      "jp": "ミスティレインルオシェン",
+      "fz": "煙雨洛神"
+    },
+    {
+      "zh": "Ringo",
+      "en": "Ringo",
+      "jp": "涙のひととき",
+      "fz": "淚落的一刻"
+    },
+    {
+      "zh": "Rio",
+      "en": "Rio",
+      "jp": "目のLonely",
+      "fz": "眼裡的寂寞"
+    },
+    {
+      "zh": "Riordan",
+      "en": "Riordan",
+      "jp": "目は注意深く目は少ないですが",
+      "fz": "眼雖小心眼少"
+    },
+    {
+      "zh": "Rip",
+      "en": "Rip",
+      "jp": "太陽が燃えて死ぬ",
+      "fz": "陽光燒死人"
+    },
+    {
+      "zh": "Ripley",
+      "en": "Ripley",
+      "jp": "元カレと名付けられた",
+      "fz": "Ripley"
+    },
+    {
+      "zh": "Sheryl",
+      "en": "Sheryl",
+      "jp": "エンチャントレス三国時代",
+      "fz": "妖姬三國"
+    },
+    {
+      "zh": "Hannea",
+      "en": "Hannea",
+      "jp": "魅惑的",
+      "fz": "Hannea"
+    },
+    {
+      "zh": "Hans",
+      "en": "Hans",
+      "jp": "魅惑はただの自然です",
+      "fz": "妖嬈只是本性"
+    },
+    {
+      "zh": "Happy",
+      "en": "Happy",
+      "jp": "泊まりたくない",
+      "fz": "Happy"
+    },
+    {
+      "zh": "Harald",
+      "en": "Harald",
+      "jp": "ココナッツパン",
+      "fz": "椰茸兔包兒"
+    },
+    {
+      "zh": "Harcourt",
+      "en": "Harcourt",
+      "jp": "あなたがたには特徴があります",
+      "fz": "爺有特點"
+    },
+    {
+      "zh": "Harden",
+      "en": "Harden",
+      "jp": "未亡人の村の夜",
+      "fz": "夜闖寡婦村"
+    },
+    {
+      "zh": "Hardin",
+      "en": "Hardin",
+      "jp": "ナイトクラブの歌",
+      "fz": "夜店唱戲"
+    },
+    {
+      "zh": "Harding",
+      "en": "Harding",
+      "jp": "ナイトライフ",
+      "fz": "Harding"
+    },
+    {
+      "zh": "Hardy",
+      "en": "Hardy",
+      "jp": "1対1",
+      "fz": "Hardy"
+    },
+    {
+      "zh": "Harlan",
+      "en": "Harlan",
+      "jp": "気質の花",
+      "fz": "一朵氣質花"
+    },
+    {
+      "zh": "Harland",
+      "en": "Harland",
+      "jp": "一人のラブソング",
+      "fz": "Harland"
+    },
+    {
+      "zh": "Harlen",
+      "en": "Harlen",
+      "jp": "いつものように",
+      "fz": "Harlen"
+    },
+    {
+      "zh": "Harley",
+      "en": "Harley",
+      "jp": "花火の一生がぼやけた",
+      "fz": "一生煙火迷離"
+    },
+    {
+      "zh": "Harli",
+      "en": "Harli",
+      "jp": "笑顔",
+      "fz": "一笑傾城"
+    },
+    {
+      "zh": "Harlie",
+      "en": "Harlie",
+      "jp": "イロン酔った長安",
+      "fz": "伊人醉長安"
+    },
+    {
+      "zh": "Harlow",
+      "en": "Harlow",
+      "jp": "まだ傲慢",
+      "fz": "依舊高傲"
+    },
+    {
+      "zh": "Harmon",
+      "en": "Harmon",
+      "jp": "まだ最も人気があります",
+      "fz": "Harmon"
+    },
+    {
+      "zh": "Harmonee",
+      "en": "Harmonee",
+      "jp": "快適",
+      "fz": "Harmonee"
+    },
+    {
+      "zh": "Harmony",
+      "en": "Harmony",
+      "jp": "欠けている光の波",
+      "fz": "遺失的光波"
+    },
+    {
+      "zh": "Harold",
+      "en": "Harold",
+      "jp": "刀に寄りかかって風に耳を傾ける",
+      "fz": "倚劍聽風"
+    },
+    {
+      "zh": "Heber",
+      "en": "Heber",
+      "jp": "貪欲な夜",
+      "fz": "一夜貪歡"
+    },
+    {
+      "zh": "Hebe",
+      "en": "Hebe",
+      "jp": "したがって",
+      "fz": "因為所以"
+    },
+    {
+      "zh": "Hedia",
+      "en": "Hedia",
+      "jp": "アンダーワールドキラー",
+      "fz": "陰暗殺手"
+    },
+    {
+      "zh": "Hector",
+      "en": "Hector",
+      "jp": "憂鬱な空",
+      "fz": "陰陰沉沉的天"
+    },
+    {
+      "zh": "Hedda",
+      "en": "Hedda",
+      "jp": "レターヘッドに書かれた喜びと悲しみ",
+      "fz": "悲歡寫成信箋"
+    },
+    {
+      "zh": "Hedva",
+      "en": "Hedva",
+      "jp": "ヒーロードリーム",
+      "fz": "英雄夢想"
+    },
+    {
+      "zh": "Hedwig",
+      "en": "Hedwig",
+      "jp": "ヒロイックソウル",
+      "fz": "英雄戰魂"
+    },
+    {
+      "zh": "Hedy",
+      "en": "Hedy",
+      "jp": "ちびまる子ちゃん",
+      "fz": "櫻桃小丸子"
+    },
+    {
+      "zh": "Hedya",
+      "en": "Hedya",
+      "jp": "現実への対処",
+      "fz": "應對現實"
+    },
+    {
+      "zh": "Heide",
+      "en": "Heide",
+      "jp": "永遠の犠牲",
+      "fz": "永恆Claudio"
+    },
+    {
+      "zh": "Heidemarie",
+      "en": "Heidemarie",
+      "jp": "エレガントなヘッジホッグ",
+      "fz": "優雅的刺蝟"
+    },
+    {
+      "zh": "Heidi",
+      "en": "Heidi",
+      "jp": "エレガントな男性の神",
+      "fz": "優雅Kiona"
+    },
+    {
+      "zh": "Helaine",
+      "en": "Helaine",
+      "jp": "ダークデーモンロード",
+      "fz": "Helaine"
+    },
+    {
+      "zh": "Helea",
+      "en": "Helea",
+      "jp": "泳ぐ魚",
+      "fz": "游啊遊的魚"
+    },
+    {
+      "zh": "Helen",
+      "en": "Helen",
+      "jp": "より頑固で強い",
+      "fz": "多倔強多堅強"
+    },
+    {
+      "zh": "Helena",
+      "en": "Helena",
+      "jp": "合理的で混乱しない",
+      "fz": "有理不糊塗"
+    },
+    {
+      "zh": "Helewise",
+      "en": "Helewise",
+      "jp": "すこし",
+      "fz": "有種"
+    },
+    {
+      "zh": "Helene",
+      "en": "Helene",
+      "jp": "羊の服を着たオオカミ",
+      "fz": "Helene"
+    },
+    {
+      "zh": "Helga",
+      "en": "Helga",
+      "jp": "幼稚園レバー",
+      "fz": "幼兒園槓把子"
+    },
+    {
+      "zh": "Heli",
+      "en": "Heli",
+      "jp": "グレープフルーツの女の子",
+      "fz": "Heli"
+    },
+    {
+      "zh": "Hernando",
+      "en": "Hernando",
+      "jp": "私の人生の残りの部分",
+      "fz": "餘生夢斷"
+    },
+    {
+      "zh": "Herod",
+      "en": "Herod",
+      "jp": "あなたの人生の残りのために手放さないでください",
+      "fz": "餘生別放手"
+    },
+    {
+      "zh": "Herschell",
+      "en": "Herschell",
+      "jp": "Yu Wen Can Nian",
+      "fz": "餘溫殘念"
+    },
+    {
+      "zh": "Hertha",
+      "en": "Hertha",
+      "jp": "涙の海は知っています",
+      "fz": "魚眼淚海知道"
+    },
+    {
+      "zh": "Hervie",
+      "en": "Hervie",
+      "jp": "フィッシュボールヌードル",
+      "fz": "Hervie"
+    },
+    {
+      "zh": "Hestia",
+      "en": "Hestia",
+      "jp": "Lonelyと争う",
+      "fz": "與寂寞抗衡"
+    },
+    {
+      "zh": "Hetty",
+      "en": "Hetty",
+      "jp": "あなたと対戦する",
+      "fz": "與你對弈"
+    },
+    {
+      "zh": "Hewitt",
+      "en": "Hewitt",
+      "jp": "永遠にくれ",
+      "fz": "予ME長存"
+    },
+    {
+      "zh": "Hidalgo",
+      "en": "Hidalgo",
+      "jp": "死んだ魚",
+      "fz": "死魚安樂"
+    },
+    {
+      "zh": "Hiedi",
+      "en": "Hiedi",
+      "jp": "生魚の悩み",
+      "fz": "生魚憂患"
+    },
+    {
+      "zh": "Hila",
+      "en": "Hila",
+      "jp": "Beliefをブロックしたい",
+      "fz": "慾念阻斷Belief"
+    },
+    {
+      "zh": "Hilaire",
+      "en": "Hilaire",
+      "jp": "時間を許しなさい",
+      "fz": "原諒時間"
+    },
+    {
+      "zh": "Hodesh",
+      "en": "Hodesh",
+      "jp": "時間の泥棒が消えないように",
+      "fz": "願時光盜不走"
+    },
+    {
+      "zh": "Hod",
+      "en": "Hod",
+      "jp": "月明かりは必ずしも荒涼としたものではありません",
+      "fz": "月光未必淒涼"
+    },
+    {
+      "zh": "Hogan",
+      "en": "Hogan",
+      "jp": "雲が揺れている",
+      "fz": "雲飄搖"
+    },
+    {
+      "zh": "Holden",
+      "en": "Holden",
+      "jp": "風がはためく",
+      "fz": "風飄絮"
+    },
+    {
+      "zh": "Holea",
+      "en": "Holea",
+      "jp": "すべての生き物",
+      "fz": "芸芸眾生"
+    },
+    {
+      "zh": "Zibeon",
+      "en": "Zibeon",
+      "jp": "前回クレイジー",
+      "fz": "最後一次瘋狂"
+    },
+    {
+      "zh": "Silver",
+      "en": "Silver",
+      "jp": "どんなに辛くても、どんなに疲れていても",
+      "fz": "Silver"
+    },
+    {
+      "zh": "Zhermani",
+      "en": "Zhermani",
+      "jp": "どんなに大変でも言わないで",
+      "fz": "再辛苦也不說"
+    },
+    {
+      "zh": "Zia",
+      "en": "Zia",
+      "jp": "思い返す",
+      "fz": "Zia"
+    },
+    {
+      "zh": "Ziarre",
+      "en": "Ziarre",
+      "jp": "ものを作ります",
+      "fz": "Ziarre"
+    },
+    {
+      "zh": "Ziazan",
+      "en": "Ziazan",
+      "jp": "どのように無関心",
+      "fz": "怎樣心淡"
+    },
+    {
+      "zh": "Ziba",
+      "en": "Ziba",
+      "jp": "歌としての長い笑い",
+      "fz": "長笑當歌"
+    },
+    {
+      "zh": "Zibiah",
+      "en": "Zibiah",
+      "jp": "チャオユンムユ",
+      "fz": "朝雲暮雨"
+    },
+    {
+      "zh": "Zicarreia",
+      "en": "Zicarreia",
+      "jp": "あなたを愛する天使を探す",
+      "fz": "找個天使愛你"
+    },
+    {
+      "zh": "Zichri",
+      "en": "Zichri",
+      "jp": "抜粋",
+      "fz": "折子戲"
+    },
+    {
+      "zh": "Ziddim",
+      "en": "Ziddim",
+      "jp": "限定版",
+      "fz": "Ziddim"
+    },
+    {
+      "zh": "Zigmund",
+      "en": "Zigmund",
+      "jp": "私は本当にもう好きではありません",
+      "fz": "真的不愛了"
+    },
+    {
+      "zh": "Zimran",
+      "en": "Zimran",
+      "jp": "正しいか間違っているか",
+      "fz": "Zimran"
+    },
+    {
+      "zh": "Zinna",
+      "en": "Zinna",
+      "jp": "堕ちた恋人",
+      "fz": "陣亡的愛人"
+    },
+    {
+      "zh": "Zinnia",
+      "en": "Zinnia",
+      "jp": "頑固な戦争",
+      "fz": "窮途狂戰"
+    },
+    {
+      "zh": "Zion",
+      "en": "Zion",
+      "jp": "タイピング",
+      "fz": "正在輸入"
+    },
+    {
+      "zh": "Ziph",
+      "en": "Ziph",
+      "jp": "苦労している女の子",
+      "fz": "掙扎小姑娘"
+    },
+    {
+      "zh": "Nicole",
+      "en": "Nicole",
+      "jp": "レモンキス",
+      "fz": "檸檬之吻"
+    },
+    {
+      "zh": "Nicolette",
+      "en": "Nicolette",
+      "jp": "あなたは幸せです",
+      "fz": "Nicolette"
+    },
+    {
+      "zh": "Nidia",
+      "en": "Nidia",
+      "jp": "私は最も特別です",
+      "fz": "ME自己最特別"
+    },
+    {
+      "zh": "Niels",
+      "en": "Niels",
+      "jp": "誇りに思う",
+      "fz": "值得驕傲"
+    },
+    {
+      "zh": "Niesha",
+      "en": "Niesha",
+      "jp": "夏は夏です",
+      "fz": "Niesha"
+    },
+    {
+      "zh": "Nigel",
+      "en": "Nigel",
+      "jp": "癒しの家の暴君",
+      "fz": "治愈系鄉霸"
+    },
+    {
+      "zh": "Nigelia",
+      "en": "Nigelia",
+      "jp": "借りる",
+      "fz": "Nigelia"
+    },
+    {
+      "zh": "Nike",
+      "en": "Nike",
+      "jp": "うつ病の設定",
+      "fz": "致鬱系設定"
+    },
+    {
+      "zh": "Niketa",
+      "en": "Niketa",
+      "jp": "気持ちに忠実",
+      "fz": "忠於感情"
+    },
+    {
+      "zh": "Niketria",
+      "en": "Niketria",
+      "jp": "愛している",
+      "fz": "鍾情於你"
+    },
+    {
+      "zh": "Niki",
+      "en": "Niki",
+      "jp": "最後に正方形に戻ります",
+      "fz": "終於回到原點"
+    },
+    {
+      "zh": "Nikia",
+      "en": "Nikia",
+      "jp": "再生",
+      "fz": "Nikia"
+    },
+    {
+      "zh": "Nikita",
+      "en": "Nikita",
+      "jp": "エクスクルーシブ",
+      "fz": "專屬"
+    },
+    {
+      "zh": "Nikka",
+      "en": "Nikka",
+      "jp": "シンプルな生活を追求",
+      "fz": "追求簡單生活"
+    },
+    {
+      "zh": "Nikketta",
+      "en": "Nikketta",
+      "jp": "灼熱の年",
+      "fz": "灼熱歲月"
+    },
+    {
+      "zh": "Nikki",
+      "en": "Nikki",
+      "jp": "美しい姿勢",
+      "fz": "姿態美"
+    },
+    {
+      "zh": "Nikkie",
+      "en": "Nikkie",
+      "jp": "自閉症のバニー",
+      "fz": "自閉的兔子"
+    },
+    {
+      "zh": "Nikko",
+      "en": "Nikko",
+      "jp": "カスタムメロディー",
+      "fz": "自定義旋律"
+    },
+    {
+      "zh": "Niko",
+      "en": "Niko",
+      "jp": "自己欺瞞",
+      "fz": "自欺自愛"
+    },
+    {
+      "zh": "Kiko",
+      "en": "Kiko",
+      "jp": "Of course",
+      "fz": "Kiko"
+    },
+    {
+      "zh": "Nikkita",
+      "en": "Nikkita",
+      "jp": "情熱的",
+      "fz": "Nikkita"
+    },
+    {
+      "zh": "Keesha",
+      "en": "Keesha",
+      "jp": "波の白い帯",
+      "fz": "浪里白條"
+    },
+    {
+      "zh": "Keila",
+      "en": "Keila",
+      "jp": "あなたのヒーローになりましょう",
+      "fz": "Keila"
+    },
+    {
+      "zh": "Keir",
+      "en": "Keir",
+      "jp": "過去を削除",
+      "fz": "刪除過去"
+    },
+    {
+      "zh": "Keisha",
+      "en": "Keisha",
+      "jp": "かわいい",
+      "fz": "邇可愛過俄"
+    },
+    {
+      "zh": "Keith",
+      "en": "Keith",
+      "jp": "涼しい初夏",
+      "fz": "初夏微涼"
+    },
+    {
+      "zh": "Keitha",
+      "en": "Keitha",
+      "jp": "後であなたは離れています",
+      "fz": "後來你不在"
+    },
+    {
+      "zh": "Kelby",
+      "en": "Kelby",
+      "jp": "幸福の記憶",
+      "fz": "幸福的回憶"
+    },
+    {
+      "zh": "Kellee",
+      "en": "Kellee",
+      "jp": "あなたの運命を認識し、小人のふりをします",
+      "fz": "認命扮矮人"
+    },
+    {
+      "zh": "Erskine",
+      "en": "Kelly",
+      "jp": "リンガーとリンガー",
+      "fz": "Erskine"
+    },
+    {
+      "zh": "Kelsey",
+      "en": "Kelsey",
+      "jp": "レブロン",
+      "fz": "詩酒露華濃"
+    },
+    {
+      "zh": "Kelsi",
+      "en": "Kelsi",
+      "jp": "どのような愛",
+      "fz": "第幾類愛情"
+    },
+    {
+      "zh": "Kelton",
+      "en": "Kelton",
+      "jp": "天使も髪を落とす",
+      "fz": "Kelton"
+    },
+    {
+      "zh": "Kelvin",
+      "en": "Kelvin",
+      "jp": "ハーフベッドレンタル",
+      "fz": "半張床出租"
+    },
+    {
+      "zh": "Ken",
+      "en": "Ken",
+      "jp": "Niu Smecta",
+      "fz": "囍妞思密達"
+    },
+    {
+      "zh": "Kendall",
+      "en": "Kendall",
+      "jp": "ゆで人魚",
+      "fz": "Kendall"
+    },
+    {
+      "zh": "Kenan",
+      "en": "Kenan",
+      "jp": "約束の舞台裏）",
+      "fz": "Kenan"
+    },
+    {
+      "zh": "Kenda",
+      "en": "Kenda",
+      "jp": "幽霊猫の安定した恋人",
+      "fz": "鬼貓穩情人"
+    },
+    {
+      "zh": "Kinfe",
+      "en": "Kinfe",
+      "jp": "酔って酔っ払ったら",
+      "fz": "Kinfe"
+    },
+    {
+      "zh": "King",
+      "en": "King",
+      "jp": "半分熟した女の子",
+      "fz": "King"
+    },
+    {
+      "zh": "Kingsley",
+      "en": "Kingsley",
+      "jp": "涙のない天使",
+      "fz": "無淚的天使"
+    },
+    {
+      "zh": "Kingston",
+      "en": "Kingston",
+      "jp": "ネコ",
+      "fz": "Kingston"
+    },
+    {
+      "zh": "Kinipela",
+      "en": "Kinipela",
+      "jp": "誤ってあなたを愛している",
+      "fz": "虛偽的愛你"
+    },
+    {
+      "zh": "Kinsey",
+      "en": "Kinsey",
+      "jp": "のどが渇いた目",
+      "fz": "Kinsey"
+    },
+    {
+      "zh": "Kioko",
+      "en": "Kioko",
+      "jp": "誰が私を逃したか",
+      "fz": "誰念ME離殤"
+    },
+    {
+      "zh": "Kiona",
+      "en": "Kiona",
+      "jp": "男性の神",
+      "fz": "Kiona"
+    },
+    {
+      "zh": "Kiora",
+      "en": "Kiora",
+      "jp": "足の骨折",
+      "fz": "騷斷腿"
+    },
+    {
+      "zh": "Kip",
+      "en": "Kip",
+      "jp": "ハートストリング氏",
+      "fz": "Kip"
+    },
+    {
+      "zh": "Kione",
+      "en": "Kione",
+      "jp": "レディ",
+      "fz": "Kione"
+    },
+    {
+      "zh": "Kipling",
+      "en": "Kipling",
+      "jp": "泣いて涙が出ない",
+      "fz": "欲哭`無淚"
+    },
+    {
+      "zh": "Kipp",
+      "en": "Kipp",
+      "jp": "待っていない",
+      "fz": "Kipp"
+    },
+    {
+      "zh": "Kira",
+      "en": "Kira",
+      "jp": "シャドウアンドフレグラントフレグラント",
+      "fz": "疏影暗香殘"
+    },
+    {
+      "zh": "Kirabo",
+      "en": "Kirabo",
+      "jp": "私は自分の性質を誇りに思っています",
+      "fz": "Kirabo"
+    },
+    {
+      "zh": "Kiral",
+      "en": "Kiral",
+      "jp": "ツンデレ！",
+      "fz": "傲嬌受!"
+    },
+    {
+      "zh": "Kiril",
+      "en": "Kiril",
+      "jp": "ゆっくり聞く",
+      "fz": "慢慢的聆聽"
+    },
+    {
+      "zh": "Kiran",
+      "en": "Kiran",
+      "jp": "温かいワインは深い気持ちを伝えます",
+      "fz": "溫酒訴情深"
+    },
+    {
+      "zh": "Kiri",
+      "en": "Kiri",
+      "jp": "nv",
+      "fz": "Kiri"
+    },
+    {
+      "zh": "Kirby",
+      "en": "Kirby",
+      "jp": "ほうきで這う猫",
+      "fz": "爬掃把的貓"
+    },
+    {
+      "zh": "Kirk",
+      "en": "Kirk",
+      "jp": "酔っ払った",
+      "fz": "酒醉人不歸"
+    },
+    {
+      "zh": "Kiros",
+      "en": "Kiros",
+      "jp": "暗い",
+      "fz": "Kiros"
+    },
+    {
+      "zh": "Kirra",
+      "en": "Kirra",
+      "jp": "この愛を説明してください",
+      "fz": "描述這份愛"
+    },
+    {
+      "zh": "Kirsi",
+      "en": "Kirsi",
+      "jp": "ソフト〜デーモンアイズ",
+      "fz": "Kirsi"
+    },
+    {
+      "zh": "Kirsten",
+      "en": "Kirsten",
+      "jp": "霧の森",
+      "fz": "霧隱之森"
+    },
+    {
+      "zh": "Kisha",
+      "en": "Kisha",
+      "jp": "私は愚かだ",
+      "fz": "Kisha"
+    },
+    {
+      "zh": "Kishi",
+      "en": "Kishi",
+      "jp": "相変わらずサイレント",
+      "fz": "Kishi"
+    },
+    {
+      "zh": "Kit",
+      "en": "Kit",
+      "jp": "大Husbandのふりをする",
+      "fz": "假裝沒事"
+    },
+    {
+      "zh": "Kita",
+      "en": "Kita",
+      "jp": "1人",
+      "fz": "獨ME梟雄"
+    },
+    {
+      "zh": "Kitoko",
+      "en": "Kitoko",
+      "jp": "愛の運命",
+      "fz": "愛的宿命"
+    },
+    {
+      "zh": "Kitra",
+      "en": "Kitra",
+      "jp": "Lonelyでいちゃつく",
+      "fz": "調戲寂寞"
+    },
+    {
+      "zh": "Kitty",
+      "en": "Kitty",
+      "jp": "悪の少年",
+      "fz": "Kitty"
+    },
+    {
+      "zh": "Kiyoshi",
+      "en": "Kiyoshi",
+      "jp": "ディープアイリフレクション",
+      "fz": "Kiyoshi"
+    },
+    {
+      "zh": "Knox",
+      "en": "Knox",
+      "jp": "心は顔よりも美しい",
+      "fz": "心比臉美"
+    },
+    {
+      "zh": "Koby",
+      "en": "Koby",
+      "jp": "写真の若い男",
+      "fz": "畫中人少年"
+    },
+    {
+      "zh": "Kolby",
+      "en": "Kolby",
+      "jp": "何をすべきか",
+      "fz": "忒牛逼咋辦"
+    },
+    {
+      "zh": "Kole",
+      "en": "Kole",
+      "jp": "Textが少し残っています",
+      "fz": "性格有點左"
+    },
+    {
+      "zh": "Kody",
+      "en": "Kody",
+      "jp": "アペックスガール",
+      "fz": "Kody"
+    },
+    {
+      "zh": "Kolton",
+      "en": "Kolton",
+      "jp": "放蕩妻",
+      "fz": "敗家媳婦"
+    },
+    {
+      "zh": "Konner",
+      "en": "Konner",
+      "jp": "一緒に約束",
+      "fz": "一起的承諾"
+    },
+    {
+      "zh": "Larry",
+      "en": "Larry",
+      "jp": "歯の周りの唇の香りがやわらかい",
+      "fz": "唇香繞齒柔"
+    },
+    {
+      "zh": "Lars",
+      "en": "Lars",
+      "jp": "涙が出ない",
+      "fz": "淚不能流"
+    },
+    {
+      "zh": "Larvall",
+      "en": "Larvall",
+      "jp": "波は海のようです",
+      "fz": "Larvall"
+    },
+    {
+      "zh": "Larya",
+      "en": "Larya",
+      "jp": "横暴",
+      "fz": "霸氣稱王"
+    },
+    {
+      "zh": "Lassie",
+      "en": "Lassie",
+      "jp": "ブラックマーケット夫人",
+      "fz": "Lassie"
+    },
+    {
+      "zh": "Laszlo",
+      "en": "Laszlo",
+      "jp": "Huaxieは突然雪のように",
+      "fz": "花謝忽如雪"
+    },
+    {
+      "zh": "Latanya",
+      "en": "Latanya",
+      "jp": "イニシエータ",
+      "fz": "Latanya"
+    },
+    {
+      "zh": "Latham",
+      "en": "Latham",
+      "jp": "グレープフルーツ味の詩",
+      "fz": "柚子味的詩"
+    },
+    {
+      "zh": "Lathrop",
+      "en": "Lathrop",
+      "jp": "あなたは見るふりをします",
+      "fz": "你裝ME看"
+    },
+    {
+      "zh": "Latimer",
+      "en": "Latimer",
+      "jp": "あなたに取りつかれている",
+      "fz": "迷戀你的心"
+    },
+    {
+      "zh": "Latisha",
+      "en": "Latisha",
+      "jp": "かわいい笑顔",
+      "fz": "Latisha"
+    },
+    {
+      "zh": "Latonya",
+      "en": "Latonya",
+      "jp": "晴れと雨の日",
+      "fz": "晴過雨天"
+    },
+    {
+      "zh": "Latoya",
+      "en": "Latoya",
+      "jp": "ひどく愚かな",
+      "fz": "Latoya"
+    },
+    {
+      "zh": "Laura",
+      "en": "Laura",
+      "jp": "血に飢えた優しさ",
+      "fz": "Laura"
+    },
+    {
+      "zh": "Launcelot",
+      "en": "Launcelot",
+      "jp": "Lonelyに耳を傾ける",
+      "fz": "傾聽寂寞"
+    },
+    {
+      "zh": "Lauralee",
+      "en": "Lauralee",
+      "jp": "カーテンが沈黙の音を鳴らします",
+      "fz": "簾捲笙聲寂"
+    },
+    {
+      "zh": "Laurel",
+      "en": "Laurel",
+      "jp": "追悼して笑って死ぬ",
+      "fz": "笑死在回憶"
+    },
+    {
+      "zh": "Lauren",
+      "en": "Lauren",
+      "jp": "夜明けの星",
+      "fz": "Lauren"
+    },
+    {
+      "zh": "Laurence",
+      "en": "Laurence",
+      "jp": "Laurenceれ",
+      "fz": "Laurence"
+    },
+    {
+      "zh": "Laurent",
+      "en": "Laurent",
+      "jp": "夕日を見る",
+      "fz": "看夕陽落下"
+    },
+    {
+      "zh": "Leopold",
+      "en": "Leopold",
+      "jp": "私の心は死んでいます",
+      "fz": "Leopold"
+    },
+    {
+      "zh": "Leroy",
+      "en": "Leroy",
+      "jp": "Leroy",
+      "fz": "Leroy"
+    },
+    {
+      "zh": "Leora",
+      "en": "Leora",
+      "jp": "永遠の夜",
+      "fz": "永遠的夜幕"
+    },
+    {
+      "zh": "Leslie",
+      "en": "Leslie",
+      "jp": "古い記録",
+      "fz": "陳舊唱片"
+    },
+    {
+      "zh": "Lesley",
+      "en": "Lesley",
+      "jp": "森風呂",
+      "fz": "Lesley"
+    },
+    {
+      "zh": "Lester",
+      "en": "Lester",
+      "jp": "最高の無敵",
+      "fz": "至尊無敵"
+    },
+    {
+      "zh": "Leta",
+      "en": "Leta",
+      "jp": "美しさは枯れた表情",
+      "fz": "Leta"
+    },
+    {
+      "zh": "Letha",
+      "en": "Letha",
+      "jp": "遊ぶのにうんざり",
+      "fz": "玩膩了"
+    },
+    {
+      "zh": "Letitia",
+      "en": "Letitia",
+      "jp": "恋に落ちるのは最も退屈です",
+      "fz": "談戀愛最無聊"
+    },
+    {
+      "zh": "Letty",
+      "en": "Letty",
+      "jp": "花火はかっこいい",
+      "fz": "煙花寂涼"
+    },
+    {
+      "zh": "Levar",
+      "en": "Levar",
+      "jp": "スモールスリーコントロール",
+      "fz": "Levar"
+    },
+    {
+      "zh": "Levina",
+      "en": "Levina",
+      "jp": "ミントアイス",
+      "fz": "Levina"
+    },
+    {
+      "zh": "Levi",
+      "en": "Levi",
+      "jp": "夏の風",
+      "fz": "夏天的風"
+    },
+    {
+      "zh": "Levon",
+      "en": "Levon",
+      "jp": "とても悲しい",
+      "fz": "萬分難過"
+    },
+    {
+      "zh": "Lew",
+      "en": "Lew",
+      "jp": "偽善的すぎないでください",
+      "fz": "人別太矯情"
+    },
+    {
+      "zh": "Lewis",
+      "en": "Lewis",
+      "jp": "酔っ払い",
+      "fz": "醉生夢死"
+    },
+    {
+      "zh": "Lexie",
+      "en": "Lexie",
+      "jp": "バービー販売",
+      "fz": "古芭比販賣"
+    },
+    {
+      "zh": "Qahira",
+      "en": "Qahira",
+      "jp": "田舎の人が立ち上がる",
+      "fz": "農村人挺起"
+    },
+    {
+      "zh": "Qiana",
+      "en": "Qiana",
+      "jp": "天国に行ってみませんか",
+      "fz": "Qiana"
+    },
+    {
+      "zh": "Quaid",
+      "en": "Quaid",
+      "jp": "手に負えない海岸",
+      "fz": "觸不到的彼岸"
+    },
+    {
+      "zh": "Quanda",
+      "en": "Quanda",
+      "jp": "愛はただの言葉です",
+      "fz": "愛就一個字"
+    },
+    {
+      "zh": "Quaneisha",
+      "en": "Quaneisha",
+      "jp": "失恋",
+      "fz": "Quaneisha"
+    },
+    {
+      "zh": "Quantay",
+      "en": "Quantay",
+      "jp": "失恋は酔わせる",
+      "fz": "Quantay"
+    },
+    {
+      "zh": "Quany",
+      "en": "Quany",
+      "jp": "この痛みは何ですか",
+      "fz": "這點痛算什麼"
+    },
+    {
+      "zh": "Quarrie",
+      "en": "Quarrie",
+      "jp": "夢の方向はチュアンと呼ばれています",
+      "fz": "夢的方向叫闖"
+    },
+    {
+      "zh": "Queen",
+      "en": "Queen",
+      "jp": "あなた自身の未来を綴る",
+      "fz": "拼出自已的未來"
+    },
+    {
+      "zh": "Queena",
+      "en": "Queena",
+      "jp": "出航する",
+      "fz": "Queena"
+    },
+    {
+      "zh": "Queenetta",
+      "en": "Queenetta",
+      "jp": "未来に会い、それを避けないでください",
+      "fz": "遇見未來不躲避"
+    },
+    {
+      "zh": "Quella",
+      "en": "Quella",
+      "jp": "風と波に生きる",
+      "fz": "活在風浪裡"
+    },
+    {
+      "zh": "Quennell",
+      "en": "Quennell",
+      "jp": "先に進むためだけに",
+      "fz": "只為出人頭地"
+    },
+    {
+      "zh": "Queeny",
+      "en": "Queeny",
+      "jp": "立ち止まるな！",
+      "fz": "要一直堅持呀！"
+    },
+    {
+      "zh": "Queenie",
+      "en": "Queenie",
+      "jp": "最強の子供になる",
+      "fz": "做最堅強的孩子"
+    },
+    {
+      "zh": "Quent",
+      "en": "Quent",
+      "jp": "希望への憧れ-",
+      "fz": "Quent"
+    },
+    {
+      "zh": "Quentin",
+      "en": "Quentin",
+      "jp": "前進したい",
+      "fz": "ME要向前進"
+    },
+    {
+      "zh": "Quentrell",
+      "en": "Quentrell",
+      "jp": "強くなければならない",
+      "fz": "必須強大"
+    },
+    {
+      "zh": "MacKenzie",
+      "en": "MacKenzie",
+      "jp": "応援よろしくお願いします！",
+      "fz": "為自己加油！"
+    },
+    {
+      "zh": "Macbeth",
+      "en": "Macbeth",
+      "jp": "難しいほど、より幸運です",
+      "fz": "越努力越幸運"
+    },
+    {
+      "zh": "Mack",
+      "en": "Mack",
+      "jp": "未来は私の手にあります",
+      "fz": "未來盡在ME手"
+    },
+    {
+      "zh": "Queenette",
+      "en": "Queenette",
+      "jp": "役に立つ",
+      "fz": "Queenette"
+    },
+    {
+      "zh": "Mabel",
+      "en": "Mabel",
+      "jp": "ホールド1ホールド",
+      "fz": "Mabel"
+    },
+    {
+      "zh": "Macduff",
+      "en": "Macduff",
+      "jp": "心の底から",
+      "fz": "從心開始"
+    },
+    {
+      "zh": "Madeleine",
+      "en": "Madeleine",
+      "jp": "あなたの理想について話すために",
+      "fz": "去講心中理想"
+    },
+    {
+      "zh": "Madeline",
+      "en": "Madeline",
+      "jp": "必死にキノコクール",
+      "fz": "Madeline"
+    },
+    {
+      "zh": "Madge",
+      "en": "Madge",
+      "jp": "苦労する唯一の方法",
+      "fz": "奮鬥必經之路"
+    },
+    {
+      "zh": "Madison",
+      "en": "Madison",
+      "jp": "強くなるように頑張ります",
+      "fz": "ME會盡全力堅強"
+    },
+    {
+      "zh": "Mae",
+      "en": "Mae",
+      "jp": "自分を打ち負かす！",
+      "fz": "跑贏你自己！"
+    },
+    {
+      "zh": "Maggie",
+      "en": "Maggie",
+      "jp": "すべての試験に合格する必要があります",
+      "fz": "Maggie"
+    },
+    {
+      "zh": "Mahalia",
+      "en": "Mahalia",
+      "jp": "どんなに辛くても持続しなければなりません",
+      "fz": "再痛也要堅持"
+    },
+    {
+      "zh": "Mairead",
+      "en": "Mairead",
+      "jp": "あなたができる最高になる",
+      "fz": "Mairead"
+    },
+    {
+      "zh": "Major",
+      "en": "Major",
+      "jp": "次の夢を実現する",
+      "fz": "實現下一個夢"
+    },
+    {
+      "zh": "Mal",
+      "en": "Mal",
+      "jp": "スプリントの最後の希望",
+      "fz": "衝刺最後的希望"
+    },
+    {
+      "zh": "Maisie",
+      "en": "Maisie",
+      "jp": "あなたが夢を持っているなら、私はそれを追いかけなければなりません",
+      "fz": "有夢就要去追"
+    },
+    {
+      "zh": "Marty",
+      "en": "Marty",
+      "jp": "空より高くすることができます",
+      "fz": "Marty"
+    },
+    {
+      "zh": "Marv",
+      "en": "Marv",
+      "jp": "美しく独立した",
+      "fz": "且美且獨立"
+    },
+    {
+      "zh": "Marvel",
+      "en": "Marvel",
+      "jp": "新しい私を取り戻す",
+      "fz": "重獲新的ME"
+    },
+    {
+      "zh": "Marvin",
+      "en": "Marvin",
+      "jp": "私はいつも笑います",
+      "fz": "ME會一直笑"
+    },
+    {
+      "zh": "Mary",
+      "en": "Mary",
+      "jp": "若者を償還するのに苦労する",
+      "fz": "奮鬥贖青春"
+    },
+    {
+      "zh": "Maryann",
+      "en": "Maryann",
+      "jp": "弱いときは強い",
+      "fz": "遇弱則強"
+    },
+    {
+      "zh": "Marybeth",
+      "en": "Marybeth",
+      "jp": "過去をおとぎ話に構成する",
+      "fz": "把曾經譜成童話"
+    },
+    {
+      "zh": "Maryellen",
+      "en": "Maryellen",
+      "jp": "一人でいることに慣れる",
+      "fz": "習慣一個人"
+    },
+    {
+      "zh": "Maryjo",
+      "en": "Maryjo",
+      "jp": "がっかりすることはできません",
+      "fz": "氣可鼓不可洩"
+    },
+    {
+      "zh": "Marylou",
+      "en": "Marylou",
+      "jp": "すべての段落は理解です",
+      "fz": "每一段都是領悟"
+    },
+    {
+      "zh": "Maryon",
+      "en": "Maryon",
+      "jp": "興奮は永遠に続くことができると信じて",
+      "fz": "相信精彩能雋永"
+    },
+    {
+      "zh": "Masada",
+      "en": "Masada",
+      "jp": "思ったより勇気がある",
+      "fz": "ME比想像中勇敢"
+    },
+    {
+      "zh": "Mason",
+      "en": "Mason",
+      "jp": "入試のために一生懸命頑張ってください",
+      "fz": "Mason"
+    },
+    {
+      "zh": "Massa",
+      "en": "Massa",
+      "jp": "若いうちに戦う",
+      "fz": "趁年輕拼一拼"
+    },
+    {
+      "zh": "Massimo",
+      "en": "Massimo",
+      "jp": "流した涙が多ければ多いほど、見上げる",
+      "fz": "越是流淚越仰望"
+    },
+    {
+      "zh": "Matana",
+      "en": "Matana",
+      "jp": "女の子は前に歩きました",
+      "fz": "Matana"
+    },
+    {
+      "zh": "Lisa",
+      "en": "Lisa",
+      "jp": "女性の心を取り戻す",
+      "fz": "Lisa"
+    },
+    {
+      "zh": "Mate",
+      "en": "Mate",
+      "jp": "毎日アップ",
+      "fz": "Mate"
+    },
+    {
+      "zh": "Mateo",
+      "en": "Mateo",
+      "jp": "自分のために咲く",
+      "fz": "為自己綻放"
+    },
+    {
+      "zh": "Mathan",
+      "en": "Mathan",
+      "jp": "恐れることはありません",
+      "fz": "不曾怕過"
+    },
+    {
+      "zh": "Mathew",
+      "en": "Mathew",
+      "jp": "何がすごいのか",
+      "fz": "什麼了不起"
+    },
+    {
+      "zh": "Max",
+      "en": "Max",
+      "jp": "すべてがゼロから始まります",
+      "fz": "一切從零開始"
+    },
+    {
+      "zh": "Rose",
+      "en": "Rose",
+      "jp": "時間を無駄にしないでください",
+      "fz": "不浪費時光"
+    },
+    {
+      "zh": "Jennie",
+      "en": "Jennie",
+      "jp": "夢を持った方がいい",
+      "fz": "最好有夢想"
+    },
+    {
+      "zh": "Maximilian",
+      "en": "Maximilian",
+      "jp": "Belief",
+      "fz": "Maximilian"
+    },
+    {
+      "zh": "Maxie",
+      "en": "Maxie",
+      "jp": "私はあなたに未来を与えます",
+      "fz": "ME會給你未來"
+    },
+    {
+      "zh": "Maxine",
+      "en": "Maxine",
+      "jp": "一人で暮らす",
+      "fz": "一個人好好過"
+    },
+    {
+      "zh": "Maxwell",
+      "en": "Maxwell",
+      "jp": "私の心の海",
+      "fz": "Maxwell"
+    },
+    {
+      "zh": "May",
+      "en": "May",
+      "jp": "がっかりしない",
+      "fz": "少負氣節"
+    },
+    {
+      "zh": "Maya",
+      "en": "Maya",
+      "jp": "頑張って王になる",
+      "fz": "堅持下去便成王"
+    },
+    {
+      "zh": "Maybelle",
+      "en": "Maybelle",
+      "jp": "あきらめないで",
+      "fz": "永不放棄"
+    },
+    {
+      "zh": "Mayer",
+      "en": "Mayer",
+      "jp": "壊す若い",
+      "fz": "年輕要闖"
+    },
+    {
+      "zh": "Maynard",
+      "en": "Maynard",
+      "jp": "若者を叫ぶ",
+      "fz": "Maynard"
+    },
+    {
+      "zh": "Mckenna",
+      "en": "Mckenna",
+      "jp": "急上昇",
+      "fz": "扶搖直上"
+    },
+    {
+      "zh": "Mckinley",
+      "en": "Mckinley",
+      "jp": "暗くなってから明るい",
+      "fz": "黑暗過後是光明"
+    },
+    {
+      "zh": "Mea",
+      "en": "Mea",
+      "jp": "あなたが醜いなら、あなたはもっと読むべきです",
+      "fz": "人醜就該多讀書"
+    },
+    {
+      "zh": "Meachel",
+      "en": "Meachel",
+      "jp": "貧しいとあなたを説得しないでください",
+      "fz": "窮不窮你別慫"
+    },
+    {
+      "zh": "Meachell",
+      "en": "Meachell",
+      "jp": "薄暗いです",
+      "fz": "燈火闌珊"
+    },
+    {
+      "zh": "Meachella",
+      "en": "Meachella",
+      "jp": "蝶の踊りと桜の秋",
+      "fz": "蝶舞櫻花落"
+    },
+    {
+      "zh": "Mead",
+      "en": "Mead",
+      "jp": "私たちの愛",
+      "fz": "ME們的愛"
+    },
+    {
+      "zh": "Meara",
+      "en": "Meara",
+      "jp": "夢と彼女",
+      "fz": "夢與她"
+    },
+    {
+      "zh": "Meda",
+      "en": "Meda",
+      "jp": "ハンゲの花が散らばっている",
+      "fz": "Meda"
+    },
+    {
+      "zh": "Meade",
+      "en": "Meade",
+      "jp": "目は深淵のようなものです",
+      "fz": "眸似深淵"
+    },
+    {
+      "zh": "Meryle",
+      "en": "Meryle",
+      "jp": "一生のうちどれくらい",
+      "fz": "一輩子有多久"
+    },
+    {
+      "zh": "Meyer",
+      "en": "Meyer",
+      "jp": "夜の美しさ",
+      "fz": "Meyer"
+    },
+    {
+      "zh": "Mia",
+      "en": "Mia",
+      "jp": "半分の墓のほこり",
+      "fz": "半墓塵沙"
+    },
+    {
+      "zh": "Micah",
+      "en": "Micah",
+      "jp": "弱い思い出",
+      "fz": "無力的回憶"
+    },
+    {
+      "zh": "Michael",
+      "en": "Michael",
+      "jp": "頭を下げて涙を触る",
+      "fz": "低頭撫摸你的淚"
+    },
+    {
+      "zh": "Michaela",
+      "en": "Michaela",
+      "jp": "枯れた枝と葉",
+      "fz": "枯枝敗葉"
+    },
+    {
+      "zh": "Michal",
+      "en": "Michal",
+      "jp": "花の海にふける",
+      "fz": "Michal"
+    },
+    {
+      "zh": "Michelle",
+      "en": "Michelle",
+      "jp": "お互いを見て",
+      "fz": "隔紗相望"
+    },
+    {
+      "zh": "Mick",
+      "en": "Mick",
+      "jp": "深い淡水",
+      "fz": "Mick"
+    },
+    {
+      "zh": "Micki",
+      "en": "Micki",
+      "jp": "秋の回想",
+      "fz": "秋季憶往如故"
+    },
+    {
+      "zh": "Mika",
+      "en": "Mika",
+      "jp": "ハーフホタル",
+      "fz": "半盞螢火"
+    },
+    {
+      "zh": "Mikaili",
+      "en": "Mikaili",
+      "jp": "太陽に背を向けて目を閉じてください",
+      "fz": "背對陽光閉眼"
+    },
+    {
+      "zh": "Mike",
+      "en": "Mike",
+      "jp": "思い出を揺さぶる紫の風鈴",
+      "fz": "紫風鈴搖曳回憶"
+    },
+    {
+      "zh": "Mikko",
+      "en": "Mikko",
+      "jp": "スマイルドランクヤントゥオ",
+      "fz": "一笑醉顏陀"
+    },
+    {
+      "zh": "Milan",
+      "en": "Milan",
+      "jp": "青衣が酔って酔っ払う",
+      "fz": "青衣沽酒醉風塵"
+    },
+    {
+      "zh": "Milandu",
+      "en": "Milandu",
+      "jp": "秋の痛烈な寒さ",
+      "fz": "Milandu"
+    },
+    {
+      "zh": "Mikhail",
+      "en": "Mikhail",
+      "jp": "薄紫の夢",
+      "fz": "淺紫色的夢幻"
+    },
+    {
+      "zh": "Mikkel",
+      "en": "Mikkel",
+      "jp": "悲しい",
+      "fz": "難過"
+    },
+    {
+      "zh": "Mildred",
+      "en": "Mildred",
+      "jp": "魚が海に出会う",
+      "fz": "魚遇海"
+    },
+    {
+      "zh": "Miles",
+      "en": "Miles",
+      "jp": "ソフィテルの砂",
+      "fz": "Miles"
+    },
+    {
+      "zh": "Mitch",
+      "en": "Mitch",
+      "jp": "再訪",
+      "fz": "舊事重提"
+    },
+    {
+      "zh": "Mitchell",
+      "en": "Mitchell",
+      "jp": "浅い心",
+      "fz": "淺念"
+    },
+    {
+      "zh": "Mitzi",
+      "en": "Mitzi",
+      "jp": "月相",
+      "fz": "月相攜"
+    },
+    {
+      "zh": "Modesty",
+      "en": "Modesty",
+      "jp": "真夜中の乗り物",
+      "fz": "午夜搭車"
+    },
+    {
+      "zh": "Mohammed",
+      "en": "Mohammed",
+      "jp": "あなたがたWeimeiは決してあきらめません",
+      "fz": "夜唯美不棄"
+    },
+    {
+      "zh": "Moira",
+      "en": "Moira",
+      "jp": "私の心の一部が欠けています",
+      "fz": "心缺了一塊"
+    },
+    {
+      "zh": "Mollie",
+      "en": "Mollie",
+      "jp": "センシェンまさか",
+      "fz": "森深不見路"
+    },
+    {
+      "zh": "Molly",
+      "en": "Molly",
+      "jp": "砂時計の時間",
+      "fz": "沙漏裡的時光"
+    },
+    {
+      "zh": "Mona",
+      "en": "Mona",
+      "jp": "愛について話す",
+      "fz": "談談愛"
+    },
+    {
+      "zh": "Monica",
+      "en": "Monica",
+      "jp": "プロヴァンスラベンダー",
+      "fz": "普羅旺斯薰衣草"
+    },
+    {
+      "zh": "Monique",
+      "en": "Monique",
+      "jp": "ユーイン",
+      "fz": "雨櫻"
+    },
+    {
+      "zh": "Monroe",
+      "en": "Monroe",
+      "jp": "風と霧雨に耳を傾ける",
+      "fz": "聽風細雨"
+    },
+    {
+      "zh": "Montague",
+      "en": "Montague",
+      "jp": "夏の花のように咲く",
+      "fz": "生如夏花燦爛"
+    },
+    {
+      "zh": "Monte",
+      "en": "Monte",
+      "jp": "目を引く",
+      "fz": "眸斂"
+    },
+    {
+      "zh": "Montgomery",
+      "en": "Montgomery",
+      "jp": "または10年",
+      "fz": "Montgomery"
+    },
+    {
+      "zh": "Monty",
+      "en": "Monty",
+      "jp": "花が咲き、雨が降るのを聞く",
+      "fz": "傾聽花開雨落"
+    },
+    {
+      "zh": "Moore",
+      "en": "Moore",
+      "jp": "数年待って、ベゴニアがオープン",
+      "fz": "等數載，海棠開"
+    },
+    {
+      "zh": "Mordecai",
+      "en": "Mordecai",
+      "jp": "人生で過去を思い出す",
+      "fz": "用生命回憶從前"
+    },
+    {
+      "zh": "Morey",
+      "en": "Morey",
+      "jp": "街灯の北",
+      "fz": "街燈以北"
+    },
+    {
+      "zh": "Morgan",
+      "en": "Morgan",
+      "jp": "インクスモーク3色魅惑の街",
+      "fz": "墨煙三色傾人城"
+    },
+    {
+      "zh": "Morgana",
+      "en": "Morgana",
+      "jp": "遠い壊れた雲□",
+      "fz": "渺遠的斷雲□"
+    },
+    {
+      "zh": "Morley",
+      "en": "Morley",
+      "jp": "海は青い",
+      "fz": "海很藍"
+    },
+    {
+      "zh": "Morse",
+      "en": "Morse",
+      "jp": "思い出は雲になりました",
+      "fz": "回憶已成為浮雲"
+    },
+    {
+      "zh": "Morris",
+      "en": "Morris",
+      "jp": "インクの涙",
+      "fz": "水墨淚"
+    },
+    {
+      "zh": "Moses",
+      "en": "Moses",
+      "jp": "ミスティウィンディムーン",
+      "fz": "霧渙風月"
+    },
+    {
+      "zh": "Muhammad",
+      "en": "Muhammad",
+      "jp": "スターダストスカイ",
+      "fz": "星塵閃爍的天空"
+    },
+    {
+      "zh": "Muiredach",
+      "en": "Muiredach",
+      "jp": "左岸のユニヤン",
+      "fz": "左岸雲煙"
+    },
+    {
+      "zh": "Murdock",
+      "en": "Murdock",
+      "jp": "太陽の下の海",
+      "fz": "海在陽光下"
+    },
+    {
+      "zh": "Muriel",
+      "en": "Muriel",
+      "jp": "コーナーの暖かさ",
+      "fz": "Muriel"
+    },
+    {
+      "zh": "Murphy",
+      "en": "Murphy",
+      "jp": "一人、一人の都市が苦しんでいる",
+      "fz": "Murphy"
+    },
+    {
+      "zh": "Myriam",
+      "en": "Myriam",
+      "jp": "酔ったテーブルの前",
+      "fz": "Myriam"
+    },
+    {
+      "zh": "Myra",
+      "en": "Myra",
+      "jp": "指の間の軽いベール",
+      "fz": "指間輕紗"
+    },
+    {
+      "zh": "Murray",
+      "en": "Murray",
+      "jp": "マオヤンディープフォレスト",
+      "fz": "貓言深林"
+    },
+    {
+      "zh": "Luke",
+      "en": "Luke",
+      "jp": "次の停車駅であなたを待っています",
+      "fz": "下個站口等你"
+    },
+    {
+      "zh": "Lula",
+      "en": "Lula",
+      "jp": "話は終わっていない",
+      "fz": "故事還未完"
+    },
+    {
+      "zh": "Lulu",
+      "en": "Lulu",
+      "jp": "ゴージャスな笑顔",
+      "fz": "絢爛的笑"
+    },
+    {
+      "zh": "Lurleen",
+      "en": "Lurleen",
+      "jp": "風に雨が降る",
+      "fz": "風中雨荷"
+    },
+    {
+      "zh": "Lurlene",
+      "en": "Lurlene",
+      "jp": "Mo Luo",
+      "fz": "Lurlene"
+    },
+    {
+      "zh": "Luther",
+      "en": "Luther",
+      "jp": "避けられない思い出",
+      "fz": "躲不開的回憶"
+    },
+    {
+      "zh": "Lutz",
+      "en": "Lutz",
+      "jp": "振り返って",
+      "fz": "Lutz"
+    },
+    {
+      "zh": "Luvinia",
+      "en": "Luvinia",
+      "jp": "ドアの外の雪に耳を傾ける",
+      "fz": "聽門外雪花風"
+    },
+    {
+      "zh": "Lydia",
+      "en": "Lydia",
+      "jp": "風で海を眺める",
+      "fz": "伴風望海"
+    },
+    {
+      "zh": "Lyle",
+      "en": "Lyle",
+      "jp": "Xiaolai YujiDongfengソフト",
+      "fz": "曉來雨霽東風軟"
+    },
+    {
+      "zh": "Lyman",
+      "en": "Lyman",
+      "jp": "スタートレイル",
+      "fz": "Lyman"
+    },
+    {
+      "zh": "Lynda",
+      "en": "Lynda",
+      "jp": "ツリーレッドツリーグリーン",
+      "fz": "樹紅樹綠"
+    },
+    {
+      "zh": "Lyndon",
+      "en": "Lyndon",
+      "jp": "Zheyunhe",
+      "fz": "遮雲壑"
+    },
+    {
+      "zh": "Lynette",
+      "en": "Lynette",
+      "jp": "山は高く、雲は広い",
+      "fz": "山高雲闊"
+    },
+    {
+      "zh": "Lynn",
+      "en": "Lynn",
+      "jp": "月明かりをすくう",
+      "fz": "Lynn"
+    },
+    {
+      "zh": "Lynnette",
+      "en": "Lynnette",
+      "jp": "遠い山と浅い",
+      "fz": "遠山淺"
+    },
+    {
+      "zh": "Lytton",
+      "en": "Lytton",
+      "jp": "牙くん月光",
+      "fz": "Lytton"
+    },
+    {
+      "zh": "Jessye",
+      "en": "Jessye",
+      "jp": "雪、風、砂の跡",
+      "fz": "雪起風沙痕"
+    },
+    {
+      "zh": "JinX",
+      "en": "JinX",
+      "jp": "一目でいくつかの重い煙",
+      "fz": "一望幾重煙水"
+    },
+    {
+      "zh": "Jesus",
+      "en": "Jesus",
+      "jp": "桃の花を飲む",
+      "fz": "Jesus"
+    },
+    {
+      "zh": "Jethro",
+      "en": "Jethro",
+      "jp": "南山中の梅の花",
+      "fz": "梅花落滿南山"
+    },
+    {
+      "zh": "Jettie",
+      "en": "Jettie",
+      "jp": "川岸の南風",
+      "fz": "江畔南風起"
+    },
+    {
+      "zh": "Jewel",
+      "en": "Jewel",
+      "jp": "霧の月",
+      "fz": "霧月"
+    },
+    {
+      "zh": "Jill",
+      "en": "Jill",
+      "jp": "フェアリーマウンテンムーン",
+      "fz": "Jill"
+    },
+    {
+      "zh": "Jillian",
+      "en": "Jillian",
+      "jp": "スモーキー",
+      "fz": "煙霧瀰漫"
+    },
+    {
+      "zh": "Jim",
+      "en": "Jim",
+      "jp": "空の山と澄んだ雨",
+      "fz": "Jim"
+    },
+    {
+      "zh": "Jimi",
+      "en": "Jimi",
+      "jp": "夕暮れの白い雪軒",
+      "fz": "暮色裡的白雪簷"
+    },
+    {
+      "zh": "Jimmy",
+      "en": "Jimmy",
+      "jp": "1年間一人で釣りをする",
+      "fz": "獨釣一江月"
+    },
+    {
+      "zh": "Jin",
+      "en": "Jin",
+      "jp": "霧深い山の森",
+      "fz": "輕霧山林"
+    },
+    {
+      "zh": "Jinna",
+      "en": "Jinna",
+      "jp": "落ちた梨の花",
+      "fz": "落盡梨花"
+    },
+    {
+      "zh": "Jinny",
+      "en": "Jinny",
+      "jp": "富士山神湯",
+      "fz": "Jinny"
+    },
+    {
+      "zh": "Jira",
+      "en": "Jira",
+      "jp": "チャンアン一晩ですべての花",
+      "fz": "長安一夜盡落花"
+    },
+    {
+      "zh": "Jiro",
+      "en": "Jiro",
+      "jp": "桃の花",
+      "fz": "Jiro"
+    },
+    {
+      "zh": "Jo",
+      "en": "Jo",
+      "jp": "Chaojin Wenwu",
+      "fz": "朝槿溫霧"
+    },
+    {
+      "zh": "Joachim",
+      "en": "Joachim",
+      "jp": "ブリーズジユエ",
+      "fz": "清風霽月"
+    },
+    {
+      "zh": "Joan",
+      "en": "Joan",
+      "jp": "夕焼けがつま先を追いかける",
+      "fz": "夕陽追腳尖"
+    },
+    {
+      "zh": "Joanie",
+      "en": "Joanie",
+      "jp": "温山軟水",
+      "fz": "溫山軟水"
+    },
+    {
+      "zh": "Jenifer",
+      "en": "Jenifer",
+      "jp": "路地と花",
+      "fz": "Jenifer"
+    },
+    {
+      "zh": "Jeremy",
+      "en": "Jeremy",
+      "jp": "劉名声",
+      "fz": "Jeremy"
+    },
+    {
+      "zh": "Jeri",
+      "en": "Jeri",
+      "jp": "冷たい月と空",
+      "fz": "冷月長空"
+    },
+    {
+      "zh": "Jermaine",
+      "en": "Jermaine",
+      "jp": "風マージンの波紋",
+      "fz": "風滸漣漪"
+    },
+    {
+      "zh": "Jerome",
+      "en": "Jerome",
+      "jp": "緑の丘はしばしば霧がかかっています",
+      "fz": "青山常有霧"
+    },
+    {
+      "zh": "Monroe",
+      "en": "Jerrie",
+      "jp": "風と霧雨に耳を傾ける",
+      "fz": "聽風細雨"
+    },
+    {
+      "zh": "Jennie",
+      "en": "Jennie",
+      "jp": "Riqing Liangyue",
+      "fz": "Jennie"
+    },
+    {
+      "zh": "Jerry",
+      "en": "Jerry",
+      "jp": "月明かりが",
+      "fz": "時當月色"
+    },
+    {
+      "zh": "Jesica",
+      "en": "Jesica",
+      "jp": "Changhong飲料ストリーム",
+      "fz": "長虹飲澗"
+    },
+    {
+      "zh": "Jess",
+      "en": "Jess",
+      "jp": "霧雨ウェットストリーマー",
+      "fz": "細雨濕流光"
+    },
+    {
+      "zh": "Jennifer",
+      "en": "Jennifer",
+      "jp": "ハンタン・レンユエ",
+      "fz": "Jennifer"
+    },
+    {
+      "zh": "Jesse",
+      "en": "Jesse",
+      "jp": "明るい昼と夜",
+      "fz": "明淨日夜"
+    },
+    {
+      "zh": "Jenniffer",
+      "en": "Jenniffer",
+      "jp": "落ちてくる花",
+      "fz": "落花釀酒"
+    },
+    {
+      "zh": "Jessi",
+      "en": "Jessi",
+      "jp": "最初の雪の前",
+      "fz": "初雪未霽"
+    },
+    {
+      "zh": "Jessica",
+      "en": "Jessica",
+      "jp": "ウィンクする",
+      "fz": "轉眼花落紛飛"
+    },
+    {
+      "zh": "Jenny",
+      "en": "Jenny",
+      "jp": "何千マイルも落ちる花",
+      "fz": "千里落花風"
+    },
+    {
+      "zh": "Jay",
+      "en": "Jay",
+      "jp": "海のような片側",
+      "fz": "Jay"
+    },
+    {
+      "zh": "Jessie",
+      "en": "Jessie",
+      "jp": "朝の霧が上がっています",
+      "fz": "朝霧初升"
+    },
+    {
+      "zh": "Jeana",
+      "en": "Jeana",
+      "jp": "霧の中の江パビリオン",
+      "fz": "霧裡有江館"
+    },
+    {
+      "zh": "Jeraldine",
+      "en": "Jeraldine",
+      "jp": "にわか雨",
+      "fz": "驟雨初歇"
+    },
+    {
+      "zh": "Jeanna",
+      "en": "Jeanna",
+      "jp": "梨花女子大学校",
+      "fz": "梨花飛雪影無眠"
+    },
+    {
+      "zh": "Jeannie",
+      "en": "Jeannie",
+      "jp": "月と月",
+      "fz": "月亱相攜"
+    },
+    {
+      "zh": "Jeremiah",
+      "en": "Jeremiah",
+      "jp": "動く心に霧が立ち上る",
+      "fz": "江心薄霧起"
+    },
+    {
+      "zh": "Jed",
+      "en": "Jed",
+      "jp": "小麦の波は風が強い",
+      "fz": "麥浪有風"
+    },
+    {
+      "zh": "Jeb",
+      "en": "Jeb",
+      "jp": "霧の中の路地",
+      "fz": "大霧裡的胡同"
+    },
+    {
+      "zh": "Laszlo",
+      "en": "Jeff",
+      "jp": "Huaxieは突然雪のように",
+      "fz": "花謝忽如雪"
+    },
+    {
+      "zh": "Jefferson",
+      "en": "Jefferson",
+      "jp": "霜と雪がいたるところに降る",
+      "fz": "霜雪落滿頭"
+    },
+    {
+      "zh": "Jeffrey",
+      "en": "Jeffrey",
+      "jp": "風菊",
+      "fz": "風蛍月緩緩"
+    },
+    {
+      "zh": "Jena",
+      "en": "Jena",
+      "jp": "星空",
+      "fz": "滿山星光垂"
+    },
+    {
+      "zh": "Hachilah",
+      "en": "Hachilah",
+      "jp": "Xia ShuiLiuホタル",
+      "fz": "夏水流螢"
+    },
+    {
+      "zh": "Hadassah",
+      "en": "Hadassah",
+      "jp": "山と川でいっぱい",
+      "fz": "滿目山河"
+    },
+    {
+      "zh": "Hagar",
+      "en": "Hagar",
+      "jp": "セミサウンドミクシア",
+      "fz": "蟬音彌夏"
+    },
+    {
+      "zh": "Haile",
+      "en": "Haile",
+      "jp": "青川帯は長くて細い",
+      "fz": "清川帶長薄"
+    },
+    {
+      "zh": "Today is my first time cooking. What terrible thing happened?",
+      "en": "Today is my first time cooking. What terrible thing happened?",
+      "jp": "今日は初めての料理です。どんなひどいことが起こったのですか？",
+      "fz": "今天是ME第一次下廚，發生了什麼可怕的事情呢？"
+    },
+    {
+      "zh": "on fire! The flames blazed all of a sudden, and the kitchen became a sea of flames.",
+      "en": "on fire! The flames blazed all of a sudden, and the kitchen became a sea of flames.",
+      "jp": "燃えている！炎が突然燃え上がり、台所は炎の海になりました。",
+      "fz": "著火了！火苗“噗”的一下子，廚房就變火海了。"
+    },
+    {
+      "zh": "Why did I have such an accident?",
+      "en": "Why did I have such an accident?",
+      "jp": "なぜ私はそのような事故に遭ったのですか？",
+      "fz": "ME為什麼會發生這樣的意外呢？"
+    },
+    {
+      "zh": "It turned out to be a high number of red wine in his hand, no wonder it suddenly burned!",
+      "en": "It turned out to be a high number of red wine in his hand, no wonder it suddenly burned!",
+      "jp": "それは彼の手にたくさんの赤ワインであることが判明しました、それが突然燃えたのも不思議ではありません！",
+      "fz": "原來是手裡的高度數的紅酒，怪不得一下就燃燒了起來！"
+    },
+    {
+      "zh": "How can we put out the fire?",
+      "en": "How can we put out the fire?",
+      "jp": "どうすれば火を消すことができますか？",
+      "fz": "怎麼樣才能把火撲滅呢？"
+    },
+    {
+      "zh": "I covered it with a damp towel, and the fire was extinguished all at once. It was really thrilling!",
+      "en": "I covered it with a damp towel, and the fire was extinguished all at once. It was really thrilling!",
+      "jp": "湿らせたタオルで覆ったところ、一気に火が消えました。本当にスリル満点でした！",
+      "fz": "ME用濕毛巾蓋了上去，一下子火就被滅了，真是驚險啊！"
+    },
+    {
+      "zh": "When the fire was extinguished, my hand was scalded! How to do?",
+      "en": "When the fire was extinguished, my hand was scalded! How to do?",
+      "jp": "火が消えたとき、私の手はやけどを負った！実行する方法？",
+      "fz": "剛剛滅火的時候，手被燙傷了！怎麼辦？"
+    },
+    {
+      "zh": "I turned on the faucet and put my hands in the stream. It was finally safe, so let's apply some scald cream later.",
+      "en": "I turned on the faucet and put my hands in the stream. It was finally safe, so let's apply some scald cream later.",
+      "jp": "私は蛇口をつけて、小川に手を入れました。ようやく無事だったので、後でやけどクリームを塗ってみましょう。",
+      "fz": "ME打開了水龍頭，把雙手放到了水流裡，總算是安全了，等等再擦點燙傷膏吧。"
+    },
+    {
+      "zh": "I was preparing to take a bath but an accident happened. What happened to me?",
+      "en": "I was preparing to take a bath but an accident happened. What happened to me?",
+      "jp": "入浴の準備をしていたのですが、事故が起こりました。私に何が起きたの？",
+      "fz": "正準備洗澡意外卻發生了，ME怎麼了？"
+    },
+    {
+      "zh": "I fell into the bathtub and looked like I twisted my waist.",
+      "en": "I fell into the bathtub and looked like I twisted my waist.",
+      "jp": "浴槽に落ちて腰をひねったようだった。",
+      "fz": "ME摔進了浴缸裡面，看來是扭到腰了。"
+    },
+    {
+      "zh": "People outside cannot hear my call for help, why?",
+      "en": "People outside cannot hear my call for help, why?",
+      "jp": "外の人は私の助けの呼びかけを聞くことができません、なぜですか？",
+      "fz": "外面的人聽不到ME的呼救，為什麼？"
+    },
+    {
+      "zh": "The bathroom door was locked, no wonder they didn't hear it at all.",
+      "en": "The bathroom door was locked, no wonder they didn't hear it at all.",
+      "jp": "バスルームのドアは施錠されていて、まったく聞こえなかったのも不思議ではありません。",
+      "fz": "浴室的門鎖上了，難怪他們一點都沒有聽到。"
+    },
+    {
+      "zh": "I need to find someone to come in and help me, is there any way?",
+      "en": "I need to find someone to come in and help me, is there any way?",
+      "jp": "入って助けてくれる人を探す必要がありますが、何か方法はありますか？",
+      "fz": "ME需要找人進來幫ME，還有什麼辦法嗎？"
+    },
+    {
+      "zh": "It's a mobile phone, but it fell into the bathtub!",
+      "en": "It's a mobile phone, but it fell into the bathtub!",
+      "jp": "携帯電話ですが、お風呂に落ちました！",
+      "fz": "是一部手機，可惜它掉進了浴缸裡！"
+    },
+    {
+      "zh": "Is there any way to save myself! ?",
+      "en": "Is there any way to save myself! ?",
+      "jp": "自分を救う方法はありますか？？",
+      "fz": "還有什麼方法可以自救呢！？"
+    },
+    {
+      "zh": "I quickly pulled the plug off, and the water ran away. Haha, I'm so smart!",
+      "en": "I quickly pulled the plug off, and the water ran away. Haha, I'm so smart!",
+      "jp": "すぐにプラグを抜くと、水が逃げました。はは、私はとても賢いです！",
+      "fz": "咦！！！浴缸不是都有一個塞子嗎？ME趕緊把塞子拔了下來，水就流走了。哈哈，ME太聰明了！"
+    },
+    {
+      "zh": "I'm cooking in the kitchen, what happened?",
+      "en": "I'm cooking in the kitchen, what happened?",
+      "jp": "私は台所で料理をしています、どうしたのですか？",
+      "fz": "ME正在廚房做菜，發生了什麼意外？"
+    },
+    {
+      "zh": "The octopus sucked my face, which is too funny!",
+      "en": "The octopus sucked my face, which is too funny!",
+      "jp": "タコが私の顔を吸いました、それはあまりにも面白いです！",
+      "fz": "章魚吸住了ME的臉，這也太搞笑了吧！"
+    },
+    {
+      "zh": "What tools can be used to get it down?",
+      "en": "What tools can be used to get it down?",
+      "jp": "それを倒すためにどのようなツールをUseできますか？",
+      "fz": "用什麼工具可以把它弄下來呢？"
+    },
+    {
+      "zh": "Fortunately, there is a shovel in the kitchen, it should work!",
+      "en": "Fortunately, there is a shovel in the kitchen, it should work!",
+      "jp": "幸いなことに、キッチンにはシャベルがあります、それはうまくいくはずです！",
+      "fz": "還好，廚房裡面有鏟子，應該可以吧！"
+    },
+    {
+      "zh": "It's too uncomfortable, what else can I do?",
+      "en": "It's too uncomfortable, what else can I do?",
+      "jp": "不快すぎます。他に何ができますか？",
+      "fz": "不行！太難受了，還有什麼方法呢？"
+    },
+    {
+      "zh": "Scissors! ! ! This is a good thing, I can use it to cut off a few!",
+      "en": "Scissors! ! ! This is a good thing, I can use it to cut off a few!",
+      "jp": "はさみ！！！これは良いことです、私はそれを使っていくつかを切り落とすことができます！",
+      "fz": "剪刀！！！這可是個好東西，可以用他來剪掉幾條吧！"
+    },
+    {
+      "zh": "There are so many octopus legs that I can't finish cutting them. What else can I do! !",
+      "en": "There are so many octopus legs that I can't finish cutting them. What else can I do! !",
+      "jp": "タコの足が多すぎてカットが終わらない。他に何ができますか？！",
+      "fz": "章魚腿實在是太多了，剪都剪不完，ME還能怎麼辦！！"
+    },
+    {
+      "zh": "Oh! I remembered that if it touched water, the octopus would loosen its tentacles. I quickly turned on the tap, oops! Finally saved.",
+      "en": "Oh! I remembered that if it touched water, the octopus would loosen its tentacles. I quickly turned on the tap, oops! Finally saved.",
+      "jp": "おお！水に触れるとタコが触手を緩めることを思い出しました。私はすぐにタップをオンにしました、おっと！ついに保存されました。",
+      "fz": "哦！ME想起來了，遇到水的話，章魚就會鬆開觸角了，ME趕緊打開了水龍頭，哎呀！終於又得救了。"
+    },
+    {
+      "zh": "What should I do, I am kidnapped by bad guys now, what's wrong?",
+      "en": "What should I do, I am kidnapped by bad guys now, what's wrong?",
+      "jp": "私は何をすべきか、私は今悪者に誘拐されています、何が問題なのですか？",
+      "fz": "怎麼辦，ME現在被壞人綁架了，到底怎麼了？"
+    },
+    {
+      "zh": "The bad guy tied me up with rope, and couldn't move his hands and feet at all.",
+      "en": "The bad guy tied me up with rope, and couldn't move his hands and feet at all.",
+      "jp": "悪者は私をロープで縛り、手足をまったく動かすことができませんでした。",
+      "fz": "壞人用繩子把ME給捆了起來，手腳完全不能動彈。"
+    },
+    {
+      "zh": "After a while, the situation changed a bit, and I seemed to have a chance to escape.",
+      "en": "After a while, the situation changed a bit, and I seemed to have a chance to escape.",
+      "jp": "しばらくすると状況が少し変わり、逃げるチャンスがあったようです。",
+      "fz": "過了一會兒，情況發生了一些變化，ME似乎有逃生的機會了。"
+    },
+    {
+      "zh": "The bad guy has fallen asleep, and he has relaxed his guard against me.",
+      "en": "The bad guy has fallen asleep, and he has relaxed his guard against me.",
+      "jp": "悪者は眠りに落ちました、そして彼は私に対する彼の警戒を緩めました。",
+      "fz": "壞人已經睡著了，他是對ME放鬆了警惕。"
+    },
+    {
+      "zh": "I found this thing, and it feels like it can help me escape here. What is it?",
+      "en": "I found this thing, and it feels like it can help me escape here. What is it?",
+      "jp": "私はこれを見つけました、そしてそれは私がここで逃げるのを助けることができるように感じます。それは何ですか？",
+      "fz": "ME找到了這個東西，感覺能幫ME逃出這裡，是什麼呢？"
+    },
+    {
+      "zh": "It turned out to be the key here. With the key, this obstacle will no longer exist.",
+      "en": "It turned out to be the key here. With the key, this obstacle will no longer exist.",
+      "jp": "ここでの鍵であることが判明しました。キーがあれば、この障害はもう存在しません。",
+      "fz": "原來是這裡的鑰匙，有了鑰匙之後，這個障礙也就不存在了。"
+    },
+    {
+      "zh": "I have all the tools, but I still can’t move. What should I do?",
+      "en": "I have all the tools, but I still can’t move. What should I do?",
+      "jp": "私はすべてのツールを持っていますが、それでも移動できません。私は何をすべきか？",
+      "fz": "工具都有了，可是ME還是無法行動，怎麼辦？"
+    },
+    {
+      "zh": "It turned out that there was a candle behind me. I leaned back and the rope was burned! I am finally saved!",
+      "en": "It turned out that there was a candle behind me. I leaned back and the rope was burned! I am finally saved!",
+      "jp": "私の後ろにろうそくがあったことがわかった。身を乗り出してロープが焼けました！いよいよ助かります！",
+      "fz": "原來身後有一支蠟燭，ME往後靠，繩子被燒斷了！ME終於得救了！"
+    },
+    {
+      "zh": "I am diving in the Maldives. Oops, is there something wrong?",
+      "en": "I am diving in the Maldives. Oops, is there something wrong?",
+      "jp": "私はモルディブでダイビングしています。おっと、何か問題がありますか？",
+      "fz": "ME正在馬爾代夫潛水，糟糕，哪裡出故障了嗎？"
+    },
+    {
+      "zh": "My oxygen cylinder is broken!",
+      "en": "My oxygen cylinder is broken!",
+      "jp": "酸素ボンベが壊れています！",
+      "fz": "ME的氧氣瓶破了！"
+    },
+    {
+      "zh": "What terrible animal appeared?",
+      "en": "What terrible animal appeared?",
+      "jp": "どんなひどい動物が現れましたか？",
+      "fz": "有什麼可怕的動物出現了？"
+    },
+    {
+      "zh": "A fierce shark swam towards me!",
+      "en": "A fierce shark swam towards me!",
+      "jp": "激しいサメが私に向かって泳いでいました！",
+      "fz": "一條兇猛的鯊魚朝ME游過來了！"
+    },
+    {
+      "zh": "Why would the shark attack me?",
+      "en": "Why would the shark attack me?",
+      "jp": "なぜサメは私を攻撃するのでしょうか？",
+      "fz": "鯊魚為什麼會攻擊ME呢？"
+    },
+    {
+      "zh": "It turned out that my legs were bleeding!",
+      "en": "It turned out that my legs were bleeding!",
+      "jp": "足が出血していることがわかりました！",
+      "fz": "原來是ME的腿在流血！"
+    },
+    {
+      "zh": "Ruined! What else can I do! !",
+      "en": "Ruined! What else can I do! !",
+      "jp": "廃墟！他に何ができますか？！",
+      "fz": "完蛋了！ME還能怎麼辦！！"
+    },
+    {
+      "zh": "I took out the oxygen nozzle and sprayed it at the shark. It was scared and ran away!",
+      "en": "I took out the oxygen nozzle and sprayed it at the shark. It was scared and ran away!",
+      "jp": "酸素ノズ​​ルを取り出してサメにスプレーしました。怖くて逃げました！",
+      "fz": "ME拿出了氧氣嘴，朝著鯊魚噴去，它被嚇著跑了！"
+    },
+    {
+      "zh": "The bike can't brake! Why?",
+      "en": "The bike can't brake! Why?",
+      "jp": "自転車はブレーキをかけられません！どうして？",
+      "fz": "自行車沒法剎車了！為什麼？"
+    },
+    {
+      "zh": "What? Broken brake handle? !",
+      "en": "What? Broken brake handle? !",
+      "jp": "何？ブレーキハンドルが壊れていますか？！",
+      "fz": "什麼？剎車把手斷了？！"
+    },
+    {
+      "zh": "This is a downhill section, what's going on ahead?",
+      "en": "This is a downhill section, what's going on ahead?",
+      "jp": "これは下り坂のセクションですが、何が起こっているのでしょうか。",
+      "fz": "這是一段下坡路段，前方怎麼了？"
+    },
+    {
+      "zh": "There is a railway ahead, the railings are being put down, I can't make it through!",
+      "en": "There is a railway ahead, the railings are being put down, I can't make it through!",
+      "jp": "前方に鉄道があり、手すりが下がっていて、通れません！",
+      "fz": "前面是一條鐵路，欄杆正在放下去，ME過不去了！"
+    },
+    {
+      "zh": "How can I reduce the speed of the car?",
+      "en": "How can I reduce the speed of the car?",
+      "jp": "車の速度を下げるにはどうすればよいですか？",
+      "fz": "ME要怎麼樣把車子的速度降下來呢？"
+    },
+    {
+      "zh": "There is an umbrella in the back seat, I quickly open it and try it!",
+      "en": "There is an umbrella in the back seat, I quickly open it and try it!",
+      "jp": "後部座席に傘がありますので、さっと開けて試してみます！",
+      "fz": "在後座有一把雨傘，ME趕緊把它打開試試！"
+    },
+    {
+      "zh": "The umbrella is broken! What else can I do to avoid danger?",
+      "en": "The umbrella is broken! What else can I do to avoid danger?",
+      "jp": "傘が壊れた！危険を回避するために他に何ができますか？",
+      "fz": "雨傘居然壞了！ME還有什麼辦法避險？"
+    },
+    {
+      "zh": "I rushed into the bushes, hey, the danger is finally over!",
+      "en": "I rushed into the bushes, hey, the danger is finally over!",
+      "jp": "私は茂みに突入しました、ねえ、危険はついに終わりました！",
+      "fz": "ME一把衝進了灌木叢裡，哎，危險總算是解除了！"
+    },
+    {
+      "zh": "Today, at the subway station, a girl accidentally fell into the railroad tracks! What caused it?",
+      "en": "Today, at the subway station, a girl accidentally fell into the railroad tracks! What caused it?",
+      "jp": "今日、地下鉄の駅で、女の子が誤って線路に落ちました！何が原因ですか？",
+      "fz": "今天在地鐵站，有個女生不小心墜落到了鐵軌裡面，這也太危險了吧，是什麼原因導致的呢？"
+    },
+    {
+      "zh": "Oh! It turned out that she was walking and playing with her mobile phone, and she accidentally stumbled and fell!",
+      "en": "Oh! It turned out that she was walking and playing with her mobile phone, and she accidentally stumbled and fell!",
+      "jp": "おお！彼女は歩いて携帯電話で遊んでいたことが判明し、偶然につまずいて転んだ！",
+      "fz": "哦豁！原來她一邊走一邊在玩手機，一不小心就失足掉了下去，怎麼能這麼大意呢？"
+    },
+    {
+      "zh": "She tried to climb up to the platform, but for some reason, she couldn't climb up. Why?",
+      "en": "She tried to climb up to the platform, but for some reason, she couldn't climb up. Why?",
+      "jp": "彼女はプラットホームに登ろうとしましたが、何らかの理由で登ることができませんでした。どうして？",
+      "fz": "她嘗試著想爬上站台，可是因為一些原因，她沒有辦法爬上去，是為什麼呢？"
+    },
+    {
+      "zh": "It turned out that when she fell, her knee was hurt and she couldn't use her strength at all. She was in a critical situation!",
+      "en": "It turned out that when she fell, her knee was hurt and she couldn't use her strength at all. She was in a critical situation!",
+      "jp": "彼女が倒れたとき、彼女の膝は傷つき、彼女は彼女の力をまったく使うことができなかったことがわかった。彼女は危機的な状況にありました！",
+      "fz": "原來，掉下去的時候，她的膝蓋被摔傷了，完全使不上力，情況好危急啊！"
+    },
+    {
+      "zh": "The male passenger on the platform seemed to have discovered something and hurried to act.",
+      "en": "The male passenger on the platform seemed to have discovered something and hurried to act.",
+      "jp": "プラットフォームの男性の乗客は何かを発見したようで、急いで行動しました。",
+      "fz": "站台上的男乘客似乎，發現了什麼，趕緊行動起來了。"
+    },
+    {
+      "zh": "The enthusiastic passengers hurriedly pressed the emergency stop button. The problem seemed to be solved?",
+      "en": "The enthusiastic passengers hurriedly pressed the emergency stop button. The problem seemed to be solved?",
+      "jp": "熱狂的な乗客は急いで非常停止ボタンを押した。問題は解決したようですか？",
+      "fz": "熱心的男乘客，趕緊按下了緊急停車按鈕，問題似乎解決了？"
+    },
+    {
+      "zh": "Oh my God, the train has entered the station, time is too late! How to do!",
+      "en": "Oh my God, the train has entered the station, time is too late! How to do!",
+      "jp": "なんてこった、電車が駅に入ってきた、時間が遅すぎる！実行する方法！",
+      "fz": "不好，列車已經進站，時間來不及了！怎麼辦！"
+    },
+    {
+      "zh": "There was an emergency shelter in front of her. She crawled in at the fastest speed. She was so lucky!",
+      "en": "There was an emergency shelter in front of her. She crawled in at the fastest speed. She was so lucky!",
+      "jp": "彼女の前に緊急避難所がありました。彼女は最速で這い入った。彼女はとてもラッキーでした！",
+      "fz": "她真是太幸運了，前方正好有一個緊急避險倉，她用最快的速度爬了進去，還好，虛驚一場！"
+    },
+    {
+      "zh": "I was at work today, and there was a commotion in the corridor. What's the trouble?",
+      "en": "I was at work today, and there was a commotion in the corridor. What's the trouble?",
+      "jp": "今日は仕事をしていて、廊下で騒ぎがありました。何が問題なの？",
+      "fz": "今天正在上班，樓道裡發生了一陣騷動，遇到什麼麻煩了？"
+    },
+    {
+      "zh": "It turned out that there was a fire in the corridor, and the smoke was billowing. What should I do?",
+      "en": "It turned out that there was a fire in the corridor, and the smoke was billowing. What should I do?",
+      "jp": "廊下で火事があり、煙が渦巻いていたことが判明した。私は何をすべきか？",
+      "fz": "原來是樓道裡面著火了，濃煙滾滾，這該怎麼辦呢？"
+    },
+    {
+      "zh": "The office is newly built. There should be high-tech fire extinguishing facilities, but it does not seem to be activated?",
+      "en": "The office is newly built. There should be high-tech fire extinguishing facilities, but it does not seem to be activated?",
+      "jp": "事務所は新築です。ハイテク消火設備があるはずなのに、活性化していないようですが？",
+      "fz": "辦公室是新建成的，按道理來說應該會有高科技的滅火設施，但是似乎沒有啟動？"
+    },
+    {
+      "zh": "The automatic sprinkler on the ceiling didn't move at all. It seems that today I can't count on it.",
+      "en": "The automatic sprinkler on the ceiling didn't move at all. It seems that today I can't count on it.",
+      "jp": "天井の自動スプリンクラーはまったく動かなかった。今日は期待できないようです。",
+      "fz": "天花板上的自動噴水嘴紋絲不動，看來今天是指望不上了。"
+    },
+    {
+      "zh": "Hurry up and think of a way to put out the fire!",
+      "en": "Hurry up and think of a way to put out the fire!",
+      "jp": "急いで火を消す方法を考えてください！",
+      "fz": "趕緊想想辦法把火滅掉把！"
+    },
+    {
+      "zh": "I opened the fire hydrant in the corridor, but the fire was so big that these small fire extinguishers couldn't save it.",
+      "en": "I opened the fire hydrant in the corridor, but the fire was so big that these small fire extinguishers couldn't save it.",
+      "jp": "廊下で消火栓を開けましたが、火が大きすぎて消火器で消火できませんでした。",
+      "fz": "ME打開了樓道裡的消防栓，可是火勢實在太大，這些小小的滅火器也救不了。"
+    },
+    {
+      "zh": "Can't wait any longer, run for my life!",
+      "en": "Can't wait any longer, run for my life!",
+      "jp": "もう待つことはできません、私の人生のために走ってください！",
+      "fz": "不能再等下去了，趕緊逃命吧！"
+    },
+    {
+      "zh": "I wanted to go through the escape exit, but the smoke was too thick! Finally I pulled the fire hose out and climbed down the window along the hose.",
+      "en": "I wanted to go through the escape exit, but the smoke was too thick! Finally I pulled the fire hose out and climbed down the window along the hose.",
+      "jp": "脱出出口を抜けたかったのですが、煙が濃すぎました！最後に私は消火ホースを引き出し、ホースに沿って窓を降りました。",
+      "fz": "本來想從逃生出口走，可是煙霧太濃了還是有些危險！ME靈機一動，把消防水管拉出來，順著水管從窗口爬了下去。"
+    },
+    {
+      "zh": "tips",
+      "en": "tips",
+      "jp": "チップ",
+      "fz": "tips"
+    },
+    {
+      "zh": "strength",
+      "en": "strength",
+      "jp": "強さ",
+      "fz": "體力"
+    },
+    {
+      "zh": "lottery",
+      "en": "lottery",
+      "jp": "宝くじ",
+      "fz": "抽獎券"
+    },
+    {
+      "zh": "Corgi",
+      "en": "Corgi",
+      "jp": "コーギー",
+      "fz": "Corgi"
+    },
+    {
+      "zh": "Kitten",
+      "en": "Kitten",
+      "jp": "子猫",
+      "fz": "Kitten"
+    },
+    {
+      "zh": "Probability UP",
+      "en": "Probability UP",
+      "jp": "確率UP",
+      "fz": "內測員資格"
+    },
+    {
+      "zh": "Black cat",
+      "en": "Black cat",
+      "jp": "黒猫",
+      "fz": "黑色的貓"
+    },
+    {
+      "zh": "goodie bag",
+      "en": "goodie bag",
+      "jp": "グッディーバッグ",
+      "fz": "大禮包"
+    },
+    {
+      "zh": "Octopus",
+      "en": "Octopus",
+      "jp": "たこ",
+      "fz": "章魚攻擊"
+    },
+    {
+      "zh": "Freeze",
+      "en": "Freeze",
+      "jp": "氷結",
+      "fz": "冰凍對手"
+    },
+    {
+      "zh": "Tips",
+      "en": "Tips",
+      "jp": "チップ",
+      "fz": "顯示答案"
+    },
+    {
+      "zh": "The kitchen fire!",
+      "en": "The kitchen fire!",
+      "jp": "台所の火！",
+      "fz": "廚房大火事件！"
+    },
+    {
+      "zh": "The bathroom slipped!",
+      "en": "The bathroom slipped!",
+      "jp": "バスルームが滑った！",
+      "fz": "The bathroom slipped!"
+    },
+    {
+      "zh": "Alien octopus!",
+      "en": "Alien octopus!",
+      "jp": "エイリアンタコ！",
+      "fz": "外星章魚事件！"
+    },
+    {
+      "zh": "My sister was kidnapped!",
+      "en": "My sister was kidnapped!",
+      "jp": "妹が誘拐されました！",
+      "fz": "姐姐被綁架了！"
+    },
+    {
+      "zh": "Great Shark in the Deep Sea!",
+      "en": "Great Shark in the Deep Sea!",
+      "jp": "深海のホオジロザメ！",
+      "fz": "深海大鯊魚！"
+    },
+    {
+      "zh": "Brake failure!",
+      "en": "Brake failure!",
+      "jp": "ブレーキの故障！",
+      "fz": "剎車失靈事件！"
+    },
+    {
+      "zh": "The subway push!",
+      "en": "The subway push!",
+      "jp": "地下鉄プッシュ！",
+      "fz": "地鐵推人事件！"
+    },
+    {
+      "zh": "Building on fire!",
+      "en": "Building on fire!",
+      "jp": "火をつけて！",
+      "fz": "大廈著火事件！"
+    },
+    {
+      "zh": "Case 1: The missing lover",
+      "en": "Case 1: The missing lover",
+      "jp": "ケース1：行方不明の恋人",
+      "fz": "案件一：消失的愛人"
+    },
+    {
+      "zh": "Case 2: Invisible guests",
+      "en": "Case 2: Invisible guests",
+      "jp": "ケース2：見えないゲスト",
+      "fz": "案件二：看不見的客人"
+    },
+    {
+      "zh": "Case 3: Honey Beast",
+      "en": "Case 3: Honey Beast",
+      "jp": "ケース3：ハニービースト",
+      "fz": "案件三：蜜糖野獸"
+    },
+    {
+      "zh": "Case 4: Secret Visitor",
+      "en": "Case 4: Secret Visitor",
+      "jp": "ケース4：秘密の訪問者",
+      "fz": "案件四：秘密訪客"
+    },
+    {
+      "zh": "Suspects: husband, bosom friend",
+      "en": "Suspects: husband, bosom friend",
+      "jp": "容疑者：夫、懐かしい友人",
+      "fz": "嫌疑人：Husband、閨蜜"
+    },
+    {
+      "zh": "Suspect: Aunt, classmate",
+      "en": "Suspect: Aunt, classmate",
+      "jp": "容疑者：叔母、同級生",
+      "fz": "嫌疑人：姑媽、同學"
+    },
+    {
+      "zh": "Suspect: landlord, sister",
+      "en": "Suspect: landlord, sister",
+      "jp": "容疑者：家主、姉妹",
+      "fz": "嫌疑人：房東、姐妹"
+    },
+    {
+      "zh": "Suspect: Employee, wife",
+      "en": "Suspect: Employee, wife",
+      "jp": "容疑者：従業員、妻",
+      "fz": "嫌疑人：下屬、Wife"
+    },
+    {
+      "zh": "Investigation site: parking lot, office, bedroom",
+      "en": "Investigation site: parking lot, office, bedroom",
+      "jp": "調査場所：駐車場、事務所、寝室",
+      "fz": "調查場所：停車場、辦公室、臥室"
+    },
+    {
+      "zh": "Investigation site: living room, classroom, kitchen",
+      "en": "Investigation site: living room, classroom, kitchen",
+      "jp": "調査場所：居間、教室、台所",
+      "fz": "調查場所：客廳、教室、廚房"
+    },
+    {
+      "zh": "Investigation site: lawn, beach, backyard, cemetery",
+      "en": "Investigation site: lawn, beach, backyard, cemetery",
+      "jp": "調査場所：芝生、ビーチ、裏庭、墓地",
+      "fz": "調查場所：草坪、沙灘、後院、陵園"
+    },
+    {
+      "zh": "Investigation site: swimming pool, golf course, restaurant, villa",
+      "en": "Investigation site: swimming pool, golf course, restaurant, villa",
+      "jp": "調査地：プール、ゴルフ場、レストラン、別荘",
+      "fz": "調查場所：游泳館、高爾夫球場、餐廳、別墅"
+    },
+    {
+      "zh": "Husband",
+      "en": "Husband",
+      "jp": "夫",
+      "fz": "Husband"
+    },
+    {
+      "zh": "Aunt",
+      "en": "Aunt",
+      "jp": "叔母",
+      "fz": "姑媽"
+    },
+    {
+      "zh": "Landlord",
+      "en": "Landlord",
+      "jp": "家主",
+      "fz": "房東"
+    },
+    {
+      "zh": "Wife",
+      "en": "Wife",
+      "jp": "妻",
+      "fz": "Wife"
+    },
+    {
+      "zh": "I like the left foot to go first when I enter the door, but she actually likes the right foot!",
+      "en": "I like the left foot to go first when I enter the door, but she actually likes the right foot!",
+      "jp": "ドアに入るときは左足が先に行くのが好きですが、実は彼女は右足が好きです！",
+      "fz": "ME進門喜歡左腳先進，她居然喜歡右腳！"
+    },
+    {
+      "zh": "He shouted at home all day: Do you believe in light? Annoying!",
+      "en": "He shouted at home all day: Do you believe in light? Annoying!",
+      "jp": "彼は一日中家で叫んだ：あなたは光を信じますか？迷惑！",
+      "fz": "他整天在家裡喊：你相信光嗎？煩死了！"
+    },
+    {
+      "zh": "I was sleepwalking, sorry!",
+      "en": "I was sleepwalking, sorry!",
+      "jp": "夢遊病でした、ごめんなさい！",
+      "fz": "ME當時正在夢遊，對不起！"
+    },
+    {
+      "zh": "I like to play mc, but he said that the mini world is a legend.",
+      "en": "I like to play mc, but he said that the mini world is a legend.",
+      "jp": "私はmcをプレイするのが好きですが、彼はミニワールドは伝説だと言いました。",
+      "fz": "ME喜歡玩mc，他卻說迷你世界永遠的神"
+    },
+    {
+      "zh": "Every picture has a strange place",
+      "en": "Every picture has a strange place",
+      "jp": "すべての写真には奇妙な場所があります",
+      "fz": "每一張圖都有一個奇怪的地方"
+    },
+    {
+      "zh": "It seems strange, click on it",
+      "en": "It seems strange, click on it",
+      "jp": "ここは変です、クリックしてください",
+      "fz": "這裡很奇怪，點擊它"
+    },
+    {
+      "zh": "You can know the answer here",
+      "en": "You can know the answer here",
+      "jp": "あなたはここで答えを知ることができます",
+      "fz": "這裡可以知道答案喲"
+    },
+    {
+      "zh": "Look at the strangeness of the next picture",
+      "en": "Look at the strangeness of the next picture",
+      "jp": "次の写真の奇妙さを見てください",
+      "fz": "看看下一張圖哪里奇怪"
+    },
+    {
+      "zh": "Click on the light bulb to have a hint",
+      "en": "Click on the light bulb to have a hint",
+      "jp": "電球をクリックしてヒントを得る",
+      "fz": "點擊燈泡有Tip喔"
+    },
+    {
+      "zh": "Hey, there is a problem!",
+      "en": "Hey, there is a problem!",
+      "jp": "ここで少し奇妙",
+      "fz": "Tip顯示這里奇怪"
+    },
+    {
+      "zh": "A dice has 6 sides, how can there be 7?",
+      "en": "A dice has 6 sides, how can there be 7?",
+      "jp": "サイコロには6つの面がありますが、どうして7つの面があるのでしょうか。",
+      "fz": "一個骰子6個面，怎麼會有7呢？"
+    },
+    {
+      "zh": "The shadow of a foot is missing, it's unscientific",
+      "en": "The shadow of a foot is missing, it's unscientific",
+      "jp": "足の影が欠けている、それは非科学的です",
+      "fz": "少了一隻腳的影子，這不科學啊"
+    },
+    {
+      "zh": "No rope can make such a superb action, sick!",
+      "en": "No rope can make such a superb action, sick!",
+      "jp": "どんなロープもそのような素晴らしい行動を起こすことはできません、病気です！",
+      "fz": "沒有繩子也能做出這麼高超的動作，佩服！"
+    },
+    {
+      "zh": "wow! This lit candle has no wick",
+      "en": "wow! This lit candle has no wick",
+      "jp": "わお！この火のともったろうそくには芯がありません",
+      "fz": "wow！這個點燃的蠟燭沒有燈芯啊"
+    },
+    {
+      "zh": "The color of the pen is wrong! A green pen cannot draw a purple line!",
+      "en": "The color of the pen is wrong! A green pen cannot draw a purple line!",
+      "jp": "ペンの色がおかしい！緑のペンは紫の線を引くことはできません！",
+      "fz": "筆的顏色不對！綠筆劃不出紫色的線！"
+    },
+    {
+      "zh": "No, the traffic lights are not purple!",
+      "en": "No, the traffic lights are not purple!",
+      "jp": "いいえ、信号は紫色ではありません！",
+      "fz": "不對不對，紅綠燈沒有紫色的"
+    },
+    {
+      "zh": "Wh...Which side is the men's toilet?",
+      "en": "Wh...Which side is the men's toilet?",
+      "jp": "なに…男子トイレはどちら側？",
+      "fz": "這這這……到底哪一邊才是男廁呀"
+    },
+    {
+      "zh": "The light bulb is on without the wires, which is unreasonable",
+      "en": "The light bulb is on without the wires, which is unreasonable",
+      "jp": "ワイヤーなしで電球が点灯しているのは無理です",
+      "fz": "燈泡沒連電線也亮了，不對不對"
+    },
+    {
+      "zh": "This action may not be completed by one person",
+      "en": "This action may not be completed by one person",
+      "jp": "このアクションは1人で完了できない場合があります",
+      "fz": "這個動作，一個人可能完不成"
+    },
+    {
+      "zh": "How can he grab someone else's handle! Foul!",
+      "en": "How can he grab someone else's handle! Foul!",
+      "jp": "彼はどうやって他の誰かのハンドルをつかむことができますか？ファウル！",
+      "fz": "他怎麼可以抓住別人的手把！犯規了！"
+    },
+    {
+      "zh": "A friend’s head can’t look like a dog’s head",
+      "en": "A friend’s head can’t look like a dog’s head",
+      "jp": "友達の頭は犬の頭のようには見えません",
+      "fz": "朋友的頭不可能是狗頭的樣子"
+    },
+    {
+      "zh": "The arrow is pointing in the wrong direction",
+      "en": "The arrow is pointing in the wrong direction",
+      "jp": "矢印が間違った方向を指している",
+      "fz": "箭頭指錯方向了，是要出大事的"
+    },
+    {
+      "zh": "Amazing! There seems to be an extra finger here",
+      "en": "Amazing! There seems to be an extra finger here",
+      "jp": "すばらしい！ここに余分な指があるようです",
+      "fz": "震驚！這裡好像多了根手指"
+    },
+    {
+      "zh": "How could there be a lotus root here!",
+      "en": "How could there be a lotus root here!",
+      "jp": "どうしてここにレンコンがあるのだろう！",
+      "fz": "這裡怎麼會有個蓮藕！"
+    },
+    {
+      "zh": "Naughty! This eggplant actually got into a group of dolphins",
+      "en": "Naughty! This eggplant actually got into a group of dolphins",
+      "jp": "いたずら！このナスは実際にイルカのグループに入りました",
+      "fz": "調皮！這根茄子居然混進海豚群裡"
+    },
+    {
+      "zh": "There is no water pipe in the toilet on the right, how can you drain it?",
+      "en": "There is no water pipe in the toilet on the right, how can you drain it?",
+      "jp": "右側のトイレには水道管がありませんが、どうやって排水できますか？",
+      "fz": "右邊的廁所沒有水管，沒辦法排水耶"
+    },
+    {
+      "zh": "OMG, how to score a goal without a hole!",
+      "en": "OMG, how to score a goal without a hole!",
+      "jp": "OMG、穴のないゴールを決める方法！",
+      "fz": "震驚，沒有進洞口，談何進球！"
+    },
+    {
+      "zh": "You will fall off if you step out of this door!",
+      "en": "You will fall off if you step out of this door!",
+      "jp": "このドアから出ると脱落します！",
+      "fz": "從這個門走出來會摔下來的！"
+    },
+    {
+      "zh": "It's weird! Carrots are not green",
+      "en": "It's weird! Carrots are not green",
+      "jp": "それは奇妙だ！にんじんは緑色ではありません",
+      "fz": "很奇怪！胡蘿蔔不是綠色的"
+    },
+    {
+      "zh": "How did my friend grow Chinese cabbage here? !",
+      "en": "How did my friend grow Chinese cabbage here? !",
+      "jp": "私の友人はどうやってここで白菜を育てましたか？！",
+      "fz": "朋友怎麼把大白菜種在這裡？！"
+    },
+    {
+      "zh": "There is a chicken wing disguised as a kangaroo",
+      "en": "There is a chicken wing disguised as a kangaroo",
+      "jp": "カンガルーを装った手羽先があります",
+      "fz": "有一隻雞翅偽裝成了袋鼠"
+    },
+    {
+      "zh": "It's terrible, the paws are scared...",
+      "en": "It's terrible, the paws are scared...",
+      "jp": "それはひどいです、足は怖いです...",
+      "fz": "嚇壞了，爪子都嚇反了……"
+    },
+    {
+      "zh": "If the eyes are in this position... it seems pretty cute",
+      "en": "If the eyes are in this position... it seems pretty cute",
+      "jp": "目がこの位置にあるなら...それはかなりかわいいようです",
+      "fz": "如果眼睛長在這個位置，好像也挺可愛的"
+    },
+    {
+      "zh": "It is very dangerous if the balcony does not hit the guardrail. The security has been notified!",
+      "en": "It is very dangerous if the balcony does not hit the guardrail. The security has been notified!",
+      "jp": "バルコニーがガードレールに当たらないと非常に危険です。セキュリティが通知されました！",
+      "fz": "陽台沒撞護欄是很危險的，已經通知居委會了！"
+    },
+    {
+      "zh": "what! The direction of the ostrich's feet is reversed!",
+      "en": "what! The direction of the ostrich's feet is reversed!",
+      "jp": "何！ダチョウの足の方向が逆になります！",
+      "fz": "什麼！鴕鳥的腳掌方向反了！"
+    },
+    {
+      "zh": "There is no clip on this hat",
+      "en": "There is no clip on this hat",
+      "jp": "この帽子にはクリップがありません",
+      "fz": "這個帽子居然沒有夾子夾住"
+    },
+    {
+      "zh": "The workers were too careless, and they actually installed fewer boards",
+      "en": "The workers were too careless, and they actually installed fewer boards",
+      "jp": "労働者は不注意すぎて、実際に設置するボードの数が少なかった",
+      "fz": "師傅太大意了，居然少裝了塊板"
+    },
+    {
+      "zh": "This is a snake, hiding quietly in the red intestine",
+      "en": "This is a snake, hiding quietly in the red intestine",
+      "jp": "これはヘビで、赤い腸に静かに隠れています",
+      "fz": "這是一條蛇，悄悄地藏在紅腸裡"
+    },
+    {
+      "zh": "This is a beauty egg, not an egg!",
+      "en": "This is a beauty egg, not an egg!",
+      "jp": "これは美容卵であり、卵ではありません！",
+      "fz": "這是美妝蛋，不是雞蛋啊！"
+    },
+    {
+      "zh": "It's almost 7 o'clock, the hour hand should point to the 7 position",
+      "en": "It's almost 7 o'clock, the hour hand should point to the 7 position",
+      "jp": "ほぼ7時です。時針は7の位置を指している必要があります",
+      "fz": "快7點了，時針應該指向7的位置"
+    },
+    {
+      "zh": "How can a goat's horns grow bananas!",
+      "en": "How can a goat's horns grow bananas!",
+      "jp": "ヤギの角はどうやってバナナを育てることができますか？",
+      "fz": "山羊的角怎麼會長出香蕉呢！"
+    },
+    {
+      "zh": "High difficulty dislocation, this root should be connected with the back",
+      "en": "High difficulty dislocation, this root should be connected with the back",
+      "jp": "難易度の高い脱臼、この根は背中に接続する必要があります",
+      "fz": "高難度錯位，這一根應該與後面的相連接"
+    },
+    {
+      "zh": "Without a stick, the abacus beads will fall",
+      "en": "Without a stick, the abacus beads will fall",
+      "jp": "棒がないとそろばんビーズが落ちます",
+      "fz": "少了一根棍子，算珠會掉下來的"
+    },
+    {
+      "zh": "It is unreasonable for such a big sun to have no shadow!",
+      "en": "It is unreasonable for such a big sun to have no shadow!",
+      "jp": "こんなに大きな太陽に影がないのは無理！",
+      "fz": "這麼大的太陽，沒有影子是不合理的！"
+    },
+    {
+      "zh": "The legs of this chair are simply misaligned",
+      "en": "The legs of this chair are simply misaligned",
+      "jp": "この椅子の脚は単にずれています",
+      "fz": "這個椅子腳簡直是高難度錯位啊"
+    },
+    {
+      "zh": "How to ride a bicycle without a chain...",
+      "en": "How to ride a bicycle without a chain...",
+      "jp": "チェーンなしで自転車に乗る方法...",
+      "fz": "車鍊子都沒有，怎麼騎呀……"
+    },
+    {
+      "zh": "After identification, this is a scrap car, it has NO! WHEELS!",
+      "en": "After identification, this is a scrap car, it has NO! WHEELS!",
+      "jp": "識別後、これは廃車です、それはありません！ホイール！",
+      "fz": "經過鑑定，這是一輛廢車，它！沒有！車軲轆！"
+    },
+    {
+      "zh": "This pigeon must have superpowers, the shadow is the opposite",
+      "en": "This pigeon must have superpowers, the shadow is the opposite",
+      "jp": "この鳩は超大国を持っている必要があります、影は反対です",
+      "fz": "這只鴿子一定有超能力，影子是反的"
+    },
+    {
+      "zh": "Wait a minute! How could this elephant's nose be a tail",
+      "en": "Wait a minute! How could this elephant's nose be a tail",
+      "jp": "ちょっと待って！この象の鼻はどうして尻尾になるのでしょうか",
+      "fz": "慢著！這隻大象的鼻子怎麼會是一條尾巴"
+    },
+    {
+      "zh": "I found out, this marble has no shadow",
+      "en": "I found out, this marble has no shadow",
+      "jp": "この大理石には影がないことがわかりました",
+      "fz": "逮到了，這一顆彈珠沒有影子"
+    },
+    {
+      "zh": "This boy has no shadow, maybe he is an alien",
+      "en": "This boy has no shadow, maybe he is an alien",
+      "jp": "この少年には影がない、多分彼はエイリアンだ",
+      "fz": "這個男孩沒有影子，或許他不屬於這裡"
+    },
+    {
+      "zh": "This foot is missing a toe",
+      "en": "This foot is missing a toe",
+      "jp": "この足にはつま先がありません",
+      "fz": "這隻腳丫子少了一個腳指頭呀"
+    },
+    {
+      "zh": "Ah, how did this sister's body disappear?",
+      "en": "Ah, how did this sister's body disappear?",
+      "jp": "ああ、この妹の体はどうやって消えたの？",
+      "fz": "啊，這位姐姐的身體怎麼消失了"
+    },
+    {
+      "zh": "The taxi's wheel fell off, and the driver didn't even know!",
+      "en": "The taxi's wheel fell off, and the driver didn't even know!",
+      "jp": "タクシーの車輪が落ちて、運転手も知らなかった！",
+      "fz": "的士的車輪掉了，司機居然不知道！"
+    },
+    {
+      "zh": "Are there any plates? The eggs are placed directly on the table",
+      "en": "Are there any plates? The eggs are placed directly on the table",
+      "jp": "プレートはありますか？卵はテーブルの上に直接置かれます",
+      "fz": "沒有碟子了嗎？雞蛋直接放在桌子上了"
+    },
+    {
+      "zh": "This column is misplaced, which is really weird",
+      "en": "This column is misplaced, which is really weird",
+      "jp": "この列は見当違いです、それは本当に奇妙です",
+      "fz": "這根柱子錯位了，很怪很怪很怪很怪"
+    },
+    {
+      "zh": "This is a dry land, pretending to be a cookie!",
+      "en": "This is a dry land, pretending to be a cookie!",
+      "jp": "これは、クッキーのふりをして、乾燥した土地です！",
+      "fz": "這是乾涸的土地，居然冒充餅乾！"
+    },
+    {
+      "zh": "What kind of pineapple + cantaloupe?",
+      "en": "What kind of pineapple + cantaloupe?",
+      "jp": "どんなパイナップル+マスクメロン？",
+      "fz": "菠蘿+哈密瓜是什麼品種？"
+    },
+    {
+      "zh": "Perfume shouldn't be in the condiment area",
+      "en": "Perfume shouldn't be in the condiment area",
+      "jp": "香水は調味料エリアにあるべきではありません",
+      "fz": "香水不該出現在調料區耶"
+    },
+    {
+      "zh": "If I’m not mistaken, this is a strange potato",
+      "en": "If I’m not mistaken, this is a strange potato",
+      "jp": "私が間違えなければ、これは奇妙なジャガイモです",
+      "fz": "如果沒有看錯的話，這是一顆亂入的土豆"
+    },
+    {
+      "zh": "This glass is not pitaya juice, like watermelon juice!",
+      "en": "This glass is not pitaya juice, like watermelon juice!",
+      "jp": "このグラスはスイカジュースのようなピタヤジュースではありません！",
+      "fz": "這一杯不是火龍果汁，像西瓜汁！"
+    },
+    {
+      "zh": "Come and count, there is a chicken here",
+      "en": "Come and count, there is a chicken here",
+      "jp": "来て数えなさい、ここに鶏がいる",
+      "fz": "快來快來數一數，這裡有隻雞"
+    },
+    {
+      "zh": "Whose button fell in, hurry up and take it away",
+      "en": "Whose button fell in, hurry up and take it away",
+      "jp": "ボタンが落ちた人、急いでそれを奪う",
+      "fz": "是誰的鈕扣掉進來了，快點拿走"
+    },
+    {
+      "zh": "Did mother make a mistake? The sausage has become a silkworm chrysalis",
+      "en": "Did mother make a mistake? The sausage has become a silkworm chrysalis",
+      "jp": "母は間違えましたか？ソーセージはカイコになりました",
+      "fz": "媽媽是不是搞錯了，腸仔變蠶蛹了"
+    },
+    {
+      "zh": "Whose fruit has fallen, come claim it",
+      "en": "Whose fruit has fallen, come claim it",
+      "jp": "果物が落ちた人は、それを主張しに来てください",
+      "fz": "誰的三華李掉了，來認領一下"
+    },
+    {
+      "zh": "The core of avocado does not grow egg yolk",
+      "en": "The core of avocado does not grow egg yolk",
+      "jp": "アボカドの芯は卵黄を育てません",
+      "fz": "牛油果的核不會長出蛋黃"
+    },
+    {
+      "zh": "It's weird! No coconuts grow on the umbrellas",
+      "en": "It's weird! No coconuts grow on the umbrellas",
+      "jp": "それは奇妙だ！傘にはココナッツは生えません",
+      "fz": "很奇怪！遮陽傘上不會長椰子"
+    },
+    {
+      "zh": "This is a sponge, not a dish",
+      "en": "This is a sponge, not a dish",
+      "jp": "これはスポンジであり、皿ではありません",
+      "fz": "這不是海綿嗎？不是一道菜"
+    },
+    {
+      "zh": "Who threw the buds into the pistachios! Naughty!",
+      "en": "Who threw the buds into the pistachios! Naughty!",
+      "jp": "ピスタチオにつぼみを投げたのは誰だ！いたずら！",
+      "fz": "是誰把花苞丟進開心果裡的！調皮！"
+    },
+    {
+      "zh": "This color is wrong, how can it be inside",
+      "en": "This color is wrong, how can it be inside",
+      "jp": "この色は間違っています、どうして中にあるのですか",
+      "fz": "這個顏色不對，居然混進來了"
+    },
+    {
+      "zh": "The \"HOTEL\" on the light board is mistyped",
+      "en": "The \"HOTEL\" on the light board is mistyped",
+      "jp": "ライトボードの「HOTEL」のタイプミス",
+      "fz": "燈牌上的HOTEL打錯了，考試是要扣分的"
+    },
+    {
+      "zh": "1, 2, 3, 4, 5...6! Six fingers!",
+      "en": "1, 2, 3, 4, 5...6! Six fingers!",
+      "jp": "1、2、3、4、5 ... 6！6本の指！",
+      "fz": "1, 2, 3, 4, 5...6! Six fingers!"
+    },
+    {
+      "zh": "This is a fake, the English of the police is POLICE",
+      "en": "This is a fake, the English of the police is POLICE",
+      "jp": "これは偽物です、警察の英語はPOLICEです",
+      "fz": "這是冒牌的，警察的English是POLICE"
+    },
+    {
+      "zh": "The boatman's lower body disappeared",
+      "en": "The boatman's lower body disappeared",
+      "jp": "船頭の下半身が消えた",
+      "fz": "The boatman's lower body disappeared"
+    },
+    {
+      "zh": "The leaves of this orange are not like this!",
+      "en": "The leaves of this orange are not like this!",
+      "jp": "このオレンジの葉はこんな感じじゃない！",
+      "fz": "這個橘子的葉子不是這樣子的！"
+    },
+    {
+      "zh": "This one has no chocolate sauce, terrible!",
+      "en": "This one has no chocolate sauce, terrible!",
+      "jp": "これはチョコレートソースがない、ひどい！",
+      "fz": "這個沒有巧克力醬，差評"
+    },
+    {
+      "zh": "The arrow is reversed, it will mislead the vehicle",
+      "en": "The arrow is reversed, it will mislead the vehicle",
+      "jp": "矢印が逆になっていると、車両を誤解させる可能性があります",
+      "fz": "不行，箭頭反了，會誤導車輛行駛的"
+    },
+    {
+      "zh": "Ha ha! This one is shorter than the others",
+      "en": "Ha ha! This one is shorter than the others",
+      "jp": "ハハ！これは他のものより短いです",
+      "fz": "逮到了，這一根比其他的要短上一截"
+    },
+    {
+      "zh": "Fish bones appear in the school of fish! strangeness!",
+      "en": "Fish bones appear in the school of fish! strangeness!",
+      "jp": "魚の群れに魚の骨が登場！ストレンジネス！",
+      "fz": "魚骨頭！出現在魚群裡！奇怪！"
+    },
+    {
+      "zh": "Wait, this is a bag!",
+      "en": "Wait, this is a bag!",
+      "jp": "待って、これはバッグです！",
+      "fz": "等等，這是一個包包！"
+    },
+    {
+      "zh": "Wait, this is not ice cream, it's a cloud!",
+      "en": "Wait, this is not ice cream, it's a cloud!",
+      "jp": "待って、これはアイスクリームではなく、雲です！",
+      "fz": "等等，這個不是冰淇淋，是雲朵！"
+    },
+    {
+      "zh": "The long one is the hour hand and the short one is the minute hand. It cannot be the same length!",
+      "en": "The long one is the hour hand and the short one is the minute hand. It cannot be the same length!",
+      "jp": "長い方が時針、短い方が分針です。同じ長さにすることはできません！",
+      "fz": "長的是時針,短的是分針，不可能一樣長的！"
+    },
+    {
+      "zh": "Ice cream has no sticks!",
+      "en": "Ice cream has no sticks!",
+      "jp": "アイスクリームにはスティックがありません！",
+      "fz": "逮到了！冰棒沒有棒！"
+    },
+    {
+      "zh": "This train has no tracks",
+      "en": "This train has no tracks",
+      "jp": "この列車には線路がありません",
+      "fz": "這個列車沒有軌道，劃重點劃重點，下次要考的"
+    },
+    {
+      "zh": "The invisible handle can only be seen by those who pass",
+      "en": "The invisible handle can only be seen by those who pass",
+      "jp": "見えないハンドルは通りすがりの人だけが見ることができます",
+      "fz": "隱形的手把，只有通關的人才看得到"
+    },
+    {
+      "zh": "Take a look here, there was an undercooked potato chip",
+      "en": "Take a look here, there was an undercooked potato chip",
+      "jp": "ここを見てください、調理が不十分なポテトチップスがありました",
+      "fz": "看看這裡，亂入了一根沒熟的土豆條"
+    },
+    {
+      "zh": "If the foot is misplaced, the horse will fall",
+      "en": "If the foot is misplaced, the horse will fall",
+      "jp": "足を置き忘れると馬が倒れます",
+      "fz": "傲嬌的小腳錯位了，馬兒會摔倒的"
+    },
+    {
+      "zh": "Hold on, the feet in its reflection disappeared!",
+      "en": "Hold on, the feet in its reflection disappeared!",
+      "jp": "ちょっと待って、反射した足が消えた！",
+      "fz": "慢著，它倒影裡的腳消失了！"
+    },
+    {
+      "zh": "Two cars appeared on the sea, which is illogical!",
+      "en": "Two cars appeared on the sea, which is illogical!",
+      "jp": "海に2台の車が登場しましたが、これは非論理的です！",
+      "fz": "海上出現了兩輛車，不合邏輯！"
+    },
+    {
+      "zh": "A yellow butterfly flew in",
+      "en": "A yellow butterfly flew in",
+      "jp": "黄色い蝶が飛んできた",
+      "fz": "一隻黃色的蝴蝶飛了進來"
+    },
+    {
+      "zh": "The orangutan has no nose and can't breathe",
+      "en": "The orangutan has no nose and can't breathe",
+      "jp": "オランウータンには鼻がなく、呼吸ができません",
+      "fz": "猩猩沒有鼻子，沒辦法呼吸了"
+    },
+    {
+      "zh": "Without paper, what are they writing?",
+      "en": "Without paper, what are they writing?",
+      "jp": "紙なしで、彼らは何を書いていますか？",
+      "fz": "沒有紙，他們在寫什麼呢？"
+    },
+    {
+      "zh": "Someone is pranking! Change the car logo to a faucet",
+      "en": "Someone is pranking! Change the car logo to a faucet",
+      "jp": "誰かがいたずらしています！車のロゴを蛇口に変更します",
+      "fz": "有人惡作劇把車標換成了水龍頭"
+    },
+    {
+      "zh": "Take a closer look, the upper body of the statue seems to be a real person",
+      "en": "Take a closer look, the upper body of the statue seems to be a real person",
+      "jp": "よく見ると、上半身は実在の人物のようです",
+      "fz": "仔細一看，雕像的上半身好像是真人"
+    },
+    {
+      "zh": "There is an extra pen under the magnifying glass",
+      "en": "There is an extra pen under the magnifying glass",
+      "jp": "虫眼鏡の下に余分なペンがあります",
+      "fz": "放大鏡下多了支筆"
+    },
+    {
+      "zh": "The color of this umbrella is different, and it quietly mixed in",
+      "en": "The color of this umbrella is different, and it quietly mixed in",
+      "jp": "この傘の色が違い、静かに混ざり合っています",
+      "fz": "這把傘顏色不一樣，悄悄混了進來"
+    },
+    {
+      "zh": "How do duck wings grow on duck legs",
+      "en": "How do duck wings grow on duck legs",
+      "jp": "アヒルの羽はアヒルの足でどのように成長しますか",
+      "fz": "鴨腿上怎麼會長鴨翅"
+    },
+    {
+      "zh": "Without the bar, it didn't fall down",
+      "en": "Without the bar, it didn't fall down",
+      "jp": "バーがなければ、落ちませんでした",
+      "fz": "沒有槓槓，居然沒掉下來"
+    },
+    {
+      "zh": "The slide has been sealed",
+      "en": "The slide has been sealed",
+      "jp": "スライドは密封されています",
+      "fz": "滑滑梯的口子被封起來了"
+    },
+    {
+      "zh": "Caught a meow!",
+      "en": "Caught a meow!",
+      "jp": "ニャーを捕まえた！",
+      "fz": "抓到一隻喵喵！"
+    },
+    {
+      "zh": "It’s 200 meters, not 200 kilometers.",
+      "en": "It’s 200 meters, not 200 kilometers.",
+      "jp": "200キロではなく200メートルです。",
+      "fz": "It’s 200 meters, not 200 kilometers."
+    },
+    {
+      "zh": "The pen in his hand is missing, how to draw",
+      "en": "The pen in his hand is missing, how to draw",
+      "jp": "手にペンがない、描き方",
+      "fz": "手上的筆不見了，怎麼畫畫"
+    },
+    {
+      "zh": "The stove is gone and the iron pan is hanging in the air",
+      "en": "The stove is gone and the iron pan is hanging in the air",
+      "jp": "ストーブがなくなり、鉄鍋が宙に浮いています",
+      "fz": "灶台不見了，鐵鍋懸空了"
+    },
+    {
+      "zh": "The chair leg is missing",
+      "en": "The chair leg is missing",
+      "jp": "椅子の脚がありません",
+      "fz": "椅子腳少了一隻"
+    },
+    {
+      "zh": "A rope is missing! Danger! !",
+      "en": "A rope is missing! Danger! !",
+      "jp": "ロープがありません！危険！！",
+      "fz": "少了根繩子！危險！！"
+    },
+    {
+      "zh": "The aunt who sells seafood is missing one end of her hand",
+      "en": "The aunt who sells seafood is missing one end of her hand",
+      "jp": "シーフードを売る叔母は片方の手を失っている",
+      "fz": "賣海鮮的阿姨少了一截手"
+    },
+    {
+      "zh": "There is a small boat in the reflection",
+      "en": "There is a small boat in the reflection",
+      "jp": "反射の中に小さなボートがあります",
+      "fz": "倒影裡多了一艘小船"
+    },
+    {
+      "zh": "The Burj Al Arab has become a banana",
+      "en": "The Burj Al Arab has become a banana",
+      "jp": "ブルジュアルアラブはバナナになりました",
+      "fz": "帆船酒店變成香蕉了"
+    },
+    {
+      "zh": "The lamp becomes a magpie",
+      "en": "The lamp becomes a magpie",
+      "jp": "ランプがカササギになります",
+      "fz": "檯燈變成了一隻喜鵲"
+    },
+    {
+      "zh": "There is no possibility of warships in this place",
+      "en": "There is no possibility of warships in this place",
+      "jp": "この場所に軍艦の可能性はありません",
+      "fz": "這個地方不可能出現戰艦"
+    },
+    {
+      "zh": "This is a walnut, not a cliff",
+      "en": "This is a walnut, not a cliff",
+      "jp": "これはクルミであり、崖ではありません",
+      "fz": "這是核桃，不是峭壁噢"
+    },
+    {
+      "zh": "A cell phone parked in the parking lot",
+      "en": "A cell phone parked in the parking lot",
+      "jp": "駐車場に駐車した携帯電話",
+      "fz": "停車場裡停了部手機"
+    },
+    {
+      "zh": "How can there be road arrows on the runway",
+      "en": "How can there be road arrows on the runway",
+      "jp": "滑走路に道路の矢印があるのはどうしてですか",
+      "fz": "跑道上怎麼會有公路的箭頭"
+    },
+    {
+      "zh": "Bamboo becomes sugar cane",
+      "en": "Bamboo becomes sugar cane",
+      "jp": "竹がサトウキビになります",
+      "fz": "竹子變成了甘蔗"
+    },
+    {
+      "zh": "Danger, there is no support under her feet!",
+      "en": "Danger, there is no support under her feet!",
+      "jp": "危険、彼女の足元にはサポートがありません！",
+      "fz": "危險，她腳下沒有支撐點！"
+    },
+    {
+      "zh": "The basketball hoop has no shelf",
+      "en": "The basketball hoop has no shelf",
+      "jp": "バスケットボールのフープには棚がありません",
+      "fz": "籃球架沒有架子噢"
+    },
+    {
+      "zh": "You can't use a tennis racket to play badminton",
+      "en": "You can't use a tennis racket to play badminton",
+      "jp": "テニスラケットを使ってバドミントンをすることはできません",
+      "fz": "怎麼會用網球拍打羽毛球"
+    },
+    {
+      "zh": "The clay doll above has no nostrils",
+      "en": "The clay doll above has no nostrils",
+      "jp": "上の粘土人形には鼻孔がありません",
+      "fz": "上面這個泥娃娃沒有鼻孔"
+    },
+    {
+      "zh": "The puppy pretends to be a penguin!",
+      "en": "The puppy pretends to be a penguin!",
+      "jp": "子犬はペンギンのふりをします！",
+      "fz": "小狗冒充企鵝！"
+    },
+    {
+      "zh": "Gorilla pretending to be a giant panda!",
+      "en": "Gorilla pretending to be a giant panda!",
+      "jp": "ジャイアントパンダのふりをしているゴリラ！",
+      "fz": "大猩猩冒充大熊貓！"
+    },
+    {
+      "zh": "How could baby penguin take a gun",
+      "en": "How could baby penguin take a gun",
+      "jp": "赤ちゃんペンギンはどうやって銃を持っていくことができますか",
+      "fz": "企鵝寶寶怎麼可能拿槍"
+    },
+    {
+      "zh": "How can this chicken be a dog's body!",
+      "en": "How can this chicken be a dog's body!",
+      "jp": "どうしてこの鶏は犬の体になれますか！",
+      "fz": "這隻雞怎麼是狗狗的身體！"
+    },
+    {
+      "zh": "Dog's eyes are fake",
+      "en": "Dog's eyes are fake",
+      "jp": "犬の目は偽物です",
+      "fz": "Dog's eyes are fake"
+    },
+    {
+      "zh": "The owl pretends to be a koala!",
+      "en": "The owl pretends to be a koala!",
+      "jp": "フクロウはコアラのふりをします！",
+      "fz": "貓頭鷹冒充考拉！"
+    },
+    {
+      "zh": "There can be no rockets next to the court!",
+      "en": "There can be no rockets next to the court!",
+      "jp": "コートの隣にロケットはあり得ません！",
+      "fz": "小區旁邊可不能有火箭呀！"
+    },
+    {
+      "zh": "How can helmets be sold on the fruit stand!",
+      "en": "How can helmets be sold on the fruit stand!",
+      "jp": "フルーツスタンドでヘルメットを売るにはどうすればいいですか？",
+      "fz": "水果攤上怎麼會賣頭盔呢！"
+    },
+    {
+      "zh": "Diving in socks is a foul!",
+      "en": "Diving in socks is a foul!",
+      "jp": "靴下でのダイビングはファウルです！",
+      "fz": "穿襪子跳水是犯規的！"
+    },
+    {
+      "zh": "Why is an octopus mixed in the sausage!",
+      "en": "Why is an octopus mixed in the sausage!",
+      "jp": "ソーセージにタコが混ざっているのはなぜ！",
+      "fz": "香腸中怎麼混進了一隻章魚！"
+    },
+    {
+      "zh": "Green apples will not grow in string beans!",
+      "en": "Green apples will not grow in string beans!",
+      "jp": "さやいんげんはひも豆では育ちません！",
+      "fz": "四季豆裡是不會長出青蘋果的！"
+    },
+    {
+      "zh": "The hedgehog thought he was a little duck!",
+      "en": "The hedgehog thought he was a little duck!",
+      "jp": "ハリネズミは彼が小さなアヒルだと思った！",
+      "fz": "刺猬以為自己是一隻小鴨子！"
+    },
+    {
+      "zh": "It is unreasonable to slap badminton with electric mosquitoes!",
+      "en": "It is unreasonable to slap badminton with electric mosquitoes!",
+      "jp": "バドミントンを電気蚊で叩くのは無理です！",
+      "fz": "拿電蚊拍打羽毛球是不合理噠！"
+    },
+    {
+      "zh": "You can't eat sushi dipped in inkpad",
+      "en": "You can't eat sushi dipped in inkpad",
+      "jp": "インクパッドに浸したお寿司は食べられません",
+      "fz": "壽司可不能蘸著印泥吃"
+    },
+    {
+      "zh": "This athlete has a shorter bar than others! Referee, she cheated!",
+      "en": "This athlete has a shorter bar than others! Referee, she cheated!",
+      "jp": "このアスリートは他のアスリートよりもバーが短いです！審判、彼女はだましました！",
+      "fz": "這名運動員的欄比別人矮！老師，她作弊！"
+    },
+    {
+      "zh": "Her shadow turned out to be a shark!",
+      "en": "Her shadow turned out to be a shark!",
+      "jp": "彼女の影はサメであることが判明しました！",
+      "fz": "她的影子居然是一條鯊魚！"
+    },
+    {
+      "zh": "It can even knock the ball without a finger!",
+      "en": "It can even knock the ball without a finger!",
+      "jp": "指を使わずにボールをノックすることもできます！",
+      "fz": "少了一隻手指居然也能顛球！"
+    },
+    {
+      "zh": "Pistachios as big as bread? It's outrageous!",
+      "en": "Pistachios as big as bread? It's outrageous!",
+      "jp": "パンと同じくらいの大きさのピスタチオ？とんでもない！",
+      "fz": "和麵包一樣大的開心果？就離譜！"
+    },
+    {
+      "zh": "This man’s ears are gone, so terrifying!",
+      "en": "This man’s ears are gone, so terrifying!",
+      "jp": "この男の耳がなくなったので、恐ろしいです！",
+      "fz": "這個人的耳朵不見了，好恐怖呀！"
+    },
+    {
+      "zh": "How to get a bitter gourd in the cactus!",
+      "en": "How to get a bitter gourd in the cactus!",
+      "jp": "サボテンにゴーヤを入れる方法！",
+      "fz": "仙人掌裡怎麼混進去一隻苦瓜！"
+    },
+    {
+      "zh": "The wheels are gone, it looks like we are going to give up the game!",
+      "en": "The wheels are gone, it looks like we are going to give up the game!",
+      "jp": "車輪がなくなった、ゲームをあきらめようとしているようだ！",
+      "fz": "輪子都沒了，看起來要放棄比賽了！"
+    },
+    {
+      "zh": "Cigarettes are not very stable as pillars!",
+      "en": "Cigarettes are not very stable as pillars!",
+      "jp": "タバコは柱としてあまり安定していません！",
+      "fz": "香煙當柱子，可不太穩固呀！"
+    },
+    {
+      "zh": "Red plum 3! The game producer is really crazy!",
+      "en": "Red plum 3! The game producer is really crazy!",
+      "jp": "レッドプラム3！ゲームプロデューサーは本当にクレイジーです！",
+      "fz": "紅色的梅花3！遊戲製作人真是喪心病狂！"
+    },
+    {
+      "zh": "Bamboo shoots blend in perfectly! Hey, can't you find it at all!",
+      "en": "Bamboo shoots blend in perfectly! Hey, can't you find it at all!",
+      "jp": "タケノコが完璧に溶け込んでいます！ねえ、あなたはそれをまったく見つけることができません！",
+      "fz": "竹筍完美融入！嘿嘿，是不是根本找不到！"
+    },
+    {
+      "zh": "Stop taking pictures, the pedals are gone!",
+      "en": "Stop taking pictures, the pedals are gone!",
+      "jp": "写真を撮るのをやめなさい、ペダルはなくなった！",
+      "fz": "腳蹬都沒了，別拍照啦！"
+    },
+    {
+      "zh": "Their umbrella handles are gone and they can still hold their umbrellas, amazing!",
+      "en": "Their umbrella handles are gone and they can still hold their umbrellas, amazing!",
+      "jp": "彼らの傘のハンドルはなくなり、彼らはまだ傘を保持することができます、素晴らしいです！",
+      "fz": "傘柄都沒了還能打傘，厲害！"
+    },
+    {
+      "zh": "The rope is not held, be careful that the puppy runs away",
+      "en": "The rope is not held, be careful that the puppy runs away",
+      "jp": "ロープがつかまっていないので、子犬が逃げるのに注意してください",
+      "fz": "繩子沒牽住，小心狗勾跑走喔"
+    },
+    {
+      "zh": "This is a fake tomato...",
+      "en": "This is a fake tomato...",
+      "jp": "これは偽のトマトです...",
+      "fz": "這是一顆假假的西紅柿……"
+    },
+    {
+      "zh": "Mysterious egg",
+      "en": "Mysterious egg",
+      "jp": "不思議な卵",
+      "fz": "Mysterious egg"
+    },
+    {
+      "zh": "<color=#000>If you pass Lv.</c> <color=#f00>{0}</c> <color=#000>, you can save me out!</c>",
+      "en": "<color=#000>If you pass Lv.</c> <color=#f00>{0}</c> <color=#000>, you can save me out!</c>",
+      "jp": "<color=#000>Lv.</c> <color=#f00>{0}</c> <color=#000>に合格すれば、私を救うことができます！</c>",
+      "fz": "<color=#000>還有</c> <color=#f00>{0}</c> <color=#000>關，就能救ME出去！</c>"
+    },
+    {
+      "zh": "<color=#000>There is also Lv.</c> <color=#f00>{0}</c> <color=#000>, you can save me out!</c>",
+      "en": "<color=#000>There is also Lv.</c> <color=#f00>{0}</c> <color=#000>, you can save me out!</c>",
+      "jp": "<color=#000>続ける！Lv.</c> <color=#f00>{0}</c> <color=#000>に合格すれば出られます！</c>",
+      "fz": "<color=#000>還有</c> <color=#f00>{0}</c> <color=#000>關，就能救ME出去！</c>"
+    },
+    {
+      "zh": "<color=#000>Go on! Pass Lv.</c> <color=#f00>{0}</c> <color=#000> and I can get out!</c>",
+      "en": "<color=#000>Go on! Pass Lv.</c> <color=#f00>{0}</c> <color=#000> and I can get out!</c>",
+      "jp": "<color=#000>続ける！Lv.</c> <color=#f00>{0}</c> <color=#000>に合格すれば出られます！</c>",
+      "fz": "<color=#000>再過</c> <color=#f00>{0}</c> <color=#000>關，ME就能出去！</c>"
+    },
+    {
+      "zh": "<color=#000>Pass Lv.</c> <color=#f00>{0}</c> <color=#000> and I will be out!</c>",
+      "en": "<color=#000>Pass Lv.</c> <color=#f00>{0}</c> <color=#000> and I will be out!</c>",
+      "jp": "<color=#000>Lv.</c> <color=#f00>{0}</c> <color=#000>に合格すれば、私は出かけます！</c>",
+      "fz": "<color=#000>再過</c> <color=#f00>{0}</c> <color=#000>關，ME就出來了！</c>"
+    },
+    {
+      "zh": "<color=#000>It's still</c><color=#f00>{0}</c> <color=#000>Lv.</c> <color=#f00>{1}</c> <color=#000> off to victory, go!</c>",
+      "en": "<color=#000>It's still</c><color=#f00>{0}</c> <color=#000>Lv.</c> <color=#f00>{1}</c> <color=#000> off to victory, go!</c>",
+      "jp": "<color=#000>それはまだ勝利への</c><color=#f00>{0}</c> <color=#000>Lv.</c> <color=#f00>{1}</c> <color=#000>オフです、行きます！</c>",
+      "fz": "<color=#000>距離</c><color=#f00>{0}</c> <color=#000>還差</c> <color=#f00>{1}</c> <color=#000>關！衝啊！</c>"
+    },
+    {
+      "zh": "Currently unlocked to the lv.{0}",
+      "en": "Currently unlocked to the lv.{0}",
+      "jp": "現在、lv.{0}にロック解除されています",
+      "fz": "當前已經解鎖到{0}關"
+    },
+    {
+      "zh": "Completed",
+      "en": "Completed",
+      "jp": "完了",
+      "fz": "已經領取過了"
+    },
+    {
+      "zh": "Compare with other players",
+      "en": "Compare with other players",
+      "jp": "他のプレイヤーと比較する",
+      "fz": "來和怪怪們切磋一下"
+    },
+    {
+      "zh": "The version does not support this feature",
+      "en": "The version does not support this feature",
+      "jp": "バージョンはこの機能をサポートしていません",
+      "fz": "版本暫不支持該功能"
+    },
+    {
+      "zh": "No content, please try again later",
+      "en": "No content, please try again later",
+      "jp": "コンテンツがありません。しばらくしてからもう一度お試しください",
+      "fz": "暫無內容,請稍後再試"
+    },
+    {
+      "zh": "Desktop icon added successfully",
+      "en": "Desktop icon added successfully",
+      "jp": "デスクトップアイコンが正常に追加されました",
+      "fz": "桌面圖標添加成功"
+    },
+    {
+      "zh": "Tap to close",
+      "en": "Tap to close",
+      "jp": "タップして閉じる",
+      "fz": "點擊關閉"
+    },
+    {
+      "zh": "20s countdown",
+      "en": "20s countdown",
+      "jp": "20秒のカウントダウン",
+      "fz": "倒計時20秒"
+    },
+    {
+      "zh": "No rewards for closing now",
+      "en": "No rewards for closing now",
+      "jp": "今すぐ閉じることに対する報酬はありません",
+      "fz": "現在關閉不會獲得獎勵"
+    },
+    {
+      "zh": "Close ad",
+      "en": "Close ad",
+      "jp": "広告を閉じる",
+      "fz": "關閉廣告"
+    },
+    {
+      "zh": "Keep watching",
+      "en": "Keep watching",
+      "jp": "見続けて",
+      "fz": "繼續觀看"
+    },
+    {
+      "zh": "Emergency Rescue Team",
+      "en": "Emergency Rescue Team",
+      "jp": "緊急救助チーム",
+      "fz": "緊急救援隊"
+    },
+    {
+      "zh": "You have found all the clues of the current scene",
+      "en": "You have found all the clues of the current scene",
+      "jp": "あなたは現在のシーンのすべての手がかりを見つけました",
+      "fz": "你已找完當前場景的全部線索"
+    },
+    {
+      "zh": "Please find the 5 differences in this picture",
+      "en": "Please find the 5 differences in this picture",
+      "jp": "この写真の5つの違いを見つけてください",
+      "fz": "請找出這幅圖中的5處不同"
+    },
+    {
+      "zh": "2021 Unlimited Fire Elimination Tournament",
+      "en": "2021 Unlimited Fire Elimination Tournament",
+      "jp": "2021年無制限の消火トーナメント",
+      "fz": "2021無限火力淘汰賽"
+    },
+    {
+      "zh": "Opponents in this round",
+      "en": "Opponents in this round",
+      "jp": "相手",
+      "fz": "本輪對手："
+    },
+    {
+      "zh": "Free",
+      "en": "Free",
+      "jp": "自由",
+      "fz": "免費獲得"
+    },
+    {
+      "zh": "Octopus",
+      "en": "Silt",
+      "jp": "シルト",
+      "fz": "章魚攻擊"
+    },
+    {
+      "zh": "Freeze",
+      "en": "Freeze",
+      "jp": "氷結",
+      "fz": "冰凍對手"
+    },
+    {
+      "zh": "Hint",
+      "en": "Hint",
+      "jp": "ヒント",
+      "fz": "Hint"
+    },
+    {
+      "zh": "Each pk victory can replace the opponent's ranking",
+      "en": "Each pk victory can replace the opponent's ranking",
+      "jp": "各pkの勝利は、対戦相手のランキングを置き換えることができます",
+      "fz": "每局pk勝利即可取代對手排名"
+    },
+    {
+      "zh": "No.{0}",
+      "en": "No.{0}",
+      "jp": "No.{0}",
+      "fz": "No.{0}"
+    },
+    {
+      "zh": "Choose an opponent",
+      "en": "Choose an opponent",
+      "jp": "対戦相手を選ぶ",
+      "fz": "選擇對手"
+    },
+    {
+      "zh": "My ranking:",
+      "en": "My ranking:",
+      "jp": "私のランキング：",
+      "fz": "My ranking:"
+    },
+    {
+      "zh": "Challenge opponents and win higher rankings!",
+      "en": "Challenge opponents and win higher rankings!",
+      "jp": "対戦相手に挑戦し、より高いランキングを獲得しましょう！",
+      "fz": "挑戰王者對手，贏取更高排名！"
+    },
+    {
+      "zh": "You won the title: God of War!",
+      "en": "You won the title: God of War!",
+      "jp": "あなたはタイトルを獲得しました：ゴッド・オブ・ウォー！",
+      "fz": "您獲得了稱號：戰神！"
+    },
+    {
+      "zh": "Peak moment",
+      "en": "Peak moment",
+      "jp": "ピークモーメント",
+      "fz": "巔峰時刻"
+    },
+    {
+      "zh": "Congratulations on entering the finals stage! !",
+      "en": "Congratulations on entering the finals stage! !",
+      "jp": "決勝ステージに入って、おめでとうございます！！",
+      "fz": "恭喜您進入總決賽階段！！"
+    },
+    {
+      "zh": "Finals",
+      "en": "Finals",
+      "jp": "決勝",
+      "fz": "總決賽"
+    },
+    {
+      "zh": "C o n f i r m",
+      "en": "C o n f i r m",
+      "jp": "確  認",
+      "fz": "確  定"
+    },
+    {
+      "zh": "Lucky Guy Today",
+      "en": "Lucky Guy Today",
+      "jp": "今日のラッキーガイ",
+      "fz": "今日幸運Player"
+    },
+    {
+      "zh": "The fourth time you must win an epic animal",
+      "en": "The fourth time you must win an epic animal",
+      "jp": "4回目は壮大な動物に勝たなければなりません",
+      "fz": "第四次必得史詩級動物"
+    },
+    {
+      "zh": "Can I go to your place?",
+      "en": "Can I go to your place?",
+      "jp": "あなたのところに行ってもいいですか？",
+      "fz": "ME能不能去你那裡呢？"
+    },
+    {
+      "zh": "To be rescued:",
+      "en": "To be rescued:",
+      "jp": "救出される：",
+      "fz": "To be rescued:"
+    },
+    {
+      "zh": "kid",
+      "en": "kid",
+      "jp": "子供",
+      "fz": "kid"
+    },
+    {
+      "zh": "Calling",
+      "en": "Calling",
+      "jp": "呼び出し",
+      "fz": "來電中"
+    },
+    {
+      "zh": "Do you want to refuse the gift from him?",
+      "en": "Do you want to refuse the gift from him?",
+      "jp": "彼からの贈り物を拒否しますか？",
+      "fz": "你要忍心拒絕他送的禮物嗎？"
+    },
+    {
+      "zh": "pk is turned on",
+      "en": "pk is turned on",
+      "jp": "pkがオンになっている",
+      "fz": "pk功能開啟了"
+    },
+    {
+      "zh": "Don't worry, the guidance will be over soon!",
+      "en": "Don't worry, the guidance will be over soon!",
+      "jp": "心配しないでください、ガイダンスはすぐに終わります！",
+      "fz": "別急哦，引導馬上就完了！"
+    },
+    {
+      "zh": "Prompts have been given, go and click on the correct location!",
+      "en": "Prompts have been given, go and click on the correct location!",
+      "jp": "プロンプトが表示されたら、正しい場所に移動してクリックしてください。",
+      "fz": "已經Tip了，趕緊去點擊正確的位置吧！"
+    },
+    {
+      "zh": "Strength will be deducted next time you answer incorrectly! !",
+      "en": "Strength will be deducted next time you answer incorrectly! !",
+      "jp": "次回間違った答えをすると、強さが差し引かれます！！",
+      "fz": "下次答錯將會扣除X體力哦！！"
+    },
+    {
+      "zh": "Congratulations on winning the finals",
+      "en": "Congratulations on winning the finals",
+      "jp": "決勝戦優勝おめでとうございます",
+      "fz": "恭喜獲得了總決賽冠軍"
+    },
+    {
+      "zh": "Reward: \"Mars\" picture frame (permanent)",
+      "en": "Reward: \"Mars\" picture frame (permanent)",
+      "jp": "褒賞：「火星」額縁（常設）",
+      "fz": "獎勵：“王者”頭像框（永久）"
+    },
+    {
+      "zh": "Congratulations on winning the group match",
+      "en": "Congratulations on winning the group match",
+      "jp": "グループマッチ優勝おめでとうございます",
+      "fz": "恭喜獲得了小組賽冠軍"
+    },
+    {
+      "zh": "Reward: \"Ares\" picture frame (permanent)",
+      "en": "Reward: \"Ares\" picture frame (permanent)",
+      "jp": "褒賞：「アレス」額縁（常設）",
+      "fz": "獎勵：“戰神”頭像框（永久）"
+    },
+    {
+      "zh": "Promotion",
+      "en": "Promotion",
+      "jp": "昇進",
+      "fz": "晉級"
+    },
+    {
+      "zh": "Draw",
+      "en": "Draw",
+      "jp": "描く",
+      "fz": "Draw"
+    },
+    {
+      "zh": "Be defeated",
+      "en": "Be defeated",
+      "jp": "敗北する",
+      "fz": "失敗"
+    },
+    {
+      "zh": "Gold inadequate",
+      "en": "Gold inadequate",
+      "jp": "金が不十分",
+      "fz": "金幣不足"
+    },
+    {
+      "zh": "emergency rescue",
+      "en": "emergency rescue",
+      "jp": "緊急救助",
+      "fz": "緊急救援"
+    },
+    {
+      "zh": "Event id:",
+      "en": "Event id:",
+      "jp": "イベントID：",
+      "fz": "Event id:"
+    },
+    {
+      "zh": "Event value:",
+      "en": "Event value:",
+      "jp": "イベント値：",
+      "fz": "Event value:"
+    },
+    {
+      "zh": "UserA/UserB",
+      "en": "UserA/UserB",
+      "jp": "UserA / UserB",
+      "fz": "AB用戶："
+    },
+    {
+      "zh": "explanation:",
+      "en": "explanation:",
+      "jp": "説明：",
+      "fz": "說明："
+    },
+    {
+      "zh": "{0} times can get",
+      "en": "{0} times can get",
+      "jp": "{0}回取得できます",
+      "fz": "{0} times can get"
+    },
+    {
+      "zh": "Please read the title carefully",
+      "en": "Please read the title carefully",
+      "jp": "タイトルをよくお読みください",
+      "fz": "請仔細閱讀題目"
+    },
+    {
+      "zh": "Can not be empty",
+      "en": "Can not be empty",
+      "jp": "空にすることはできません",
+      "fz": "不能為空"
+    },
+    {
+      "zh": "Incorrect input",
+      "en": "Incorrect input",
+      "jp": "間違った入力",
+      "fz": "輸入不正確"
+    },
+    {
+      "zh": "Currently unlocked to the lv.{0}",
+      "en": "Currently unlocked to Lv.{0}",
+      "jp": "現在level.{0}にロック解除されています",
+      "fz": "當前已經解鎖到{0}關"
+    },
+    {
+      "zh": "Already used",
+      "en": "Already used",
+      "jp": "既に使われた",
+      "fz": "已經Use了"
+    },
+    {
+      "zh": "Invalid code",
+      "en": "Invalid code",
+      "jp": "無効なコード",
+      "fz": "無效的兌換碼"
+    },
+    {
+      "zh": "Activated",
+      "en": "Activated",
+      "jp": "有効化",
+      "fz": "已開啟"
+    },
+    {
+      "zh": "Call",
+      "en": "Call",
+      "jp": "電話",
+      "fz": "通話"
+    },
+    {
+      "zh": "       Tap to battle",
+      "en": "       Tap to battle",
+      "jp": "       タップして戦う",
+      "fz": "       點擊切磋"
+    },
+    {
+      "zh": "2021 Unlimited Fire Finals",
+      "en": "2021 Unlimited Fire Finals",
+      "jp": "2021年無制限の消火トーナメント",
+      "fz": "2021無限火力總決賽"
+    },
+    {
+      "zh": "Congratulations on unlocking all cases!",
+      "en": "Congratulations on unlocking all cases!",
+      "jp": "すべてのケースのロックを解除しておめでとうございます！",
+      "fz": "恭喜解鎖全部案件！"
+    },
+    {
+      "zh": "tips",
+      "en": "tips",
+      "jp": "チップ",
+      "fz": "tips"
+    },
+    {
+      "zh": "Each pk victory can replace the opponent's ranking",
+      "en": "Each pk victory can replace the opponent's ranking",
+      "jp": "各pkの勝利は、対戦相手のランキングを置き換えることができます",
+      "fz": "每局pk勝利即可取代對手排名"
+    },
+    {
+      "zh": "Alice",
+      "en": "Alice",
+      "jp": "アリス",
+      "fz": "Alice"
+    },
+    {
+      "zh": "David",
+      "en": "David",
+      "jp": "デビッド",
+      "fz": "David"
+    },
+    {
+      "zh": "Click to save me out!",
+      "en": "Click to save me out!",
+      "jp": "クリックして私を救ってください!",
+      "fz": "點擊救ME出去！"
+    },
+    {
+      "zh": "Murderer is:",
+      "en": "Murderer is:",
+      "jp": "殺人者は",
+      "fz": "兇手是："
+    },
+    {
+      "zh": "Cancel",
+      "en": "Cancel",
+      "jp": "キャンセル",
+      "fz": "Cancel"
+    },
+    {
+      "zh": "You have unlocked \"Hell Mode\"",
+      "en": "You have unlocked \"Hell Mode\"",
+      "jp": "「地獄モード」のロックを解除しました",
+      "fz": "你已解鎖“地獄模式”"
+    },
+    {
+      "zh": " (with code)",
+      "en": " (with code)",
+      "jp": "（コード付き）",
+      "fz": "（內含兌換碼）"
+    },
+    {
+      "zh": "You won’t get rewards if you quit~",
+      "en": "You won’t get rewards if you quit~",
+      "jp": "やめても報酬はもらえません~",
+      "fz": "退出就得不到獎勵了~"
+    },
+    {
+      "zh": "Enter Code",
+      "en": "Enter Code",
+      "jp": "コードを入力する",
+      "fz": "輸入兌換碼"
+    },
+    {
+      "zh": "ME",
+      "en": "ME",
+      "jp": "私を",
+      "fz": "ME"
+    },
+    {
+      "zh": "Revenge",
+      "en": "Revenge",
+      "jp": "復 讐",
+      "fz": "復 仇"
+    },
+    {
+      "zh": "Opponent's turn",
+      "en": "Opponent's turn",
+      "jp": "対戦相手の番",
+      "fz": "對手回合"
+    },
+    {
+      "zh": "<color=#000>Click to save me out!</c>",
+      "en": "<color=#000>Click to save me out!</c>",
+      "jp": "<color=#000>クリックして私を救ってください!</c>",
+      "fz": "<color=#000>點擊ME救ME出去！</c>"
+    },
+    {
+      "zh": "Click to save me out!",
+      "en": "Click to save me out!",
+      "jp": "クリックして私を救ってください!",
+      "fz": "點擊ME救ME出去！"
+    },
+    {
+      "zh": "Confirm",
+      "en": "Confirm",
+      "jp": "確 認",
+      "fz": "確 定"
+    },
+    {
+      "zh": "You won’t get rewards if you quit~",
+      "en": "You won’t get rewards if you quit~",
+      "jp": "やめても報酬はもらえません~",
+      "fz": "退出就得不到獎勵了喔~"
+    }
+  ]
+}
